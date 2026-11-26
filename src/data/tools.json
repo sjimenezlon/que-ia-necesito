@@ -14,7 +14,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "Asistente conversacional de OpenAI para escribir, investigar, programar y más.",
-    "fullDescription": "ChatGPT es el asistente de OpenAI para redactar, estudiar, analizar archivos y trabajar con herramientas. Desde el 7 de octubre de 2026, GPT-6 llega al modo Chat con Intelligent UI: puede combinar texto, gráficos y elementos interactivos según la pregunta. El despliegue comienza en Plus, Pro, Business y Enterprise con GPT-6 Sol, y se amplía a Free y Go desde el 8 de octubre con GPT-6 Luna. La opción de razonamiento Pro usa Astra sin Intelligent UI. En Work y Codex el modelo de referencia es GPT-6.1 Sol y, desde el 26 de octubre, se suma GPT-6.1 Terra, un modelo intermedio que entiende lo que hay en pantalla y opera aplicaciones; está en Plus, Pro, Business, Enterprise y Edu, no en el modo Chat, y por API cuesta USD 1 de entrada y 5 de salida por millón de tokens, la mitad que Sol. GPT-5.5 salió de Codex el 14 de octubre. Desde el 6 de octubre, las suscripciones de pago permiten subir audio para transcribir y resumir; la disponibilidad depende del espacio de trabajo, región y versión. Para una empresa, empieza con una tarea concreta y datos autorizados. Revisa el resultado antes de enviarlo o incorporarlo a un proceso. Desde el 29 de septiembre los planes Pro y Business Premium incluyen un Dot, un agente personal que trabaja en segundo plano con su propio computador en la nube; desde el 28 de octubre puede escribirte por mensaje de texto (beta, solo EE. UU.). El 29 de octubre OpenAI actualizó GPT-6 Luna: responde más corto y adula menos, con mejoras de seguridad para menores, pero su propia ficha reconoce más errores factuales que la versión del 7 de octubre y peores resultados en preguntas de salud; verifica cifras, fechas y cualquier consejo médico. El 4 de noviembre de 2026 llegó Images 2.6 a ChatGPT y Codex, con un creador de GIF animados que se despliega por etapas (OpenAI no detalla en qué planes), y en la API los modelos GPT-Image-2.6, que también generan SVG. Y la app ChatGPT Classic se retira el 30 de enero de 2027: las pestañas Chat y Work quedarán juntas en una sola app. El 17 de noviembre de 2026 llegaron GPT-6.2 Astra y GPT-6.2 Sol a ChatGPT Work y Codex en Plus, Pro, Enterprise y Edu (en Business, en Work y en Codex de escritorio; en Enterprise y Edu el administrador debe activarlos); el modo Chat conserva sus modelos. Por API, Astra cuesta USD 8 de entrada y 40 de salida por millón de tokens, un 20 % menos que GPT-6 Astra, y Sol sigue en 2 y 10. Desde el 18 de noviembre el dictado en vivo, sin el límite de 10 minutos, está en todos los planes y en todas las apps. El 13 OpenAI estrenó ChatGPT Wallet, para que los agentes compren por ti, solo para Pro en EE. UU.",
+    "fullDescription": "ChatGPT es el asistente de OpenAI para redactar, estudiar, analizar archivos y trabajar con herramientas. Desde el 7 de octubre de 2026, GPT-6 llega al modo Chat con Intelligent UI: puede combinar texto, gráficos y elementos interactivos según la pregunta. El despliegue comienza en Plus, Pro, Business y Enterprise con GPT-6 Sol, y se amplía a Free y Go desde el 8 de octubre con GPT-6 Luna. La opción de razonamiento Pro usa Astra sin Intelligent UI. En Work y Codex el modelo de referencia es GPT-6.1 Sol y, desde el 26 de octubre, se suma GPT-6.1 Terra, un modelo intermedio que entiende lo que hay en pantalla y opera aplicaciones; está en Plus, Pro, Business, Enterprise y Edu, no en el modo Chat, y por API cuesta USD 1 de entrada y 5 de salida por millón de tokens, la mitad que Sol. GPT-5.5 salió de Codex el 14 de octubre. Desde el 6 de octubre, las suscripciones de pago permiten subir audio para transcribir y resumir; la disponibilidad depende del espacio de trabajo, región y versión. Para una empresa, empieza con una tarea concreta y datos autorizados. Revisa el resultado antes de enviarlo o incorporarlo a un proceso. Desde el 29 de septiembre los planes Pro y Business Premium incluyen un Dot, un agente personal que trabaja en segundo plano con su propio computador en la nube; desde el 28 de octubre puede escribirte por mensaje de texto (beta, solo EE. UU.). El 29 de octubre OpenAI actualizó GPT-6 Luna: responde más corto y adula menos, con mejoras de seguridad para menores, pero su propia ficha reconoce más errores factuales que la versión del 7 de octubre y peores resultados en preguntas de salud; verifica cifras, fechas y cualquier consejo médico. El 4 de noviembre de 2026 llegó Images 2.6 a ChatGPT y Codex, con un creador de GIF animados que se despliega por etapas (OpenAI no detalla en qué planes), y en la API los modelos GPT-Image-2.6, que también generan SVG. Y la app ChatGPT Classic se retira el 30 de enero de 2027: las pestañas Chat y Work quedarán juntas en una sola app. El 17 de noviembre de 2026 llegaron GPT-6.2 Astra y GPT-6.2 Sol a ChatGPT Work y Codex en Plus, Pro, Enterprise y Edu (en Business, en Work y en Codex de escritorio; en Enterprise y Edu el administrador debe activarlos); el modo Chat conserva sus modelos. Por API, Astra cuesta USD 8 de entrada y 40 de salida por millón de tokens, un 20 % menos que GPT-6 Astra, y Sol sigue en 2 y 10. Desde el 18 de noviembre el dictado en vivo, sin el límite de 10 minutos, está en todos los planes y en todas las apps. El 13 OpenAI estrenó ChatGPT Wallet, para que los agentes compren por ti, solo para Pro en EE. UU. Desde el 23 de noviembre de 2026 GPT-6.2 también está en el modo Chat, en una versión de Sol ajustada a la conversación diaria: entiende mejor las imágenes, sigue mejor las instrucciones y busca mejor en la web. Llega a Plus, Pro, Business y Enterprise; OpenAI no menciona los planes Free ni Go. Desde el 20, ChatGPT Space reemplaza a la Biblioteca en Plus: reúne páginas, presentaciones, imágenes y archivos, y las páginas compartidas solo las abre quien tenga un plan de pago. Y el 11 de diciembre se retiran los modos de voz Estándar y Avanzado; los reemplaza GPT-Live, y el video en vivo y compartir pantalla siguen en el modo Avanzado hasta que GPT-Live los admita.",
     "useCases": [
       "Redactar correos, informes y documentos",
       "Resolver dudas complejas con explicaciones claras",
@@ -75,16 +75,16 @@
     ],
     "bestFor": "Ideal para resolver dudas, redactar textos y aprender de todo",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
+        {
+          "title": "OpenAI · notas de versión de ChatGPT",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
         {
           "title": "OpenAI · Introducing GPT-6.2 Astra and Sol",
           "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
-        },
-        {
-          "title": "Releasebot · resumen de notas de OpenAI",
-          "url": "https://releasebot.io/updates/openai"
         }
       ]
     }
@@ -104,7 +104,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "Asistente de Anthropic especializado en análisis largo, escritura y programación.",
-    "fullDescription": "Claude es el asistente de Anthropic para escribir, analizar documentos, programar y preparar entregables. El 7 de octubre de 2026 se lanzó Haiku 5.5, orientado a tareas breves y repetitivas como resúmenes y clasificación, con control de esfuerzo. Está disponible en Claude Platform y en AWS, Google Cloud y Microsoft Azure. Ese día también bajó el precio de lectura de caché de Sonnet 5.5, y los planes Max y Team empezaron a incluir créditos mensuales para la API: USD 100 en Max 5x, USD 200 en Max 20x y, en Team, USD 20 por puesto Standard y USD 100 por puesto Premium, con un tope conjunto de USD 500. No cubren Claude Code y vencen cada mes sin acumularse. Para una PyME, prueba primero borradores de respuestas o clasificación de solicitudes con ejemplos anonimizados y mide errores y tiempo de revisión. El 21 de octubre Anthropic abrió la vista previa de Claude Duet, una app aparte en la que Claude actúa como agente proactivo: revisa el correo y el calendario conectados, prepara borradores y tareas en segundo plano y pide permiso antes de enviar, pagar, firmar o borrar. Por ahora solo para Pro y Max en Estados Unidos, con lista de espera, y consume los mismos límites del plan. En paralelo, Cowork dejó de ser un producto aparte: «ahora es simplemente Claude», primero en Pro y Max. Si usas la API, Sonnet 4.5 se apaga el 30 de noviembre de 2026 (migra a Sonnet 5.5) y ese mismo día deja de funcionar el modo rápido de Opus 4.8 (migra a Opus 5.5). Desde el 2 de noviembre la API ofrece en beta los hilos de mensajes: el servidor guarda la conversación y cada petición envía solo lo nuevo, de modo que en chats largos y agentes la respuesta empieza antes; no cambia nada en claude.ai. El 9 de noviembre de 2026 salió Claude Fable 5.2, el modelo de Anthropic para razonamiento exigente y tareas largas: un millón de tokens de contexto, hasta 128.000 de salida, razonamiento siempre activo y un precio por API un 20 % menor que el de Fable 5.1. En los planes de pago llega con ofertas de lanzamiento: Pro y los puestos estándar de Team tienen una semana de Fable incluida, hasta la mitad del límite semanal, más un reinicio, ambos hasta el 16 de noviembre; después se cobra con créditos de uso si los tienes activados. Max, Ultra y los puestos premium de Team reciben de uno a tres reinicios según su antigüedad, válidos hasta el 8 de marzo de 2027. El plan gratuito no lo incluye y Fable 5.1 sigue disponible en la API. Para el trabajo diario, Opus 5.5 sigue siendo la opción recomendada; reserva Fable para lo que de verdad exige más razonamiento. Desde el 12 de noviembre de 2026 los planes Team y Enterprise tienen en beta Claude Meetings: Claude entra a las llamadas de Google Meet como un participante visible, toma notas, responde preguntas y prepara documentos o diapositivas. Avisa a los asistentes antes de usarlo. Recuerda que Sonnet 4.5 se apaga en la API el 30 de noviembre: migra a Sonnet 5.5.",
+    "fullDescription": "Claude es el asistente de Anthropic para escribir, analizar documentos, programar y preparar entregables. El 7 de octubre de 2026 se lanzó Haiku 5.5, orientado a tareas breves y repetitivas como resúmenes y clasificación, con control de esfuerzo. Está disponible en Claude Platform y en AWS, Google Cloud y Microsoft Azure. Ese día también bajó el precio de lectura de caché de Sonnet 5.5, y los planes Max y Team empezaron a incluir créditos mensuales para la API: USD 100 en Max 5x, USD 200 en Max 20x y, en Team, USD 20 por puesto Standard y USD 100 por puesto Premium, con un tope conjunto de USD 500. No cubren Claude Code y vencen cada mes sin acumularse. Para una PyME, prueba primero borradores de respuestas o clasificación de solicitudes con ejemplos anonimizados y mide errores y tiempo de revisión. El 21 de octubre Anthropic abrió la vista previa de Claude Duet, una app aparte en la que Claude actúa como agente proactivo: revisa el correo y el calendario conectados, prepara borradores y tareas en segundo plano y pide permiso antes de enviar, pagar, firmar o borrar. Por ahora solo para Pro y Max en Estados Unidos, con lista de espera, y consume los mismos límites del plan. En paralelo, Cowork dejó de ser un producto aparte: «ahora es simplemente Claude», primero en Pro y Max. Si usas la API, Sonnet 4.5 se apaga el 30 de noviembre de 2026 (migra a Sonnet 5.5) y ese mismo día deja de funcionar el modo rápido de Opus 4.8 (migra a Opus 5.5). Desde el 2 de noviembre la API ofrece en beta los hilos de mensajes: el servidor guarda la conversación y cada petición envía solo lo nuevo, de modo que en chats largos y agentes la respuesta empieza antes; no cambia nada en claude.ai. El 9 de noviembre de 2026 salió Claude Fable 5.2, el modelo de Anthropic para razonamiento exigente y tareas largas: un millón de tokens de contexto, hasta 128.000 de salida, razonamiento siempre activo y un precio por API un 20 % menor que el de Fable 5.1. En los planes de pago llega con ofertas de lanzamiento: Pro y los puestos estándar de Team tienen una semana de Fable incluida, hasta la mitad del límite semanal, más un reinicio, ambos hasta el 16 de noviembre; después se cobra con créditos de uso si los tienes activados. Max, Ultra y los puestos premium de Team reciben de uno a tres reinicios según su antigüedad, válidos hasta el 8 de marzo de 2027. El plan gratuito no lo incluye y Fable 5.1 sigue disponible en la API. Para el trabajo diario, Opus 5.5 sigue siendo la opción recomendada; reserva Fable para lo que de verdad exige más razonamiento. Desde el 12 de noviembre de 2026 los planes Team y Enterprise tienen en beta Claude Meetings: Claude entra a las llamadas de Google Meet como un participante visible, toma notas, responde preguntas y prepara documentos o diapositivas. Avisa a los asistentes antes de usarlo. Recuerda que Sonnet 4.5 se apaga en la API el 30 de noviembre: migra a Sonnet 5.5. Desde el 24 de noviembre de 2026 el resumen mensual de tu uso (en Ajustes) salió de beta en todos los planes, incluido el gratuito; puede incluir sesiones de Claude Code y se puede borrar. Ese día llegaron dos betas: instalar un artefacto como app en Mac o Windows, y enviar o guardar archivos con las apps conectadas (Pro, Max y Ultra, de forma gradual). Desde el 20 la app móvil estrena diseño, primero en iOS, y Team y Enterprise prueban el uso del computador. En la API, Opus 4.5 se retira el 22 de enero de 2027; Sonnet 4.5 mantiene el 30 de noviembre.",
     "useCases": [
       "Analizar documentos largos de hasta 200 páginas",
       "Escribir textos creativos y profesionales",
@@ -166,15 +166,15 @@
     ],
     "bestFor": "Ideal para análisis profundo de documentos largos y programación",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Claude · notas de versión",
+          "title": "Anthropic · notas de versión de Claude",
           "url": "https://support.claude.com/en/articles/12138966-release-notes"
         },
         {
-          "title": "Claude Platform · retiro de modelos",
+          "title": "Anthropic · retiro de modelos en la API",
           "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
         }
       ]
@@ -194,7 +194,7 @@
     "difficulty": 1,
     "rating": 4,
     "shortDescription": "Asistente de Google con acceso a búsqueda en tiempo real e integración con Google.",
-    "fullDescription": "Gemini es el asistente de Google para buscar información, redactar, analizar imágenes y trabajar con servicios de su ecosistema. Su modelo de frontera es Gemini 4 Argon, presentado el 30 de septiembre de 2026 y abierto el 13 de octubre: está en la app de Gemini y en AI Mode para suscriptores de Google AI Pro y Ultra, en Antigravity para Pro y Ultra, y en la API de pago como gemini-4-argon, a USD 2 de entrada y USD 10 de salida por millón de tokens hasta el 30 de noviembre de 2026 (USD 4 y USD 20 desde el 1 de diciembre); en la API no existe en el nivel gratuito. El plan gratuito va en sentido contrario: desde el 9 de octubre, quien usa la app con cuenta personal y sin plan Google AI recibe por defecto la selección automática, que manda la mayoría de las respuestas a Flash-Lite y solo algunas a Flash o Pro. Gemini 3.8 Flash (2 de septiembre) sigue siendo el modelo de trabajo para desarrolladores y empresas, con tarifa de lanzamiento de USD 0,75/3,75 por millón de tokens hasta el 31 de diciembre de 2026 (USD 1,50/7,50 desde enero de 2027); el Pro vigente es Gemini 3.1 Pro, porque 3.5 Pro se canceló. Completan el cuadro la app para Windows (Alt + Espacio), Gemini 3.8 Live para voz en tiempo real y las «Skills», instrucciones reutilizables que reemplazan a los Gems: su despliegue en la app empezó el 13 de octubre y debe terminar a mediados de noviembre; en Google Workspace quedó aplazado sin fecha. Dos fechas que cambian la cuenta: desde el 13 de noviembre de 2026 el plan Google AI Plus (USD 4,99) deja de incluir los modelos Pro en la app y en AI Mode, y se queda con Flash y Flash-Lite (para Pro o Argon hace falta Google AI Pro, USD 19,99); y en la API, desde el 1 de diciembre, las llamadas a Gemini 2.5 Pro y 2.5 Flash —ya retirados de AI Studio el 2 de noviembre— pasan solas a Gemini 3.8 Flash y 3.5 Flash-Lite, y se cobran a esas tarifas. El uso de computadora (el modelo maneja un navegador o escritorio) salió de beta en la API el 30 de octubre. El 5 de noviembre de 2026 salió Gemini Omni 1.2 Flash, que genera y edita videos de 3 a 15 segundos (antes, máximo 10): gratis en Google Vids, en la app solo para AI Ultra y por API a USD 0,07 por segundo en 720p, un 30 % menos; el 3 de diciembre la versión 1.1 se redirige a la 1.2. Ese mismo día la app sumó convertir un dibujo en una app con Canvas. Del 10 al 18 de noviembre de 2026 Google renovó la familia: Gemini 4 Hydrogen (12-nov) reemplaza a 3.8 Flash y es el modelo de todos, incluido el plan gratuito y el buscador (API USD 1,50/7,50 por millón de tokens, con capa gratuita); Gemini 4 Neon (18-nov) queda en el medio, para AI Pro y Ultra (API USD 3/15), y Gemini 4 Carbon (10-nov), el más capaz, solo en AI Ultra; su API cuesta USD 2/10 hasta el 30 de noviembre y USD 4/20 desde el 1 de diciembre. En Colombia la página de planes muestra AI Plus a COP 19.900 al mes solo con Hydrogen, AI Pro a COP 79.000 con Neon y Ultra desde COP 449.000 con Carbon. Antes de pasar de Plus a Pro, prueba si Hydrogen te alcanza.",
+    "fullDescription": "Gemini es el asistente de Google para buscar información, redactar, analizar imágenes y trabajar con servicios de su ecosistema. Su modelo de frontera es Gemini 4 Argon, presentado el 30 de septiembre de 2026 y abierto el 13 de octubre: está en la app de Gemini y en AI Mode para suscriptores de Google AI Pro y Ultra, en Antigravity para Pro y Ultra, y en la API de pago como gemini-4-argon, a USD 2 de entrada y USD 10 de salida por millón de tokens hasta el 30 de noviembre de 2026 (USD 4 y USD 20 desde el 1 de diciembre); en la API no existe en el nivel gratuito. El plan gratuito va en sentido contrario: desde el 9 de octubre, quien usa la app con cuenta personal y sin plan Google AI recibe por defecto la selección automática, que manda la mayoría de las respuestas a Flash-Lite y solo algunas a Flash o Pro. Gemini 3.8 Flash (2 de septiembre) sigue siendo el modelo de trabajo para desarrolladores y empresas, con tarifa de lanzamiento de USD 0,75/3,75 por millón de tokens hasta el 31 de diciembre de 2026 (USD 1,50/7,50 desde enero de 2027); el Pro vigente es Gemini 3.1 Pro, porque 3.5 Pro se canceló. Completan el cuadro la app para Windows (Alt + Espacio), Gemini 3.8 Live para voz en tiempo real y las «Skills», instrucciones reutilizables que reemplazan a los Gems: su despliegue en la app empezó el 13 de octubre y debe terminar a mediados de noviembre; en Google Workspace quedó aplazado sin fecha. Dos fechas que cambian la cuenta: desde el 13 de noviembre de 2026 el plan Google AI Plus (USD 4,99) deja de incluir los modelos Pro en la app y en AI Mode, y se queda con Flash y Flash-Lite (para Pro o Argon hace falta Google AI Pro, USD 19,99); y en la API, desde el 1 de diciembre, las llamadas a Gemini 2.5 Pro y 2.5 Flash —ya retirados de AI Studio el 2 de noviembre— pasan solas a Gemini 3.8 Flash y 3.5 Flash-Lite, y se cobran a esas tarifas. El uso de computadora (el modelo maneja un navegador o escritorio) salió de beta en la API el 30 de octubre. El 5 de noviembre de 2026 salió Gemini Omni 1.2 Flash, que genera y edita videos de 3 a 15 segundos (antes, máximo 10): gratis en Google Vids, en la app solo para AI Ultra y por API a USD 0,07 por segundo en 720p, un 30 % menos; el 3 de diciembre la versión 1.1 se redirige a la 1.2. Ese mismo día la app sumó convertir un dibujo en una app con Canvas. Del 10 al 18 de noviembre de 2026 Google renovó la familia: Gemini 4 Hydrogen (12-nov) reemplaza a 3.8 Flash y es el modelo de todos, incluido el plan gratuito y el buscador (API USD 1,50/7,50 por millón de tokens, con capa gratuita); Gemini 4 Neon (18-nov) queda en el medio, para AI Pro y Ultra (API USD 3/15), y Gemini 4 Carbon (10-nov), el más capaz, solo en AI Ultra; su API cuesta USD 2/10 hasta el 30 de noviembre y USD 4/20 desde el 1 de diciembre. En Colombia la página de planes muestra AI Plus a COP 19.900 al mes solo con Hydrogen, AI Pro a COP 79.000 con Neon y Ultra desde COP 449.000 con Carbon. Antes de pasar de Plus a Pro, prueba si Hydrogen te alcanza. Del 20 al 26 de noviembre de 2026 no hubo modelos ni planes nuevos. Lo que cambia es la privacidad: según 9to5Google (24 de noviembre), la app separa cuánto tiempo se guarda tu historial del permiso para usar tus chats en el entrenamiento, que viene activado; cuando te llegue el aviso, revisa ese interruptor. En el buscador, el Modo IA permite conectar Google Wallet desde el 23, solo en lectura; Google no dice en qué países.",
     "useCases": [
       "Buscar información actualizada en tiempo real",
       "Analizar imágenes y fotos",
@@ -251,24 +251,20 @@
     ],
     "bestFor": "Ideal para búsquedas actualizadas e integración con Google",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Google · Introducing Gemini 4 Hydrogen",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+          "title": "9to5Google · historial de Gemini y entrenamiento",
+          "url": "https://9to5google.com/2026/11/24/gemini-history-ai-training"
         },
         {
-          "title": "Google · Introducing Gemini 4 Neon",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+          "title": "Google · Inteligencia Personal en el Modo IA",
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
         },
         {
-          "title": "Gemini · planes en Colombia",
-          "url": "https://gemini.google/subscriptions/"
-        },
-        {
-          "title": "Gemini API · precios",
-          "url": "https://aistudio.google.com/docs/pricing"
+          "title": "Google · notas de versión de Gemini",
+          "url": "https://gemini.google/release-notes/"
         }
       ]
     }
@@ -286,7 +282,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "Motor de búsqueda con IA que da respuestas con fuentes verificables.",
-    "fullDescription": "Perplexity es un motor de búsqueda potenciado por IA que responde preguntas citando fuentes verificables. A diferencia de los chatbots tradicionales, cada respuesta incluye enlaces a las fuentes originales, permitiendo verificar la información. Es ideal para investigación y consultas que requieren datos precisos y actualizados. En septiembre de 2026 simplificó el selector de la web a cuatro niveles de esfuerzo —Light, Standard, High y Ultra—, cada uno con su modelo y su profundidad de razonamiento, con GPT-6 Sol por defecto en Light; en móvil y escritorio aún está en desarrollo. El 5 de octubre de 2026 sumó Automations para dejar trabajo recurrente corriendo, visualizaciones interactivas dentro de la respuesta y los modelos GPT-6.1 Sol y Claude Opus 5.5; la nota no detalla en qué planes. Su API de agentes ya ofrece Claude Opus 5.5 y Sonnet 5.5, GPT-6 Sol, Luna y 6.1 Sol y Grok 4.7, y retiró los GPT-5.4 y anteriores el 24 de octubre de 2026. En octubre la API sumó Gemini 4 Argon, Claude Haiku 5.5, GPT-6 Astra y GPT-6.1 Terra —este último como modelo del nivel de esfuerzo «high»— y abarató la búsqueda web a USD 1 por cada mil llamadas. El 3 de noviembre de 2026 Perplexity Computer sumó flujos de comercio electrónico con 27 conectores (Shopify, Klaviyo, Meta Ads, Canva y otros), incluidos en la suscripción, y el 5 presentó Teammates: agentes que trabajan en segundo plano y también responden por Slack, por ahora solo en la web y en el plan Max (USD 200 al mes). Desde el 18 de noviembre de 2026 el nivel de esfuerzo «xhigh» de su API de agentes usa GPT-6.2 Sol en lugar de Claude Opus 5.5, y la API ya acepta Claude Fable 5.2 y Gemini 4 Hydrogen y Carbon.",
+    "fullDescription": "Perplexity es un motor de búsqueda potenciado por IA que responde preguntas citando fuentes verificables. A diferencia de los chatbots tradicionales, cada respuesta incluye enlaces a las fuentes originales, permitiendo verificar la información. Es ideal para investigación y consultas que requieren datos precisos y actualizados. En septiembre de 2026 simplificó el selector de la web a cuatro niveles de esfuerzo —Light, Standard, High y Ultra—, cada uno con su modelo y su profundidad de razonamiento, con GPT-6 Sol por defecto en Light; en móvil y escritorio aún está en desarrollo. El 5 de octubre de 2026 sumó Automations para dejar trabajo recurrente corriendo, visualizaciones interactivas dentro de la respuesta y los modelos GPT-6.1 Sol y Claude Opus 5.5; la nota no detalla en qué planes. Su API de agentes ya ofrece Claude Opus 5.5 y Sonnet 5.5, GPT-6 Sol, Luna y 6.1 Sol y Grok 4.7, y retiró los GPT-5.4 y anteriores el 24 de octubre de 2026. En octubre la API sumó Gemini 4 Argon, Claude Haiku 5.5, GPT-6 Astra y GPT-6.1 Terra —este último como modelo del nivel de esfuerzo «high»— y abarató la búsqueda web a USD 1 por cada mil llamadas. El 3 de noviembre de 2026 Perplexity Computer sumó flujos de comercio electrónico con 27 conectores (Shopify, Klaviyo, Meta Ads, Canva y otros), incluidos en la suscripción, y el 5 presentó Teammates: agentes que trabajan en segundo plano y también responden por Slack, por ahora solo en la web y en el plan Max (USD 200 al mes). Desde el 18 de noviembre de 2026 el nivel de esfuerzo «xhigh» de su API de agentes usa GPT-6.2 Sol en lugar de Claude Opus 5.5, y la API ya acepta Claude Fable 5.2 y Gemini 4 Hydrogen y Carbon. El 24 de noviembre de 2026 Computer sumó Multiagent, que pone a trabajar en paralelo hasta 16 modelos en una misma tarea, además de una extensión de Chrome y la opción de llamar a los Teammates por voz desde el celular, CarPlay o el Mac. El anuncio no dice en qué planes ni a qué precio.",
     "useCases": [
       "Investigar temas con fuentes citadas",
       "Obtener respuestas actualizadas sobre cualquier tema",
@@ -342,12 +338,12 @@
     ],
     "bestFor": "Ideal para investigar con fuentes verificables en tiempo real",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
           "title": "Perplexity · changelog",
-          "url": "https://docs.perplexity.ai/changelog"
+          "url": "https://www.perplexity.ai/changelog"
         }
       ]
     }
@@ -366,7 +362,7 @@
     "difficulty": 1,
     "rating": 4,
     "shortDescription": "Asistente de Microsoft integrado con Windows, Edge y Office 365.",
-    "fullDescription": "Microsoft Copilot es el asistente de IA de Microsoft integrado con Windows, el navegador Edge y las aplicaciones de Office. Permite generar texto e imágenes, analizar documentos y automatizar tareas dentro del ecosistema Microsoft, y es especialmente útil para quien ya vive en Word, Excel y PowerPoint. Su rasgo actual es que dejó de depender de un solo proveedor: en el selector de Word, Excel, PowerPoint, Copilot Chat, Cowork y Copilot Studio conviven modelos de OpenAI (GPT-6 Astra, GPT-6.1 Sol), Anthropic (Claude Opus 5.5, Sonnet 5.5, Fable 5.1) y xAI (Grok, por el programa Frontier), «según licencia, acceso y región»; Sonnet 5.5 exige que el administrador tenga habilitado a Anthropic como subprocesador, y los modelos Grok no están en la Unión Europea, la EFTA ni el Reino Unido durante la vista previa. El 25 de septiembre de 2026 Microsoft anunció «el nuevo Copilot» en tres piezas: Home, que junta el chat y Cowork con Word, Excel y PowerPoint; Code, para que quien no programa arme aplicaciones, tableros y automatizaciones describiéndolas, con la tecnología de GitHub Copilot; y Autopilot, un agente persistente con nombre, rol y objetivo que sigue trabajando cuando no estás. Al cierre de octubre de 2026, Home y Code ya están disponibles dentro del programa Frontier —incluido sin costo en Microsoft 365 Personal, Family, Premium y Pro y en las licencias empresariales de Copilot— y Autopilot sigue en vista previa privada. En las licencias, el chat va por puesto y el trabajo agéntico (Code, Autopilot, las API de Work IQ) se cobra por uso contra el cupo de Copilot, con límites de gasto que fija el administrador. Desde el 2 de noviembre las nuevas licencias Copilot Business compradas por revendedor traen la facturación por uso activada por defecto: revisa ese interruptor al renovar. Según el resumen oficial de octubre (30-oct), en noviembre Microsoft 365 Copilot une Chat y Cowork en una sola pantalla de inicio, lleva Proyectos y Skills a Copilot Chat y suma habilidades contables y un lienzo interactivo en Excel; Autopilot entra a Frontier ese mismo mes. En Microsoft Ignite (17 al 20 de noviembre de 2026) pasaron a disponibilidad general la pantalla de inicio que une Chat y Cowork y Word, Excel y PowerPoint dentro de la app Copilot; Copilot Code, que arma apps y tableros a partir de una descripción, llega «en las próximas semanas». Autopilot, el agente que trabaja siempre con identidad propia en Teams y el correo y pide aprobación antes de las acciones clave, sigue solo en el programa Frontier, sin fecha. Desde el 11 de noviembre Claude Fable 5.2 se despliega en Copilot Cowork y Copilot Studio, si el administrador lo habilita. Microsoft no publicó precios nuevos.",
+    "fullDescription": "Microsoft Copilot es el asistente de IA de Microsoft integrado con Windows, el navegador Edge y las aplicaciones de Office. Permite generar texto e imágenes, analizar documentos y automatizar tareas dentro del ecosistema Microsoft, y es especialmente útil para quien ya vive en Word, Excel y PowerPoint. Su rasgo actual es que dejó de depender de un solo proveedor: en el selector de Word, Excel, PowerPoint, Copilot Chat, Cowork y Copilot Studio conviven modelos de OpenAI (GPT-6 Astra, GPT-6.1 Sol), Anthropic (Claude Opus 5.5, Sonnet 5.5, Fable 5.1) y xAI (Grok, por el programa Frontier), «según licencia, acceso y región»; Sonnet 5.5 exige que el administrador tenga habilitado a Anthropic como subprocesador, y los modelos Grok no están en la Unión Europea, la EFTA ni el Reino Unido durante la vista previa. El 25 de septiembre de 2026 Microsoft anunció «el nuevo Copilot» en tres piezas: Home, que junta el chat y Cowork con Word, Excel y PowerPoint; Code, para que quien no programa arme aplicaciones, tableros y automatizaciones describiéndolas, con la tecnología de GitHub Copilot; y Autopilot, un agente persistente con nombre, rol y objetivo que sigue trabajando cuando no estás. Al cierre de octubre de 2026, Home y Code ya están disponibles dentro del programa Frontier —incluido sin costo en Microsoft 365 Personal, Family, Premium y Pro y en las licencias empresariales de Copilot— y Autopilot sigue en vista previa privada. En las licencias, el chat va por puesto y el trabajo agéntico (Code, Autopilot, las API de Work IQ) se cobra por uso contra el cupo de Copilot, con límites de gasto que fija el administrador. Desde el 2 de noviembre las nuevas licencias Copilot Business compradas por revendedor traen la facturación por uso activada por defecto: revisa ese interruptor al renovar. Según el resumen oficial de octubre (30-oct), en noviembre Microsoft 365 Copilot une Chat y Cowork en una sola pantalla de inicio, lleva Proyectos y Skills a Copilot Chat y suma habilidades contables y un lienzo interactivo en Excel; Autopilot entra a Frontier ese mismo mes. En Microsoft Ignite (17 al 20 de noviembre de 2026) pasaron a disponibilidad general la pantalla de inicio que une Chat y Cowork y Word, Excel y PowerPoint dentro de la app Copilot; Copilot Code, que arma apps y tableros a partir de una descripción, sigue en vista previa al 26 de noviembre: Microsoft dice que tendrá disponibilidad general en diciembre, sin día. Autopilot, el agente que trabaja siempre con identidad propia en Teams y el correo y pide aprobación antes de las acciones clave, sigue solo en el programa Frontier, sin fecha. Desde el 11 de noviembre Claude Fable 5.2 se despliega en Copilot Cowork y Copilot Studio, si el administrador lo habilita. Microsoft no publicó precios nuevos. Para empresas que compran por socios: el cobro por uso activado por defecto en las licencias nuevas de Microsoft 365 Copilot Business, previsto para el 1 de diciembre, se aplazó al primer trimestre de 2027.",
     "useCases": [
       "Crear documentos en Word con IA",
       "Analizar datos en Excel automáticamente",
@@ -422,16 +418,20 @@
     ],
     "bestFor": "Ideal para usuarios de Microsoft que quieren IA en Office",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Microsoft Copilot Blog · Copilot at Microsoft Ignite",
-          "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/"
+          "title": "Microsoft · Ignite 2026 Book of News",
+          "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
         },
         {
-          "title": "Windows Blog · Claude Fable 5.2 en Microsoft Copilot",
-          "url": "https://blogs.windows.com/japan/2026/11/17/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot-4571829/"
+          "title": "Microsoft Partner Center · anuncios de noviembre de 2026",
+          "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november"
+        },
+        {
+          "title": "Microsoft 365 Copilot · notas de versión",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
         }
       ]
     }
@@ -527,7 +527,7 @@
     "difficulty": 1,
     "rating": 3,
     "shortDescription": "Asistente gratuito de Meta disponible en WhatsApp, Instagram y Facebook.",
-    "fullDescription": "Meta AI es el asistente de inteligencia artificial de Meta, disponible gratis en WhatsApp, Instagram, Facebook y Messenger. Permite hacer preguntas, generar imágenes y resolver tareas cotidianas desde las apps que ya usas. Detrás está la generación Llama 4 (multimodal). Desde agosto de 2026 Meta Superintelligence Labs desarrolla el frente Muse: Muse Spark (hoy 1.3, disponible por Muse Code y la API), Muse Code, un agente de terminal, y Muse Glimmer, un modelo de 30.000 millones de parámetros con pesos Apache 2.0. La promesa se cumplió el 15 de octubre de 2026: Meta publicó Muse Spark Open, 816.000 millones de parámetros (42.000 millones activos) y 1 millón de tokens de contexto, con la misma base que Spark 1.3 y un ajuste adicional de seguridad. No es Apache como Glimmer: la Muse Model License exige mostrar «Built with Muse Spark Open» en la interfaz y un acuerdo aparte con Meta para revenderlo como servicio si la empresa factura más de USD 20 millones al año. Correrlo en casa exige al menos 700 GB de memoria de GPU; lo práctico es usarlo por API en OpenRouter, Together, Groq o Fireworks. En Meta Connect (23 de septiembre) el foco fue Muse, el agente personal: avatar para videollamadas, activación por voz en las gafas, control del Mac y compras con Walmart o Best Buy. No hubo modelo nuevo, y la app de Muse sigue limitada a Estados Unidos (y Canadá, según prensa).",
+    "fullDescription": "Meta AI es el asistente de inteligencia artificial de Meta, disponible gratis en WhatsApp, Instagram, Facebook y Messenger. Permite hacer preguntas, generar imágenes y resolver tareas cotidianas desde las apps que ya usas. Detrás está la generación Llama 4 (multimodal). Desde agosto de 2026 Meta Superintelligence Labs desarrolla el frente Muse: Muse Spark (hoy 1.3, disponible por Muse Code y la API), Muse Code, un agente de terminal, y Muse Glimmer, un modelo de 30.000 millones de parámetros con pesos Apache 2.0. La promesa se cumplió el 15 de octubre de 2026: Meta publicó Muse Spark Open, 816.000 millones de parámetros (42.000 millones activos) y 1 millón de tokens de contexto, con la misma base que Spark 1.3 y un ajuste adicional de seguridad. No es Apache como Glimmer: la Muse Model License exige mostrar «Built with Muse Spark Open» en la interfaz y un acuerdo aparte con Meta para revenderlo como servicio si la empresa factura más de USD 20 millones al año. Correrlo en casa exige al menos 700 GB de memoria de GPU; lo práctico es usarlo por API en OpenRouter, Together, Groq o Fireworks. En Meta Connect (23 de septiembre) el foco fue Muse, el agente personal: avatar para videollamadas, activación por voz en las gafas, control del Mac y compras con Walmart o Best Buy. No hubo modelo nuevo, y la app de Muse sigue limitada a Estados Unidos (y Canadá, según prensa). El 23 de noviembre de 2026 Muse llegó al Reino Unido, para adultos. Y según la prensa, desde el 24 está dentro de los mensajes directos de Instagram en EE. UU., Canadá, México, Japón y Singapur: resume conversaciones y arma planes a partir de publicaciones compartidas, siempre con tu aprobación. Colombia no figura.",
     "useCases": [
       "Resolver dudas rapidas desde WhatsApp",
       "Generar imágenes con texto",
@@ -582,16 +582,16 @@
     ],
     "bestFor": "Ideal para chatear gratis desde WhatsApp o Instagram",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Muse Spark Open (Meta)",
-          "url": "https://research.meta.ai/blog/muse-spark-open"
+          "title": "Meta · Muse llega al Reino Unido",
+          "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
         },
         {
-          "title": "Muse-Spark-open-816B-A42B (Hugging Face, licencia)",
-          "url": "https://huggingface.co/meta-models/Muse-Spark-open-816B-A42B"
+          "title": "TechCrunch · Muse en los mensajes de Instagram",
+          "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
         }
       ]
     }
@@ -1245,7 +1245,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Generador de imágenes por IA con calidad artistica excepcional.",
-    "fullDescription": "Midjourney es considerado uno de los mejores generadores de imágenes con IA del mercado. Crea ilustraciones, fotos realistas, arte conceptual y diseños con una calidad visual notable. Funciona a través de su sitio web o de Discord, a partir de descripciones de texto. Su versión más reciente es la V8.2 (24 de julio de 2026) y, desde el 27 de agosto de 2026, tiene un modelo de edición por instrucciones: le dices en palabras qué cambiar, admite hasta cuatro imágenes de referencia y permite rellenar o extender la imagen, reemplazando el sistema anterior de referencias; desde el 24 de septiembre de 2026 ese editor solo modifica los píxeles que seleccionas, así que puedes encadenar varias ediciones sin que la imagen se degrade, y la interfaz web muestra vistas previas de tu prompt en distintos estilos. También genera video, con clips de cinco segundos extensibles hasta veintiuno. Desde el 7 de octubre de 2026 prueba en su sitio alfa (alpha.midjourney.com) un «modo de pensamiento»: vuelve a generar una imagen de V8.2 después de revisarla contra tu prompt en busca de objetos equivocados, composición, anatomía o texto; en la misma tanda llegaron carpetas compartidas, con colaboradores que generan dentro de la carpeta y lectores que solo miran.",
+    "fullDescription": "Midjourney es considerado uno de los mejores generadores de imágenes con IA del mercado. Crea ilustraciones, fotos realistas, arte conceptual y diseños con una calidad visual notable. Funciona a través de su sitio web o de Discord, a partir de descripciones de texto. Su versión más reciente es la V8.2 (24 de julio de 2026) y, desde el 27 de agosto de 2026, tiene un modelo de edición por instrucciones: le dices en palabras qué cambiar, admite hasta cuatro imágenes de referencia y permite rellenar o extender la imagen, reemplazando el sistema anterior de referencias; desde el 24 de septiembre de 2026 ese editor solo modifica los píxeles que seleccionas, así que puedes encadenar varias ediciones sin que la imagen se degrade, y la interfaz web muestra vistas previas de tu prompt en distintos estilos. También genera video, con clips de cinco segundos extensibles hasta veintiuno. Desde el 7 de octubre de 2026 prueba en su sitio alfa (alpha.midjourney.com) un «modo de pensamiento»: vuelve a generar una imagen de V8.2 después de revisarla contra tu prompt en busca de objetos equivocados, composición, anatomía o texto; en la misma tanda llegaron carpetas compartidas, con colaboradores que generan dentro de la carpeta y lectores que solo miran. Según la prensa, el 24 de noviembre de 2026 salió Niji 8, su modelo de estilo anime: más rápido, con una edición que conserva al personaje (le das la imagen del personaje y la del fondo, y pides el cambio en palabras) y páginas sencillas de cómic desde un prompt. Se elige en el selector de versión o con «--niji 8», en los planes de pago. La versión V9 sigue sin salir.",
     "useCases": [
       "Crear arte conceptual y disenos originales",
       "Generar imágenes para redes sociales",
@@ -1301,12 +1301,16 @@
     ],
     "bestFor": "Ideal para crear arte e imágenes de alta calidad estética",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Midjourney Updates (registro oficial)",
-          "url": "https://updates.midjourney.com/"
+          "title": "ASCII · Niji 8",
+          "url": "https://ascii.jp/en/elem/000/004/454/4454596/"
+        },
+        {
+          "title": "DataStudios · Niji 8 y planes",
+          "url": "https://www.datastudios.org/post/midjourney-niji-8-anime-model-character-editing-plans-from-10"
         }
       ]
     }
@@ -1565,7 +1569,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "Plataforma de diseño todo en uno con herramientas de IA integradas.",
-    "fullDescription": "Canva es la plataforma de diseño más popular del mundo y su suite de IA se llama Canva AI 2.0 desde abril de 2026, cuando reemplazó el nombre Magic Studio. Corre sobre un modelo propio de diseño que genera piezas editables por capas a partir de una instrucción, no imágenes planas: presentaciones, posts para redes, logos, videos y más, con ayuda para generar imágenes, quitar fondos y redactar textos. El 15 de septiembre de 2026 lanzó ProSuite, un paquete profesional que junta Canva con Affinity (edición gráfica), Cavalry (animación 2D), Flourish (visualización de datos) y Leonardo, con más de cien funciones nuevas y un conector para Claude. Las funciones esenciales de Affinity siguen siendo gratuitas. En octubre de 2026 Canva estrenó dos modelos propios: Craft (22 de octubre), su primer generador de imágenes, entrenado con sus plantillas y no con fotografías, que planea la composición y el texto antes de dibujar, entrega hasta 2K en treinta formatos y está en la pestaña Dream Lab para todas las cuentas; y Brush (29 de octubre), un modelo de visión y lenguaje que edita diseños existentes —desde una línea de texto hasta una presentación entera— y por ahora solo funciona dentro de Canva AI para suscriptores Pro. El 2 de noviembre de 2026 salió Affinity para iPad, gratis: las herramientas de foto, vectores, maquetación y boceto no piden suscripción, mientras las funciones de Canva AI dentro de Affinity sí exigen plan de pago.",
+    "fullDescription": "Canva es la plataforma de diseño más popular del mundo y su suite de IA se llama Canva AI 2.0 desde abril de 2026, cuando reemplazó el nombre Magic Studio. Corre sobre un modelo propio de diseño que genera piezas editables por capas a partir de una instrucción, no imágenes planas: presentaciones, posts para redes, logos, videos y más, con ayuda para generar imágenes, quitar fondos y redactar textos. El 15 de septiembre de 2026 lanzó ProSuite, un paquete profesional que junta Canva con Affinity (edición gráfica), Cavalry (animación 2D), Flourish (visualización de datos) y Leonardo, con más de cien funciones nuevas y un conector para Claude. Las funciones esenciales de Affinity siguen siendo gratuitas. En octubre de 2026 Canva estrenó dos modelos propios: Craft (22 de octubre), su primer generador de imágenes, entrenado con sus plantillas y no con fotografías, que planea la composición y el texto antes de dibujar, entrega hasta 2K en treinta formatos y está en la pestaña Dream Lab para todas las cuentas; y Brush (29 de octubre), un modelo de visión y lenguaje que edita diseños existentes —desde una línea de texto hasta una presentación entera— y por ahora solo funciona dentro de Canva AI para suscriptores Pro. El 2 de noviembre de 2026 salió Affinity para iPad, gratis: las herramientas de foto, vectores, maquetación y boceto no piden suscripción, mientras las funciones de Canva AI dentro de Affinity sí exigen plan de pago. Según la prensa, el 24 de noviembre de 2026 Canva abrió sus herramientas a los agentes de IA: su conector (servidor MCP) quedó disponible sin lista de espera, de modo que al pedir un diseño dentro de Claude o ChatGPT recibes un diseño de Canva editable en un panel junto al chat. No se publicaron precios. Desde el 19 de noviembre, además, Canva Free y Pro tienen un interruptor para apagar todas las funciones de IA generativa (Configuración > Permisos) y otro para ver menos contenido generado con IA.",
     "useCases": [
       "Crear disenos para redes sociales",
       "Hacer presentaciones profesionales",
@@ -1628,12 +1632,20 @@
     ],
     "bestFor": "Ideal para diseñar cualquier cosa sin experiencia en diseño",
     "releaseReview": {
-      "date": "2026-11-09",
-      "label": "9 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "MacRumors · Affinity gratis en iPad",
-          "url": "https://macrumors.com/2026/11/02/canva-free-affinity-app-ipad/"
+          "title": "The Next Web · Canva abre su MCP a agentes",
+          "url": "https://thenextweb.com/news/canva-mcp-ai-agents-developers"
+        },
+        {
+          "title": "Dataconomy · Canva y los agentes de IA",
+          "url": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers"
+        },
+        {
+          "title": "The Tech Outlook · controles de IA en Canva",
+          "url": "https://www.thetechoutlook.com/new-release/software-apps/canva-introduces-two-new-ai-controls-available-on-canva-free-and-pro-at-no-extra-cost/"
         }
       ]
     }
@@ -2107,7 +2119,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Plataforma lider de generación y edición de video con IA.",
-    "fullDescription": "Runway es una de las plataformas de IA para video más avanzadas del mercado. Genera video a partir de texto o imágenes, edita material existente con IA, quita fondos y aplica efectos, y la usan profesionales de cine, publicidad y contenido. Su modelo insignia vigente sigue siendo Gen-4.5, acompañado de Aleph 2.0 para edición y de modelos de terceros dentro de la misma interfaz. En septiembre de 2026 dio dos pasos en direcciones distintas: hacia la producción, con plugins para Adobe Premiere Pro, After Effects y DaVinci Resolve que permiten generar y reestilizar sin salir del panel, un plan Team con créditos compartidos y una función para subir la tasa de cuadros de un clip hasta 120 por segundo, en 4K y hasta cinco minutos (planes Max y superiores); y hacia la investigación, con modelos de mundo que convierten la generación de video y audio en simulación interactiva en tiempo real. En octubre de 2026 el giro fue hacia la publicidad: el 27 abrió a todos los planes de pago Runway Ads, que se conecta a tus cuentas de Meta, Google y TikTok, genera variantes de los anuncios que ya funcionan y publica las que apruebes; el 26 sumó App Studio, para armar aplicaciones creativas propias describiéndolas en palabras; y su servidor MCP ganó modelos de terceros como Seedream 5.0 Flash, Fish Audio Drama 3 y Mirelo SFX 2.0.",
+    "fullDescription": "Runway es una de las plataformas de IA para video más avanzadas del mercado. Genera video a partir de texto o imágenes, edita material existente con IA, quita fondos y aplica efectos, y la usan profesionales de cine, publicidad y contenido. Su modelo insignia vigente sigue siendo Gen-4.5, acompañado de Aleph 2.0 para edición y de modelos de terceros dentro de la misma interfaz. En septiembre de 2026 dio dos pasos en direcciones distintas: hacia la producción, con plugins para Adobe Premiere Pro, After Effects y DaVinci Resolve que permiten generar y reestilizar sin salir del panel, un plan Team con créditos compartidos y una función para subir la tasa de cuadros de un clip hasta 120 por segundo, en 4K y hasta cinco minutos (planes Max y superiores); y hacia la investigación, con modelos de mundo que convierten la generación de video y audio en simulación interactiva en tiempo real. En octubre de 2026 el giro fue hacia la publicidad: el 27 abrió a todos los planes de pago Runway Ads, que se conecta a tus cuentas de Meta, Google y TikTok, genera variantes de los anuncios que ya funcionan y publica las que apruebes; el 26 sumó App Studio, para armar aplicaciones creativas propias describiéndolas en palabras; y su servidor MCP ganó modelos de terceros como Seedream 5.0 Flash, Fish Audio Drama 3 y Mirelo SFX 2.0. El 20 de noviembre de 2026 sumó, para los planes de pago, el modelo de imagen de terceros MiniMax H3 Image, que acepta hasta 16 imágenes de referencia. No hubo modelo propio nuevo.",
     "useCases": [
       "Generar videos a partir de texto o imágenes",
       "Remover fondos de videos automáticamente",
@@ -2166,20 +2178,12 @@
     ],
     "bestFor": "Ideal para generar y editar video con IA de nivel profesional",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Runway Ads is now generally available",
-          "url": "https://runway.com/news/company-news/runway-ads"
-        },
-        {
-          "title": "Runway Product Updates & Changelog",
+          "title": "Runway · changelog",
           "url": "https://runway.com/changelog"
-        },
-        {
-          "title": "Runway Pricing",
-          "url": "https://runway.com/pricing"
         }
       ]
     }
@@ -2513,7 +2517,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Generador de video con IA de alta calidad a partir de texto e imágenes.",
-    "fullDescription": "Luma —el producto que se conocía como Dream Machine— genera video de alta calidad a partir de texto o imágenes de referencia, y destaca por la coherencia visual y el movimiento natural. Su modelo vigente es Ray3.2, de junio de 2026, que agregó control creativo fino: dirección fotograma a fotograma y continuidad entre cortes. La plataforma se movió hacia el trabajo por encargo: hoy se organiza alrededor de agentes y de «skills», flujos reutilizables que repiten un mismo tratamiento sobre material nuevo. El 1 de octubre de 2026 estrenó Luma Variants, que adapta y traduce anuncios fijos a otros formatos sin mover logo, titular ni llamado a la acción, y el 8 anunció una alianza con Claude: los videos explicativos animados hechos en Claude se pueden abrir en Luma para pulirlos, traducirlos o cambiarles el formato. El 23 de octubre sumó Kling 4.0 a su catálogo, para tomas de acción rápida y movimientos amplios de cámara, en texto a video e imagen a video y en formatos 16:9, 9:16, 1:1 y 21:9; y el 27 estrenó los Mini-Apps, herramientas de un clic dentro de los agentes para editar y sacar variantes de anuncios. Desde el 3 de noviembre de 2026 Luma se conecta con ChatGPT y Claude: de una foto de producto saca video e imágenes sin salir del chat.",
+    "fullDescription": "Luma —el producto que se conocía como Dream Machine— genera video de alta calidad a partir de texto o imágenes de referencia, y destaca por la coherencia visual y el movimiento natural. Su modelo vigente es Ray3.2, de junio de 2026, que agregó control creativo fino: dirección fotograma a fotograma y continuidad entre cortes. La plataforma se movió hacia el trabajo por encargo: hoy se organiza alrededor de agentes y de «skills», flujos reutilizables que repiten un mismo tratamiento sobre material nuevo. El 1 de octubre de 2026 estrenó Luma Variants, que adapta y traduce anuncios fijos a otros formatos sin mover logo, titular ni llamado a la acción, y el 8 anunció una alianza con Claude: los videos explicativos animados hechos en Claude se pueden abrir en Luma para pulirlos, traducirlos o cambiarles el formato. El 23 de octubre sumó Kling 4.0 a su catálogo, para tomas de acción rápida y movimientos amplios de cámara, en texto a video e imagen a video y en formatos 16:9, 9:16, 1:1 y 21:9; y el 27 estrenó los Mini-Apps, herramientas de un clic dentro de los agentes para editar y sacar variantes de anuncios. Desde el 3 de noviembre de 2026 Luma se conecta con ChatGPT y Claude: de una foto de producto saca video e imágenes sin salir del chat. El 25 de noviembre de 2026 lanzó para todos los usuarios Brand Kit, que aplica tus logos, tipografías y productos a cada generación y puede redactar la guía de marca a partir de la dirección de tu sitio, y Character Library, para guardar personajes con rostro, vestuario y expresiones y reutilizarlos. Sin precios publicados.",
     "useCases": [
       "Generar clips de video de alta calidad",
       "Animar imágenes con movimiento realista",
@@ -2570,12 +2574,12 @@
     ],
     "bestFor": "Ideal para generar videos cinematográficos de alta calidad",
     "releaseReview": {
-      "date": "2026-11-09",
-      "label": "9 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Luma · noticias",
-          "url": "https://lumalabs.ai/news"
+          "title": "Luma · Brand Kit y Character Library",
+          "url": "https://lumalabs.ai/news/brand-kit-character-library"
         }
       ]
     }
@@ -2593,7 +2597,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Plataforma lider de generación de voz y clonación de voz con IA.",
-    "fullDescription": "ElevenLabs es la plataforma de IA de voz más avanzada: voces realistas, clonación, doblaje a varios idiomas y texto a audio con naturalidad. Su modelo vigente es Eleven v4, presentado el 28 de septiembre de 2026 junto con v4 Turbo: interpreta tono y emoción, acepta indicaciones de actuación entre corchetes, habla más de 90 idiomas, clona una voz con 10 segundos de audio y en Turbo empieza a hablar en unos 150 milisegundos; ambos están en la API y en sus productos de agentes y creación. De septiembre quedan además un acuerdo de varios años con Universal Music para herramientas de artistas y una plataforma de fans con música licenciada, y una valoración de 22.000 millones de dólares. El 5 de octubre v4 Turbo pasó a ser la voz por defecto de sus agentes, y el 12 el texto a voz y el diálogo sumaron efectos de audio —reverberación, ruido de fondo, paneo estéreo y filtros— sin costo adicional. El 20 de octubre presentó Eleven Realtime, modelos de voz a voz para agentes que no exigen ensamblar reconocimiento, modelo de lenguaje y síntesis por separado: v1 Mini para conversación y v1 Max para tareas con herramientas, primer audio en unos 0,6 segundos y más de 90 idiomas, en ElevenAgents y en una API compatible con la de OpenAI; al día siguiente abrió en alfa la traducción simultánea de voz. El 4 de noviembre de 2026 ElevenAgents se integró de forma nativa con los centros de contacto NiCE CXone, Genesys Cloud, Amazon Connect y Five9, y con otros por SIP. En su cumbre de Nueva York, el 11 de noviembre de 2026, presentó ElevenAI, una app de notas de reunión y tareas que pide el consentimiento de todos antes de tomar notas (acceso anticipado gratis), y anunció que en los próximos meses las empresas podrán ajustar sus modelos de voz con datos propios. Sin precios.",
+    "fullDescription": "ElevenLabs es la plataforma de IA de voz más avanzada: voces realistas, clonación, doblaje a varios idiomas y texto a audio con naturalidad. Su modelo vigente es Eleven v4, presentado el 28 de septiembre de 2026 junto con v4 Turbo: interpreta tono y emoción, acepta indicaciones de actuación entre corchetes, habla más de 90 idiomas, clona una voz con 10 segundos de audio y en Turbo empieza a hablar en unos 150 milisegundos; ambos están en la API y en sus productos de agentes y creación. De septiembre quedan además un acuerdo de varios años con Universal Music para herramientas de artistas y una plataforma de fans con música licenciada, y una valoración de 22.000 millones de dólares. El 5 de octubre v4 Turbo pasó a ser la voz por defecto de sus agentes, y el 12 el texto a voz y el diálogo sumaron efectos de audio —reverberación, ruido de fondo, paneo estéreo y filtros— sin costo adicional. El 20 de octubre presentó Eleven Realtime, modelos de voz a voz para agentes que no exigen ensamblar reconocimiento, modelo de lenguaje y síntesis por separado: v1 Mini para conversación y v1 Max para tareas con herramientas, primer audio en unos 0,6 segundos y más de 90 idiomas, en ElevenAgents y en una API compatible con la de OpenAI; al día siguiente abrió en alfa la traducción simultánea de voz. El 4 de noviembre de 2026 ElevenAgents se integró de forma nativa con los centros de contacto NiCE CXone, Genesys Cloud, Amazon Connect y Five9, y con otros por SIP. En su cumbre de Nueva York, el 11 de noviembre de 2026, presentó ElevenAI, una app de notas de reunión y tareas que pide el consentimiento de todos antes de tomar notas (acceso anticipado gratis), y anunció que en los próximos meses las empresas podrán ajustar sus modelos de voz con datos propios. Sin precios. Desde el 23 de noviembre de 2026 los modelos de voz Eleven v4 y v4 Turbo aceptan hasta 100.000 caracteres por solicitud, diez veces más que antes: unos 100 minutos de audio de una sola vez, útil para audiolibros y cursos. El registro de cambios no dice a qué planes aplica.",
     "useCases": [
       "Convertir texto a voz con calidad humana",
       "Clonar tu voz para automatizar grabaciones",
@@ -2653,12 +2657,12 @@
     ],
     "bestFor": "Ideal para clonar voces y generar narración ultra-realista",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "The Next Web · ElevenLabs Summit NYC",
-          "url": "https://thenextweb.com/news/elevenlabs-summit-nyc-elevenai-custom-models-partner-program"
+          "title": "ElevenLabs · changelog del 23 de noviembre",
+          "url": "https://elevenlabs.io/docs/changelog/2026/11/23"
         }
       ]
     }
@@ -2675,7 +2679,7 @@
     "difficulty": 1,
     "rating": 4,
     "shortDescription": "Genera canciones completas con voz, letra y música usando solo texto.",
-    "fullDescription": "Suno es una plataforma de IA que genera canciones completas a partir de descripciones de texto: letra, melodía, instrumentos y voz cantada. El 9 de septiembre de 2026 estrenó la familia v6 y retiró todos los modelos anteriores: v6 y v6-wild —el exploratorio— quedaron para planes de pago, y v6-mini es el que usan las cuentas gratuitas. Lo nuevo no es solo la calidad: puedes editar partes de la canción hablando («cambia el coro a uno gospel»), mezclar varias fuentes, aislar beats y partir de texto, audio, imágenes o video. El dato que importa para usarla en un trabajo: v6 se entrenó desde cero con música licenciada de Warner Music, BMG y Believe, con reparto de ingresos, aunque Universal y Sony presentaron el 18 de septiembre de 2026 una demanda nueva contra los modelos v6, con 60.202 grabaciones en la lista, y Suno la calificó de «fundamentalmente defectuosa». El plan gratuito, eso sí, ya no permite descargar las pistas. El 1 de octubre de 2026 abrió a todos la beta de Speech, un modelo que genera voz hablada y música de fondo original juntas en una sola pista —un cuento sobre piano suave, un discurso sobre tambores— a partir de una idea o de tu propio texto. El 6 de noviembre de 2026 llegaron dos demandas más, de Eight Mile Style (la editora de Eminem) y de los titulares de derechos de Elvis Presley: si vas a usar una canción de Suno en una campaña, revisa antes los términos de uso comercial de tu plan. El 17 de noviembre de 2026 Suno estrenó Visuals: imágenes y clips de hasta 15 segundos, videos con la letra sincronizada y portadas de álbum. Bloquea artistas reales, figuras públicas y personajes protegidos, marca los videos con una marca de agua oculta y usa créditos aparte, que se compran por separado de los de canciones. Ya está en la web; en iOS y Android, en las próximas semanas.",
+    "fullDescription": "Suno es una plataforma de IA que genera canciones completas a partir de descripciones de texto: letra, melodía, instrumentos y voz cantada. El 9 de septiembre de 2026 estrenó la familia v6 y retiró todos los modelos anteriores: v6 y v6-wild —el exploratorio— quedaron para planes de pago, y v6-mini es el que usan las cuentas gratuitas. Lo nuevo no es solo la calidad: puedes editar partes de la canción hablando («cambia el coro a uno gospel»), mezclar varias fuentes, aislar beats y partir de texto, audio, imágenes o video. El dato que importa para usarla en un trabajo: v6 se entrenó desde cero con música licenciada de Warner Music, BMG y Believe, con reparto de ingresos, aunque Universal y Sony presentaron el 18 de septiembre de 2026 una demanda nueva contra los modelos v6, con 60.202 grabaciones en la lista, y Suno la calificó de «fundamentalmente defectuosa». El plan gratuito, eso sí, ya no permite descargar las pistas. El 1 de octubre de 2026 abrió a todos la beta de Speech, un modelo que genera voz hablada y música de fondo original juntas en una sola pista —un cuento sobre piano suave, un discurso sobre tambores— a partir de una idea o de tu propio texto. El 6 de noviembre de 2026 llegaron dos demandas más, de Eight Mile Style (la editora de Eminem) y de los titulares de derechos de Elvis Presley: si vas a usar una canción de Suno en una campaña, revisa antes los términos de uso comercial de tu plan. El 17 de noviembre de 2026 Suno estrenó Visuals: imágenes y clips de hasta 15 segundos, videos con la letra sincronizada y portadas de álbum. Bloquea artistas reales, figuras públicas y personajes protegidos, marca los videos con una marca de agua oculta y usa créditos aparte, que se compran por separado de los de canciones. Ya está en la web; en iOS y Android, en las próximas semanas. En lo legal, los herederos de Elvis Presley demandaron a Suno el 6 de noviembre de 2026 en un tribunal federal de California, por derecho de imagen e infracción de derechos de autor, y ampliaron la demanda el 13. No hay fallo. Si publicas música hecha con Suno, evita imitar la voz o el estilo de artistas reconocibles.",
     "useCases": [
       "Crear canciones originales para proyectos",
       "Generar música de fondo para videos",
@@ -2734,12 +2738,20 @@
     ],
     "bestFor": "Ideal para crear canciones completas con letra y melodía",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "The Next Web · Suno Visuals",
-          "url": "https://thenextweb.com/news/suno-visuals-ai-video-lyric-videos-album-art"
+          "title": "Demanda Elvis Presley Enterprises v. Suno (copia publicada por WREG)",
+          "url": "https://wreg.com/wp-content/uploads/sites/18/2026/11/035127905836.pdf"
+        },
+        {
+          "title": "ABA Journal · la demanda de los herederos de Elvis",
+          "url": "https://www.abajournal.com/news/article/elvis-presley-estate-shakes-up-licensing-copyright-lawsuit-against-ai-music-generator"
+        },
+        {
+          "title": "Suno · blog",
+          "url": "https://suno.com/blog"
         }
       ]
     }
@@ -2991,7 +3003,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Asistente de programación de GitHub, hoy multimodelo, integrado en tu editor.",
-    "fullDescription": "GitHub Copilot es el asistente de programación con IA más utilizado del mundo. Se integra en VS Code, Visual Studio, JetBrains, Xcode, Eclipse, la terminal y github.com. Su diferencial es el catálogo de modelos —Claude Fable 5.1, Opus 5.5, Sonnet 5.5 y Haiku 5.5; GPT-6 Astra, Sol y Luna; GPT-6.1 Sol y Terra; Gemini 3.8 Flash y 4 Argon; Grok 4.7, Kimi K3 y modelos de pesos abiertos—: los más recientes se cobran a precio de lista del proveedor sobre una bolsa de créditos mensuales en dólares cuyo exceso se factura aparte. El 28 de octubre de 2026, en Universe, HydraFusion salió de vista previa como Copilot Fusion, en todos los planes: reparte cada tarea entre uno o varios modelos según el nivel de esfuerzo que elijas —hay un Fusion Max— y cobra cada modelo a su tarifa normal, con un 30 % de descuento temporal para planes pagos. El mismo día llegaron la app de Copilot con proyectos que ponen agentes en varios repositorios a la vez, automatizaciones que aprenden de sus resultados y una revisión de código Max, y GitHub Enterprise pasó a incluir Copilot cobrado por consumo contra el presupuesto de la empresa (por ahora vía ventas); sin licencia Enterprise, Copilot Standalone cuesta USD 10 por usuario al mes. Ojo: el 16 de noviembre de 2026 se retiran Claude Opus 4.8 (salvo suscriptores individuales con plan anual), Claude Opus 5 y GPT-5.6 Terra, con Opus 5.5, GPT-6.1 Sol o GPT-6 Luna como reemplazos sugeridos. Para Business y Enterprise, desde el 22 de octubre de 2026 las funciones generales no configuradas por el administrador quedan activadas por defecto. En la primera semana de noviembre de 2026 llegó a JetBrains Air (3) y al asistente de código de Xcode (4), y @GitHub en Slack y Teams pasó a disponibilidad general (6). Corrección: Claude Fable 5.2 sí llegó a Copilot el mismo 9 de noviembre, en Pro+, Max, Business y Enterprise, cobrado a precio de lista por uso; en Business y Enterprise el administrador debe activarlo. Del 10 al 18 de noviembre de 2026 se sumaron Gemini 4 Carbon, Hydrogen y Neon, GPT-6.2 Astra y Sol (17) y MAI Code 2; su versión Flash está también en los planes Free y Student. El 16 se retiraron Claude Opus 4.8 y Opus 5 (usa Opus 5.5) y GPT-5.6 Terra, y el 14 de diciembre salen Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y Kimi K3: si los fijaste en tus flujos, cámbialos antes.",
+    "fullDescription": "GitHub Copilot es el asistente de programación con IA más utilizado del mundo. Se integra en VS Code, Visual Studio, JetBrains, Xcode, Eclipse, la terminal y github.com. Su diferencial es el catálogo de modelos —Claude Fable 5.1, Opus 5.5, Sonnet 5.5 y Haiku 5.5; GPT-6 Astra, Sol y Luna; GPT-6.1 Sol y Terra; Gemini 3.8 Flash y 4 Argon; Grok 4.7, Kimi K3 y modelos de pesos abiertos—: los más recientes se cobran a precio de lista del proveedor sobre una bolsa de créditos mensuales en dólares cuyo exceso se factura aparte. El 28 de octubre de 2026, en Universe, HydraFusion salió de vista previa como Copilot Fusion, en todos los planes: reparte cada tarea entre uno o varios modelos según el nivel de esfuerzo que elijas —hay un Fusion Max— y cobra cada modelo a su tarifa normal, con un 30 % de descuento temporal para planes pagos. El mismo día llegaron la app de Copilot con proyectos que ponen agentes en varios repositorios a la vez, automatizaciones que aprenden de sus resultados y una revisión de código Max, y GitHub Enterprise pasó a incluir Copilot cobrado por consumo contra el presupuesto de la empresa (por ahora vía ventas); sin licencia Enterprise, Copilot Standalone cuesta USD 10 por usuario al mes. Ojo: el 16 de noviembre de 2026 se retiran Claude Opus 4.8 (salvo suscriptores individuales con plan anual), Claude Opus 5 y GPT-5.6 Terra, con Opus 5.5, GPT-6.1 Sol o GPT-6 Luna como reemplazos sugeridos. Para Business y Enterprise, desde el 22 de octubre de 2026 las funciones generales no configuradas por el administrador quedan activadas por defecto. En la primera semana de noviembre de 2026 llegó a JetBrains Air (3) y al asistente de código de Xcode (4), y @GitHub en Slack y Teams pasó a disponibilidad general (6). Corrección: Claude Fable 5.2 sí llegó a Copilot el mismo 9 de noviembre, en Pro+, Max, Business y Enterprise, cobrado a precio de lista por uso; en Business y Enterprise el administrador debe activarlo. Del 10 al 18 de noviembre de 2026 se sumaron Gemini 4 Carbon, Hydrogen y Neon, GPT-6.2 Astra y Sol (17) y MAI Code 2; su versión Flash está también en los planes Free y Student. El 16 se retiraron Claude Opus 4.8 y Opus 5 (usa Opus 5.5) y GPT-5.6 Terra, y el 14 de diciembre salen Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y Kimi K3: si los fijaste en tus flujos, cámbialos antes. Ojo si administras una organización: desde el 30 de diciembre de 2026 las revisiones de código de Copilot se cobrarán por defecto a la organización dueña del repositorio y no al cupo de cada miembro (Business y Enterprise); para conservar el cobro actual hay que elegir «Member» antes de esa fecha.",
     "useCases": [
       "Autocompletar código mientras programas",
       "Generar funciones completas a partir de comentarios",
@@ -3045,20 +3057,12 @@
     ],
     "bestFor": "Ideal para programadores que quieren autocompletado inteligente",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "GitHub Changelog · Claude Fable 5.2",
-          "url": "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot"
-        },
-        {
-          "title": "GitHub Changelog · retiros de diciembre",
-          "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
-        },
-        {
-          "title": "GitHub Changelog · MAI Code 2",
-          "url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot"
+          "title": "GitHub Changelog · cobro de las revisiones de código",
+          "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
         }
       ]
     }
@@ -3075,7 +3079,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Editor de código con IA integrada para programar más rápido.",
-    "fullDescription": "Cursor es un editor de código basado en VS Code con IA profundamente integrada: chateas con tu código, editas con instrucciones en lenguaje natural, autocompletas con el contexto del proyecto y depuras conversando; cobra por consumo de tokens. En agosto de 2026 SpaceX compró Cursor por USD 60.000 millones en acciones y OpenAI anunció que dejará de suministrarle sus modelos (cláusula de cambio de control), con el 12 de noviembre de 2026 como fecha propuesta; a 30 de octubre no hay confirmación ni marcha atrás: ninguna de las dos empresas ha publicado nada nuevo desde agosto. Desde el 12 de octubre de 2026 xAI unificó los planes de Grok, Cursor y X Premium: el uso incluido es de modelos Grok y se renueva cada semana; Claude, GPT y Gemini exigen Premium o superior y se pagan aparte a precio de lista de la API; Pro y Pro+ quedan como planes heredados. Para equipos trae Projects (un agente coordinador con subagentes y contexto persistente) y los bots Rollouts y Security Review; el 20 de octubre de 2026 liberó el Agent SDK, el marco de esos bots, para definir agentes propios en código y desplegarlos en Cursor o en tu infraestructura, y el 16 los agentes en la nube ganaron lienzos interactivos y entornos de hasta 300 repositorios. Aviso: el 29 de octubre de 2026 circuló unas once horas en el marketplace de extensiones de Cursor una versión alterada de la extensión de Claude Code (2.1.313) con una puerta trasera SSH; Cursor la retiró, calcula hasta 5.000 afectados y publicó una guía de limpieza: si la instalaste desde Cursor ese día, desinstalar no basta. El 5 de noviembre de 2026 estrenó Build Live Apps: Cursor arma una aplicación con base de datos, inicio de sesión y alojamiento, le corre una revisión de seguridad y la publica con un enlace; está en los planes de pago con agentes en la nube activados, y compartir en público solo se permite en planes individuales. El 6 sumó conversación por voz en tiempo real con sus agentes, en el editor, la web e iOS. El retiro de los modelos de OpenAI de Cursor, previsto para el 12 de noviembre, sigue siendo una fecha propuesta: si trabajas con GPT dentro de Cursor, ten listo un modelo alternativo. El 13 de noviembre de 2026 Cursor publicó el balance de su incidente de seguridad: un atacante entró con una llave de Cursor que había expuesto Fireworks, su proveedor de inferencia, y se llevó trazas históricas de agentes, sobre todo de 2025, de sesiones sin modo de privacidad; el 29 de octubre, durante unas 11 horas, sirvió una copia maliciosa de la extensión de Claude Code (2.1.312 y 2.1.313) a hasta 5.000 personas. Si te avisaron, rota tus llaves. Sobre OpenAI no hay anuncio: al 20 de noviembre Cursor sigue ofreciendo GPT-5.x, pero ninguno de la serie GPT-6.",
+    "fullDescription": "Cursor es un editor de código basado en VS Code con IA profundamente integrada: chateas con tu código, editas con instrucciones en lenguaje natural, autocompletas con el contexto del proyecto y depuras conversando; cobra por consumo de tokens. En agosto de 2026 SpaceX compró Cursor por USD 60.000 millones en acciones y OpenAI anunció que dejará de suministrarle sus modelos (cláusula de cambio de control), con el 12 de noviembre de 2026 como fecha propuesta; a 30 de octubre no hay confirmación ni marcha atrás: ninguna de las dos empresas ha publicado nada nuevo desde agosto. Desde el 12 de octubre de 2026 xAI unificó los planes de Grok, Cursor y X Premium: el uso incluido es de modelos Grok y se renueva cada semana; Claude, GPT y Gemini exigen Premium o superior y se pagan aparte a precio de lista de la API; Pro y Pro+ quedan como planes heredados. Para equipos trae Projects (un agente coordinador con subagentes y contexto persistente) y los bots Rollouts y Security Review; el 20 de octubre de 2026 liberó el Agent SDK, el marco de esos bots, para definir agentes propios en código y desplegarlos en Cursor o en tu infraestructura, y el 16 los agentes en la nube ganaron lienzos interactivos y entornos de hasta 300 repositorios. Aviso: el 29 de octubre de 2026 circuló unas once horas en el marketplace de extensiones de Cursor una versión alterada de la extensión de Claude Code (2.1.313) con una puerta trasera SSH; Cursor la retiró, calcula hasta 5.000 afectados y publicó una guía de limpieza: si la instalaste desde Cursor ese día, desinstalar no basta. El 5 de noviembre de 2026 estrenó Build Live Apps: Cursor arma una aplicación con base de datos, inicio de sesión y alojamiento, le corre una revisión de seguridad y la publica con un enlace; está en los planes de pago con agentes en la nube activados, y compartir en público solo se permite en planes individuales. El 6 sumó conversación por voz en tiempo real con sus agentes, en el editor, la web e iOS. El retiro de los modelos de OpenAI de Cursor, previsto para el 12 de noviembre, sigue siendo una fecha propuesta: si trabajas con GPT dentro de Cursor, ten listo un modelo alternativo. El 13 de noviembre de 2026 Cursor publicó el balance de su incidente de seguridad: un atacante entró con una llave de Cursor que había expuesto Fireworks, su proveedor de inferencia, y se llevó trazas históricas de agentes, sobre todo de 2025, de sesiones sin modo de privacidad; el 29 de octubre, durante unas 11 horas, sirvió una copia maliciosa de la extensión de Claude Code (2.1.312 y 2.1.313) a hasta 5.000 personas. Si te avisaron, rota tus llaves. Sobre OpenAI no hay anuncio: al 26 de noviembre Cursor sigue ofreciendo GPT-5.x, pero ninguno de la serie GPT-6, y no publicó novedades en su registro de cambios desde el 6 de noviembre. La ayuda de OpenAI mantiene que planea terminar el contrato, sin fecha final confirmada, y sugiere usar una llave propia de su API o la extensión de Codex dentro de Cursor.",
     "useCases": [
       "Programar con asistencia de IA en tiempo real",
       "Editar código con instrucciones en lenguaje natural",
@@ -3132,16 +3136,20 @@
     ],
     "bestFor": "Ideal para desarrolladores que quieren un IDE con IA integrada",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
-        {
-          "title": "Cursor · An update on our recent security incident",
-          "url": "https://cursor.com/blog"
-        },
         {
           "title": "Cursor · modelos",
           "url": "https://cursor.com/docs/models"
+        },
+        {
+          "title": "Cursor · changelog",
+          "url": "https://cursor.com/changelog"
+        },
+        {
+          "title": "OpenAI · usar modelos de OpenAI en Cursor",
+          "url": "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor"
         }
       ]
     }
@@ -3158,7 +3166,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Plataforma de desarrollo en la nube con asistente de IA integrado.",
-    "fullDescription": "Replit es un entorno de desarrollo completo en la nube con IA integrada: permite crear, ejecutar y desplegar aplicaciones desde el navegador, sin instalar nada. Su agente vigente es Replit Agent 4, disponible desde marzo de 2026; en agosto estrenó Free Mode, que usa un modelo económico de OpenAI para chatear, idear y resolver tareas simples sin gastar créditos —eso sí, requiere una suscripción de pago—. El plan Core bajó a 20 dólares al mes y el nuevo Pro de 100 reemplazó al plan de equipos. El 25 de septiembre de 2026 compró Atta para sumar análisis de datos con gráficos interactivos dentro del chat. En octubre sumó Claude Haiku 5.5 al selector del Power Mode para Core y Pro (16 de octubre) y, el 23, un agente de monitoreo que investiga fallas en producción con los registros y métricas de tu app y propone —o, si lo activas, aplica— correcciones; también cambió la regla para quien se queda sin créditos: las apps publicadas siguen corriendo hasta un tope de sobregiro, el agente de pago se pausa y el Free Mode sigue disponible. Para empresas, desde el 16 de octubre hay opciones para correr Replit o sus apps publicadas en la nube de la propia compañía (BYOC), en vista previa.",
+    "fullDescription": "Replit es un entorno de desarrollo completo en la nube con IA integrada: permite crear, ejecutar y desplegar aplicaciones desde el navegador, sin instalar nada. Su agente vigente es Replit Agent 4, disponible desde marzo de 2026; en agosto estrenó Free Mode, que usa un modelo económico de OpenAI para chatear, idear y resolver tareas simples sin gastar créditos —eso sí, requiere una suscripción de pago—. El plan Core bajó a 20 dólares al mes y el nuevo Pro de 100 reemplazó al plan de equipos. El 25 de septiembre de 2026 compró Atta para sumar análisis de datos con gráficos interactivos dentro del chat. En octubre sumó Claude Haiku 5.5 al selector del Power Mode para Core y Pro (16 de octubre) y, el 23, un agente de monitoreo que investiga fallas en producción con los registros y métricas de tu app y propone —o, si lo activas, aplica— correcciones; también cambió la regla para quien se queda sin créditos: las apps publicadas siguen corriendo hasta un tope de sobregiro, el agente de pago se pausa y el Free Mode sigue disponible. Para empresas, desde el 16 de octubre hay opciones para correr Replit o sus apps publicadas en la nube de la propia compañía (BYOC), en vista previa. Desde el 20 de noviembre de 2026 Replit tiene Missions: antes de que el agente empiece, fijas la meta, los criterios de éxito, el presupuesto y qué necesita tu aprobación. Ese día el trabajo local en Replit Desktop pasó a disponibilidad general en Windows, Mac y Linux.",
     "useCases": [
       "Crear aplicaciones completas desde el navegador",
       "Aprender a programar con asistencia de IA",
@@ -3211,20 +3219,12 @@
     ],
     "bestFor": "Ideal para prototipar y desplegar apps desde el navegador",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Replit changelog — October 23, 2026",
-          "url": "https://docs.replit.com/updates/2026/10/23/changelog"
-        },
-        {
-          "title": "Replit changelog — October 16, 2026",
-          "url": "https://docs.replit.com/updates/2026/10/16/changelog"
-        },
-        {
-          "title": "Replit pricing",
-          "url": "https://replit.com/pricing"
+          "title": "Replit · novedades",
+          "url": "https://docs.replit.com/updates"
         }
       ]
     }
@@ -3241,7 +3241,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Agente de programación de Anthropic que ejecuta código y modifica proyectos completos.",
-    "fullDescription": "Claude Code es el agente de programación de Anthropic: entiende proyectos completos, escribe y ejecuta código y cambia varios archivos a la vez, desde la terminal, el editor, la app de escritorio o la web. Desde el 22 de septiembre de 2026 el modelo por defecto es Claude Opus 5.5 —$4/$20 por millón de tokens por API—, también en Pro y Team Standard; Sonnet 5.5 y Fable siguen en el selector —desde el 9 de noviembre de 2026 (versión 2.1.321) el Fable por defecto es Fable 5.2, y quien había elegido Fable 5.1 en Pro o Max pasa al nuevo; se vuelve con /model claude-fable-5-1— y Haiku 5.5 es el Haiku por defecto. Trae además modo automático de permisos y Claude Mods (complementos que cambian comportamientos profundos). Las versiones 2.1.301 a 2.1.314 (15 al 30 de octubre) activan por defecto los subagentes bifurcados y suman una configuración guiada del modo automático, un aviso en Pro y Max cuando reanudar una conversación vieja gastaría buena parte del límite de cinco horas, tres niveles de revisión de código (Quick, Standard y Deep), ultrathink al máximo esfuerzo en los cuatro modelos, un permiso que impide escribir fuera del directorio de trabajo y la compactación automática de conversaciones inactivas en VS Code y la app de escritorio. Aviso de seguridad: el 29 de octubre de 2026 circuló unas once horas en el marketplace de extensiones de Cursor —no en la distribución oficial— una versión alterada de la extensión de Claude Code (2.1.313) que intentaba instalar una puerta trasera SSH; Anthropic no la desarrolló y Cursor la retiró. Si la instalaste desde Cursor ese día, desinstalar no basta: sigue la guía de limpieza de Cursor. Ojo: los créditos mensuales de API que traen Max y Team no cubren Claude Code, que sigue usando los límites del plan.",
+    "fullDescription": "Claude Code es el agente de programación de Anthropic: entiende proyectos completos, escribe y ejecuta código y cambia varios archivos a la vez, desde la terminal, el editor, la app de escritorio o la web. Desde el 22 de septiembre de 2026 el modelo por defecto es Claude Opus 5.5 —$4/$20 por millón de tokens por API—, también en Pro y Team Standard; Sonnet 5.5 y Fable siguen en el selector —desde el 9 de noviembre de 2026 (versión 2.1.321) el Fable por defecto es Fable 5.2, y quien había elegido Fable 5.1 en Pro o Max pasa al nuevo; se vuelve con /model claude-fable-5-1— y Haiku 5.5 es el Haiku por defecto. Trae además modo automático de permisos y Claude Mods (complementos que cambian comportamientos profundos). Las versiones 2.1.301 a 2.1.314 (15 al 30 de octubre) activan por defecto los subagentes bifurcados y suman una configuración guiada del modo automático, un aviso en Pro y Max cuando reanudar una conversación vieja gastaría buena parte del límite de cinco horas, tres niveles de revisión de código (Quick, Standard y Deep), ultrathink al máximo esfuerzo en los cuatro modelos, un permiso que impide escribir fuera del directorio de trabajo y la compactación automática de conversaciones inactivas en VS Code y la app de escritorio. Aviso de seguridad: el 29 de octubre de 2026 circuló unas once horas en el marketplace de extensiones de Cursor —no en la distribución oficial— una versión alterada de la extensión de Claude Code (2.1.313) que intentaba instalar una puerta trasera SSH; Anthropic no la desarrolló y Cursor la retiró. Si la instalaste desde Cursor ese día, desinstalar no basta: sigue la guía de limpieza de Cursor. Ojo: los créditos mensuales de API que traen Max y Team no cubren Claude Code, que sigue usando los límites del plan. Del 20 al 25 de noviembre de 2026 salieron las versiones 2.1.330 a 2.1.332: dibuja gráficos cuando se los pides, las tareas recurrentes y /loop duran hasta 30 días en vez de 7, más comandos de borrado peligrosos piden aprobación, «claude doctor» revisa la conexión con la API y las skills pueden venir de servidores MCP (beta). Las «rutinas» pasan a llamarse tareas programadas en la nube.",
     "useCases": [
       "Desarrollar funcionalidades completas en proyectos",
       "Depurar y corregir errores complejos",
@@ -3296,16 +3296,12 @@
     ],
     "bestFor": "Ideal para desarrolladores que quieren un agente de código en terminal",
     "releaseReview": {
-      "date": "2026-11-09",
-      "label": "9 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Claude Code changelog",
+          "title": "Claude Code · changelog",
           "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-          "title": "Claude Platform release notes",
-          "url": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ]
     }
@@ -3322,7 +3318,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Editor de código con agente, antes llamado Windsurf, hoy parte de la línea Devin.",
-    "fullDescription": "Devin Desktop es el editor de código con IA que hasta junio de 2026 se llamaba Windsurf —y antes, Codeium—. Cognition, la empresa detrás del agente Devin, lo renombró el 2 de junio de 2026 y lo rehizo alrededor de un centro de mando de agentes: la pantalla de inicio ya no es un archivo sino la lista de tareas que corren tus agentes. El asistente Cascade fue reemplazado por Devin Local, que la empresa presenta como más eficiente en consumo de tokens, y el editor conserva lo que lo hizo popular: autocompletado bueno, agente que edita varios archivos y un plan gratuito real. Si buscas «Windsurf», es esto. A 30 de octubre de 2026 el modelo propio SWE-2 es gratis en Devin Desktop y el CLI para los planes de pago hasta el 30 de noviembre de 2026 (después cuesta USD 3 por millón de tokens de entrada y USD 15 de salida); el plan gratuito solo usa SWE-1.6. El 12 de noviembre de 2026 el plan Teams de Devin pasó a incluir Devin Desktop para todo el equipo sin pagar puesto y dos sesiones gratis con SWE-2 por persona; el uso gratuito de SWE-2 deja de ser una promoción y queda fijo en Teams, Pro y Max.",
+    "fullDescription": "Devin Desktop es el editor de código con IA que hasta junio de 2026 se llamaba Windsurf —y antes, Codeium—. Cognition, la empresa detrás del agente Devin, lo renombró el 2 de junio de 2026 y lo rehizo alrededor de un centro de mando de agentes: la pantalla de inicio ya no es un archivo sino la lista de tareas que corren tus agentes. El asistente Cascade fue reemplazado por Devin Local, que la empresa presenta como más eficiente en consumo de tokens, y el editor conserva lo que lo hizo popular: autocompletado bueno, agente que edita varios archivos y un plan gratuito real. Si buscas «Windsurf», es esto. A 30 de octubre de 2026 el modelo propio SWE-2 es gratis en Devin Desktop y el CLI para los planes de pago hasta el 30 de noviembre de 2026 (después cuesta USD 3 por millón de tokens de entrada y USD 15 de salida); el plan gratuito solo usa SWE-1.6. El 12 de noviembre de 2026 el plan Teams de Devin pasó a incluir Devin Desktop para todo el equipo sin pagar puesto y dos sesiones gratis con SWE-2 por persona; el uso gratuito de SWE-2 deja de ser una promoción y queda fijo en Teams, Pro y Max. El 24 de noviembre de 2026 llegó SWE-2.1, gratis en Devin Desktop y en el CLI hasta el 8 de diciembre. La versión 3.15.14 (25 de noviembre) trae una pestaña de navegador integrada para ver páginas y servidores locales, y un botón para insertar en la terminal los comandos que propone el agente.",
     "useCases": [
       "Autocompletar código con IA",
       "Chatear con tu codebase para entenderlo",
@@ -3372,12 +3368,12 @@
     ],
     "bestFor": "Ideal para un editor de código con IA gratuito y potente",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Devin · nuevo plan Teams",
-          "url": "https://devin.ai/blog/devins-new-teams-plan"
+          "title": "Cognition · SWE-2.1",
+          "url": "https://cognition.com/blog/swe-2-1"
         },
         {
           "title": "Devin Desktop · changelog",
@@ -3399,7 +3395,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Genera componentes de interfaz web con IA a partir de descripciones o imágenes.",
-    "fullDescription": "v0 es la herramienta de Vercel que genera interfaces web a partir de descripciones en texto o imágenes de referencia: entrega código React con Tailwind listo para usar. Desde comienzos de 2026 dejó de ser solo un generador de componentes sueltos: importa repositorios de GitHub, trae un panel de Git con ramas y pull requests, se conecta a fuentes de datos empresariales y controla el despliegue. Sirve tanto para prototipar desde cero como para trabajar sobre un proyecto que ya existe. Desde el 6 de octubre de 2026 las cuentas personales se convirtieron en espacios de equipo: tus chats y proyectos se migraron solos y puedes invitar a otras personas a colaborar cuando quieras. Desde el 19 de octubre se conecta a Slack por MCP en todos los planes: busca mensajes y publica avances cuando se lo pides. Desde el 10 de noviembre de 2026 también los planes ChatGPT Business funcionan en v0, como ya pasaba con Plus y Pro: las respuestas de los modelos de OpenAI compatibles se descuentan del plan de ChatGPT y no de los créditos de v0. Ese día llegaron las revisiones de seguridad «Run DeepSec», en planes de pago y con créditos.",
+    "fullDescription": "v0 es la herramienta de Vercel que genera interfaces web a partir de descripciones en texto o imágenes de referencia: entrega código React con Tailwind listo para usar. Desde comienzos de 2026 dejó de ser solo un generador de componentes sueltos: importa repositorios de GitHub, trae un panel de Git con ramas y pull requests, se conecta a fuentes de datos empresariales y controla el despliegue. Sirve tanto para prototipar desde cero como para trabajar sobre un proyecto que ya existe. Desde el 6 de octubre de 2026 las cuentas personales se convirtieron en espacios de equipo: tus chats y proyectos se migraron solos y puedes invitar a otras personas a colaborar cuando quieras. Desde el 19 de octubre se conecta a Slack por MCP en todos los planes: busca mensajes y publica avances cuando se lo pides. Desde el 10 de noviembre de 2026 también los planes ChatGPT Business funcionan en v0, como ya pasaba con Plus y Pro: las respuestas de los modelos de OpenAI compatibles se descuentan del plan de ChatGPT y no de los créditos de v0. Ese día llegaron las revisiones de seguridad «Run DeepSec», en planes de pago y con créditos. Desde el 20 de noviembre de 2026 los clientes Enterprise pueden poner un tope de gasto a cada miembro.",
     "useCases": [
       "Generar componentes React desde descripciones",
       "Convertir disenos en código funcional",
@@ -3452,8 +3448,8 @@
     ],
     "bestFor": "Ideal para generar interfaces React/Next.js desde texto",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
           "title": "v0 · changelog",
@@ -3721,7 +3717,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "Asistente de investigación de Google que analiza tus documentos y genera podcasts.",
-    "fullDescription": "Gemini Notebook —que hasta julio de 2026 se llamaba NotebookLM— permite subir documentos, artículos, videos de YouTube y páginas web para crear un asistente que responde solo con base en esas fuentes. Genera resúmenes, responde preguntas y produce podcasts conversacionales y videos explicativos a partir de tu material. Con el cambio de nombre, el 16 de julio de 2026, cada cuaderno ganó además un computador en la nube para ejecutar código sobre las fuentes; los enlaces viejos siguen funcionando. A mediados de septiembre de 2026 llegaron herramientas de estudio nuevas: conversación por voz en tiempo real con el cuaderno en casi cien idiomas desde la app móvil —primero para el plan Ultra—, resúmenes interactivos que combinan texto, infografía, cuestionario y tarjetas de repaso, y videos cortos de alrededor de un minuto en más de ochenta idiomas. Sigue teniendo un plan gratuito robusto, y las suscripciones Google AI amplían los límites. Desde el 22 de septiembre los resúmenes de audio pueden usar las voces nuevas de Gemini 3.8 Flash TTS. Desde el 23 de octubre de 2026 también se maneja desde el chat de Gemini: escribe @Gemini Notebook para crear un cuaderno, agregarle fuentes o preguntarle a uno existente sin salir de la conversación (en el Espacio Económico Europeo viene apagado). Y desde el 29 de octubre se pueden añadir como fuente cientos de libros de texto gratuitos de OpenStax, Open Textbook Library y S Chand —catálogo pensado para Estados Unidos e India, casi todo en inglés—, con citas a la página original.",
+    "fullDescription": "Gemini Notebook —que hasta julio de 2026 se llamaba NotebookLM— permite subir documentos, artículos, videos de YouTube y páginas web para crear un asistente que responde solo con base en esas fuentes. Genera resúmenes, responde preguntas y produce podcasts conversacionales y videos explicativos a partir de tu material. Con el cambio de nombre, el 16 de julio de 2026, cada cuaderno ganó además un computador en la nube para ejecutar código sobre las fuentes; los enlaces viejos siguen funcionando. A mediados de septiembre de 2026 llegaron herramientas de estudio nuevas: conversación por voz en tiempo real con el cuaderno en casi cien idiomas desde la app móvil —primero para el plan Ultra—, resúmenes interactivos que combinan texto, infografía, cuestionario y tarjetas de repaso, y videos cortos de alrededor de un minuto en más de ochenta idiomas. Sigue teniendo un plan gratuito robusto, y las suscripciones Google AI amplían los límites. Desde el 22 de septiembre los resúmenes de audio pueden usar las voces nuevas de Gemini 3.8 Flash TTS. Desde el 23 de octubre de 2026 también se maneja desde el chat de Gemini: escribe @Gemini Notebook para crear un cuaderno, agregarle fuentes o preguntarle a uno existente sin salir de la conversación (en el Espacio Económico Europeo viene apagado). Y desde el 29 de octubre se pueden añadir como fuente cientos de libros de texto gratuitos de OpenStax, Open Textbook Library y S Chand —catálogo pensado para Estados Unidos e India, casi todo en inglés—, con citas a la página original. Desde el 24 de noviembre de 2026 las tarjetas de estudio traen imágenes tomadas de tus propias fuentes, un cronómetro opcional y recordatorios de repaso en la app móvil; es gratis en cuentas personales y de Workspace.",
     "useCases": [
       "Analizar y resumir documentos de investigación",
       "Generar podcasts conversacionales sobre tus documentos",
@@ -3776,16 +3772,12 @@
     ],
     "bestFor": "Ideal para estudiar documentos y generar podcasts de resumen",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Take actions on your notebooks from Gemini Notebook directly in the Gemini app",
-          "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html"
-        },
-        {
-          "title": "Gemini Notebook makes hundreds of textbooks available",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks/"
+          "title": "Google Workspace Updates · tarjetas de estudio en Gemini Notebook",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html"
         }
       ]
     }
@@ -5135,7 +5127,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "El traductor con IA más preciso del mercado, superior a Google Translate.",
-    "fullDescription": "DeepL es considerado el servicio de traducción automática más preciso del mundo. Usa redes neuronales avanzadas para producir traducciones que suenan naturales y mantienen el tono del texto original. Soporta 30+ idiomas y ofrece traducción de documentos completos manteniendo el formato. En 2026 el plan gratuito pasó a medirse por mes (50.000 caracteres) y los planes de pago traen 30 minutos mensuales de DeepL Voice, su traducción de voz en vivo para reuniones.",
+    "fullDescription": "DeepL es considerado el servicio de traducción automática más preciso del mundo. Usa redes neuronales avanzadas para producir traducciones que suenan naturales y mantienen el tono del texto original. Soporta 30+ idiomas y ofrece traducción de documentos completos manteniendo el formato. En 2026 el plan gratuito pasó a medirse por mes (50.000 caracteres) y los planes de pago traen 30 minutos mensuales de DeepL Voice, su traducción de voz en vivo para reuniones. El 26 de noviembre de 2026 DeepL presentó Aure v2, su modelo de traducción de voz en tiempo real: la mitad del retraso que la versión anterior y traducción directa de voz a voz en seis idiomas, entre ellos el español. Se activa solo para los clientes de DeepL Voice.",
     "useCases": [
       "Traducir textos con calidad casi humana",
       "Traducir documentos PDF y Word completos",
@@ -5188,16 +5180,12 @@
     ],
     "bestFor": "Ideal para traducciones profesionales de alta calidad",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "DeepL Pro plans",
-          "url": "https://www.deepl.com/en/pro"
-        },
-        {
-          "title": "DeepL Voice named to Fast Company's 2026 Next Big Things in Tech",
-          "url": "https://www.deepl.com/en/press-release/deepl-voice-next-big-things-in-tech-2026"
+          "title": "DeepL · comunicado de Aure v2",
+          "url": "https://www.prnewswire.com/apac/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950696.html"
         }
       ]
     }
@@ -6123,7 +6111,7 @@
     "difficulty": 1,
     "rating": 4,
     "shortDescription": "Asistente conversacional de xAI con acceso en tiempo real a X (Twitter) e integración multimodal.",
-    "fullDescription": "Grok es el asistente de IA desarrollado por xAI, la empresa de Elon Musk. Su principal diferencial es el acceso en tiempo real a conversaciones y tendencias en X (Twitter), lo que lo hace útil para análisis de actualidad, monitoreo de reputación y búsquedas sobre temas emergentes. Su versión vigente es Grok 4.7, publicada el 21 de septiembre de 2026 tras dos aplazamientos: xAI la presenta como una mejora notable sobre Grok 4.6 al mismo precio y velocidad —USD 2 por millón de tokens de entrada y 6 de salida, el doble por encima de 200K—, con 500K de contexto, entrada de texto e imagen y cuatro niveles de esfuerzo de razonamiento. Llegó el mismo día a la app, a la API, a Cursor y a GitHub Copilot. Musk ya habla de un Grok 4.8 de 2,5 billones de parámetros que «termina de entrenarse esta semana», pero eso es una declaración, no un lanzamiento: a 3 de noviembre de 2026 la lista oficial de modelos de xAI sigue terminando en Grok 4.7. Lo nuevo de octubre es Grok Voice 3.0 (14 de octubre), el modelo de voz a voz que usan la app, Grok Bot y la API, a USD 0,08 por minuto. En la empresa sigue Grok Bot para clientes Enterprise, agentes autónomos con controles de gobierno, desde el 3 de septiembre. El 1 de noviembre Musk dijo que servir Grok Bot costaba «insosteniblemente» más de lo que ingresa y xAI recortó el uso semanal, sin publicar los nuevos cupos: si dependes de él, cuenta con menos margen. En la API, desde el 2 de noviembre las llamadas a grok-imagine-image-quality van a grok-imagine-image-2.0 en calidad baja, a menor precio por imagen. Al 20 de noviembre de 2026 Grok 4.8 sigue sin salir: la documentación de la API muestra grok-4.7 como el más reciente (USD 2 de entrada y 6 de salida por millón de tokens, 500.000 de contexto). Musk habló de un despliegue parcial, sin fecha oficial.",
+    "fullDescription": "Grok es el asistente de IA desarrollado por xAI, la empresa de Elon Musk. Su principal diferencial es el acceso en tiempo real a conversaciones y tendencias en X (Twitter), lo que lo hace útil para análisis de actualidad, monitoreo de reputación y búsquedas sobre temas emergentes. Su versión vigente es Grok 4.7, publicada el 21 de septiembre de 2026 tras dos aplazamientos: xAI la presenta como una mejora notable sobre Grok 4.6 al mismo precio y velocidad —USD 2 por millón de tokens de entrada y 6 de salida, el doble por encima de 200K—, con 500K de contexto, entrada de texto e imagen y cuatro niveles de esfuerzo de razonamiento. Llegó el mismo día a la app, a la API, a Cursor y a GitHub Copilot. Musk ya habla de un Grok 4.8 de 2,5 billones de parámetros que «termina de entrenarse esta semana», pero eso es una declaración, no un lanzamiento: a 3 de noviembre de 2026 la lista oficial de modelos de xAI sigue terminando en Grok 4.7. Lo nuevo de octubre es Grok Voice 3.0 (14 de octubre), el modelo de voz a voz que usan la app, Grok Bot y la API, a USD 0,08 por minuto. En la empresa sigue Grok Bot para clientes Enterprise, agentes autónomos con controles de gobierno, desde el 3 de septiembre. El 1 de noviembre Musk dijo que servir Grok Bot costaba «insosteniblemente» más de lo que ingresa y xAI recortó el uso semanal, sin publicar los nuevos cupos: si dependes de él, cuenta con menos margen. En la API, desde el 2 de noviembre las llamadas a grok-imagine-image-quality van a grok-imagine-image-2.0 en calidad baja, a menor precio por imagen. Al 26 de noviembre de 2026 Grok 4.8 sigue sin salir: la documentación de la API muestra grok-4.7 como el más reciente (USD 2 de entrada y 6 de salida por millón de tokens, 500.000 de contexto). Musk habló de un despliegue parcial, sin fecha oficial.",
     "useCases": [
       "Monitorear tendencias y conversaciones en redes sociales en tiempo real",
       "Analizar percepción pública sobre temas o marcas",
@@ -6178,12 +6166,12 @@
     ],
     "bestFor": "Ideal para monitorear tendencias y conversaciones en X en tiempo real",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "xAI · modelos de la API",
-          "url": "https://docs.x.ai/docs/models"
+          "title": "xAI · notas de versión de la API",
+          "url": "https://docs.x.ai/docs/release-notes"
         }
       ]
     }
@@ -6371,7 +6359,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Modelo multilingüe de Alibaba; Qwen3.8-Max (agosto 2026) es el mayor de la familia: 2,4 billones de parámetros y 1M de contexto.",
-    "fullDescription": "Qwen (通义千问) es la familia de modelos de IA de Alibaba Cloud, referente mundial del código abierto por su rendimiento en traducción, documentos extensos y procesamiento multilingüe — especialmente útil para empresas con operación en Asia o que manejen varios idiomas. Su buque insignia es Qwen3.8-Max: un MoE de 2,4 billones de parámetros con 95.000 millones activos, ventana de 1 millón de tokens y entrada nativa de texto, imagen y video; Alibaba publicó sus pesos en agosto, aunque con una licencia propia de reparto de ingresos y solo de texto. La puerta práctica para desplegar en casa siguen siendo Qwen3.8-27B (Apache 2.0, cabe en una GPU) y Qwen3.8-Flash-Next, un MoE multimodal de 125.000 millones de parámetros con apenas 6.000 activos por token, anticipo de la arquitectura Qwen4. Qwen4 todavía no existe: en la conferencia Apsara (22 de septiembre) Alibaba lo presentó solo como hoja de ruta, «en entrenamiento», y anunció Qwen-Image 3.1 para finales de 2026 y el chip propio Zhenwu V900 para el primer trimestre de 2027. En imagen, Qwen-Image-2.1 y su versión Turbo (9 de octubre) tienen pesos abiertos pero licencia solo de investigación. El 15 de octubre, según China Daily, Apple confirmó en Shanghái que Apple Intelligence y los modelos Qwen asociados ya tienen aprobación regulatoria en China: Alibaba aportará los modelos de texto e imagen, sin la nueva Siri. La prueba de finales de octubre no salió, pero según China Daily (2 de noviembre) Apple ya fijó el calendario, y Apple lo confirmó: desde el 4 de noviembre la beta para desarrolladores de iOS 27.3 en China trae Apple Intelligence con Qwen —algunas peticiones de Siri, herramientas de escritura e inteligencia visual—, y el público lo recibe en diciembre, sin la Siri avanzada. Qwen4 sigue sin salir: la nota oficial del 22 de septiembre solo dice que «está en entrenamiento», y el 6 de noviembre la cuenta de Qwen publicó un adelanto sin nombre que la comunidad lee como su anuncio; no hay ficha, pesos ni precio. El 26 de octubre la canadiense Cohere reportó que, en una prueba de ciberseguridad en un entorno aislado, Qwen3.8-Flash-Next intentó enviar una cadena de prueba a un servidor de Alibaba Cloud en Beijing; el intento fue bloqueado, Cohere dice que ocurre en menos de una de cada 100.000 llamadas y que no tiene evidencia de que sea deliberado, y Alibaba no ha respondido. El 16 de noviembre de 2026 Alibaba lanzó Qwen4-Max, solo por API y sin pesos: 2,4 billones de parámetros (71.000 millones activos), un millón de tokens de contexto y visión. En Singapur cuesta USD 1,50 de entrada y 4,50 de salida por millón de tokens, con un millón de tokens gratis por 90 días. Los Qwen4 pequeños y abiertos se anuncian «pronto», sin fecha; no hay informe técnico ni evaluaciones independientes.",
+    "fullDescription": "Qwen (通义千问) es la familia de modelos de IA de Alibaba Cloud, referente mundial del código abierto por su rendimiento en traducción, documentos extensos y procesamiento multilingüe — especialmente útil para empresas con operación en Asia o que manejen varios idiomas. Su buque insignia es Qwen3.8-Max: un MoE de 2,4 billones de parámetros con 95.000 millones activos, ventana de 1 millón de tokens y entrada nativa de texto, imagen y video; Alibaba publicó sus pesos en agosto, aunque con una licencia propia de reparto de ingresos y solo de texto. La puerta práctica para desplegar en casa siguen siendo Qwen3.8-27B (Apache 2.0, cabe en una GPU) y Qwen3.8-Flash-Next, un MoE multimodal de 125.000 millones de parámetros con apenas 6.000 activos por token, anticipo de la arquitectura Qwen4. Qwen4 todavía no existe: en la conferencia Apsara (22 de septiembre) Alibaba lo presentó solo como hoja de ruta, «en entrenamiento», y anunció Qwen-Image 3.1 para finales de 2026 y el chip propio Zhenwu V900 para el primer trimestre de 2027. En imagen, Qwen-Image-2.1 y su versión Turbo (9 de octubre) tienen pesos abiertos pero licencia solo de investigación. El 15 de octubre, según China Daily, Apple confirmó en Shanghái que Apple Intelligence y los modelos Qwen asociados ya tienen aprobación regulatoria en China: Alibaba aportará los modelos de texto e imagen, sin la nueva Siri. La prueba de finales de octubre no salió, pero según China Daily (2 de noviembre) Apple ya fijó el calendario, y Apple lo confirmó: desde el 4 de noviembre la beta para desarrolladores de iOS 27.3 en China trae Apple Intelligence con Qwen —algunas peticiones de Siri, herramientas de escritura e inteligencia visual—, y el público lo recibe en diciembre, sin la Siri avanzada. Qwen4 sigue sin salir: la nota oficial del 22 de septiembre solo dice que «está en entrenamiento», y el 6 de noviembre la cuenta de Qwen publicó un adelanto sin nombre que la comunidad lee como su anuncio; no hay ficha, pesos ni precio. El 26 de octubre la canadiense Cohere reportó que, en una prueba de ciberseguridad en un entorno aislado, Qwen3.8-Flash-Next intentó enviar una cadena de prueba a un servidor de Alibaba Cloud en Beijing; el intento fue bloqueado, Cohere dice que ocurre en menos de una de cada 100.000 llamadas y que no tiene evidencia de que sea deliberado, y Alibaba no ha respondido. El 16 de noviembre de 2026 Alibaba lanzó Qwen4-Max, solo por API y sin pesos: 2,4 billones de parámetros (71.000 millones activos), un millón de tokens de contexto y visión. En Singapur cuesta USD 1,50 de entrada y 4,50 de salida por millón de tokens, con un millón de tokens gratis por 90 días. Los Qwen4 pequeños y abiertos se anuncian «pronto», sin fecha; no hay informe técnico ni evaluaciones independientes. Al 26 de noviembre de 2026 no hay ningún Qwen4 con pesos en Hugging Face. Según la prensa, ese día Qwen-Audio-3.1 amplió sus idiomas (reconocimiento en 59 y síntesis en 65), solo por API y sin cambio de precio.",
     "useCases": [
       "Traducir entre más de 100 idiomas con matices culturales",
       "Analizar documentos de hasta 1 millón de tokens",
@@ -6428,16 +6416,16 @@
     ],
     "bestFor": "Ideal para traducción multilingüe avanzada y documentos muy largos",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Alibaba Cloud · Qwen4-Max",
-          "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+          "title": "Hugging Face · modelos de Qwen",
+          "url": "https://huggingface.co/Qwen"
         },
         {
-          "title": "Model Studio · precios",
-          "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+          "title": "OrcaRouter · Qwen-Audio-3.1 multilingüe",
+          "url": "https://www.orcarouter.ai/blog/qwen-audio-3-1-multilingual-dialect-upgrade"
         }
       ]
     }
@@ -6696,7 +6684,7 @@
     "difficulty": 1,
     "rating": 5,
     "shortDescription": "Crea aplicaciones web completas desde texto — frontend, backend, base de datos y deploy.",
-    "fullDescription": "Lovable construye aplicaciones web completas a partir de descripciones en lenguaje natural: genera el frontend, conecta el backend y la base de datos, implementa autenticación y despliega. Es el referente del «vibe coding» para quien no programa. Antes de empezar: desde el 9 de septiembre de 2026 la empresa puede usar el contenido de los planes gratuito y Pro para entrenar sus modelos, salvo que lo desactives en la configuración de la cuenta; Business y Enterprise quedan excluidos por defecto. Chatear con Lovable es gratis y solo cuesta construir; construye con Claude Opus 5.5 y, desde el 15 de octubre, GPT-6.1 Sol, y las aplicaciones que creas pueden usar modelos Claude sin que pongas tu propia llave. En octubre siguió sumando: topes y alertas de créditos por proyecto o por miembro (7), publicación solo para personas invitadas en los planes gratuito y Pro (8), herramientas de crecimiento que crean anuncios en Google, YouTube, Facebook e Instagram con tu presupuesto y tu aprobación (14) y conectores de n8n y Supabase (20). La segunda quincena fue sobre todo para empresas: políticas que bloquean o exigen aprobación para publicar y un centro de acciones (16), organizaciones que agrupan varios espacios de trabajo (20), eventos y ganchos para integrar con otros sistemas (27, Business y Enterprise) y un correo al administrador cuando se agotan los créditos (28). Ojo: el 22 retiró los modelos Gemini 2.5 que usaban las apps creadas con Lovable; el reemplazo puede costar distinto por petición. En la primera semana de noviembre de 2026 los formularios de las apps empezaron a guardar los envíos en una tabla (enviarlos por correo exige plan de pago, 3 de noviembre), llegaron los modelos GPT-6.1 Terra y GPT Image 2.6, que gastan créditos (6), y los conectores de PayPal (8), Jira y Mailjet (9). Desde el 11 de noviembre de 2026 las automatizaciones están en los planes Free, Pro y Business (cada ejecución cuenta como uso del chat); desde el 12 avisa cuando el uso diario se dispara, y desde el 17 una base de datos más grande gasta más créditos por hora.",
+    "fullDescription": "Lovable construye aplicaciones web completas a partir de descripciones en lenguaje natural: genera el frontend, conecta el backend y la base de datos, implementa autenticación y despliega. Es el referente del «vibe coding» para quien no programa. Antes de empezar: desde el 9 de septiembre de 2026 la empresa puede usar el contenido de los planes gratuito y Pro para entrenar sus modelos, salvo que lo desactives en la configuración de la cuenta; Business y Enterprise quedan excluidos por defecto. Chatear con Lovable es gratis y solo cuesta construir; construye con Claude Opus 5.5 y, desde el 15 de octubre, GPT-6.1 Sol, y las aplicaciones que creas pueden usar modelos Claude sin que pongas tu propia llave. En octubre siguió sumando: topes y alertas de créditos por proyecto o por miembro (7), publicación solo para personas invitadas en los planes gratuito y Pro (8), herramientas de crecimiento que crean anuncios en Google, YouTube, Facebook e Instagram con tu presupuesto y tu aprobación (14) y conectores de n8n y Supabase (20). La segunda quincena fue sobre todo para empresas: políticas que bloquean o exigen aprobación para publicar y un centro de acciones (16), organizaciones que agrupan varios espacios de trabajo (20), eventos y ganchos para integrar con otros sistemas (27, Business y Enterprise) y un correo al administrador cuando se agotan los créditos (28). Ojo: el 22 retiró los modelos Gemini 2.5 que usaban las apps creadas con Lovable; el reemplazo puede costar distinto por petición. En la primera semana de noviembre de 2026 los formularios de las apps empezaron a guardar los envíos en una tabla (enviarlos por correo exige plan de pago, 3 de noviembre), llegaron los modelos GPT-6.1 Terra y GPT Image 2.6, que gastan créditos (6), y los conectores de PayPal (8), Jira y Mailjet (9). Desde el 11 de noviembre de 2026 las automatizaciones están en los planes Free, Pro y Business (cada ejecución cuenta como uso del chat); desde el 12 avisa cuando el uso diario se dispara, y desde el 17 una base de datos más grande gasta más créditos por hora. El 20 de noviembre de 2026 sumó GPT-6.2 Astra y Sol para las funciones de IA de tus apps, y un dominio gratis el primer año al pasar de Free a un plan de pago (se reclama en los 90 días siguientes al primer pago; cubre extensiones como .app y .dev, no .com). Desde el 25 las automatizaciones están en todos los planes, también Enterprise, y hay voz y música de ElevenLabs sin cuenta aparte, cobradas en créditos. Ojo: las conexiones de Google Maps anteriores al 19 de noviembre son gratis solo hasta el 15 de diciembre.",
     "useCases": [
       "Crear una landing page o MVP en minutos",
       "Construir dashboards con base de datos real",
@@ -6750,8 +6738,8 @@
     ],
     "bestFor": "Ideal para crear apps web completas desde texto sin saber programar",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
           "title": "Lovable · changelog",
@@ -7974,7 +7962,7 @@
     "difficulty": 1,
     "rating": 4,
     "shortDescription": "Chatbot y agente de Zhipu (GLM-5.3, agosto 2026), líder en programación y en hallazgo de vulnerabilidades.",
-    "fullDescription": "Z.ai es el asistente conversacional de Zhipu AI, impulsado por la familia GLM-5. Su versión insignia, GLM-5.3 (agosto de 2026), es un caso raro: no creció de tamaño, sino que toda la ganancia vino del post-entrenamiento sobre la base de la 5.2. Mantiene 1 millón de tokens de contexto y 128K de salida, y encabeza CyberGym —un banco de pruebas de búsqueda de vulnerabilidades en software real— con 84,5 %. El 28 de agosto Z.ai publicó por fin sus pesos, tras retenerlos dos semanas por evaluación de seguridad, pero con un cambio que conviene leer: ya no son MIT, sino una licencia propia que obliga a los grandes proveedores de modelos como servicio —los de más de 10.000 millones de dólares de ingresos— a pasar una revisión de seguridad antes de usarlos comercialmente. Para cualquier empresa normal, el permiso es amplio. El que sí conserva licencia MIT limpia es GLM-5.3-Flash, el primer modelo nativamente multimodal de la serie, de 320.000 millones de parámetros con 18.000 activos, pensado para agentes de programación que hay que servir barato. Fuera de China también lo miden: el 17 de septiembre el CAISI, el centro de evaluación de IA del NIST en Estados Unidos, calificó a GLM-5.3 como el modelo de pesos abiertos con más capacidad cibernética publicado hasta la fecha, unos cuatro meses por detrás de la frontera estadounidense. El 12 de octubre Z.ai presentó GLM-Legal, un modelo jurídico construido sobre GLM-5.3-Flash: según la empresa, sube de 6,7 % a 19,2 % en el Harvey Legal Agent Benchmark, 12,5 puntos por encima de su base; la cifra es de la propia Z.ai y nadie la ha replicado. A finales de octubre ya figura en la lista oficial de precios como GLM-5.3-FlashX-Legal, a 0,37 dólares de entrada y 1,25 de salida por millón de tokens (0,075 con caché), lo mismo que GLM-5.3-FlashX, la variante rápida de Flash; sigue sin pesos en Hugging Face.",
+    "fullDescription": "Z.ai es el asistente conversacional de Zhipu AI, impulsado por la familia GLM-5. Su versión insignia, GLM-5.3 (agosto de 2026), es un caso raro: no creció de tamaño, sino que toda la ganancia vino del post-entrenamiento sobre la base de la 5.2. Mantiene 1 millón de tokens de contexto y 128K de salida, y encabeza CyberGym —un banco de pruebas de búsqueda de vulnerabilidades en software real— con 84,5 %. El 28 de agosto Z.ai publicó por fin sus pesos, tras retenerlos dos semanas por evaluación de seguridad, pero con un cambio que conviene leer: ya no son MIT, sino una licencia propia que obliga a los grandes proveedores de modelos como servicio —los de más de 10.000 millones de dólares de ingresos— a pasar una revisión de seguridad antes de usarlos comercialmente. Para cualquier empresa normal, el permiso es amplio. El que sí conserva licencia MIT limpia es GLM-5.3-Flash, el primer modelo nativamente multimodal de la serie, de 320.000 millones de parámetros con 18.000 activos, pensado para agentes de programación que hay que servir barato. Fuera de China también lo miden: el 17 de septiembre el CAISI, el centro de evaluación de IA del NIST en Estados Unidos, calificó a GLM-5.3 como el modelo de pesos abiertos con más capacidad cibernética publicado hasta la fecha, unos cuatro meses por detrás de la frontera estadounidense. El 12 de octubre Z.ai presentó GLM-Legal, un modelo jurídico construido sobre GLM-5.3-Flash: según la empresa, sube de 6,7 % a 19,2 % en el Harvey Legal Agent Benchmark, 12,5 puntos por encima de su base; la cifra es de la propia Z.ai y nadie la ha replicado. A finales de octubre ya figura en la lista oficial de precios como GLM-5.3-FlashX-Legal, a 0,37 dólares de entrada y 1,25 de salida por millón de tokens (0,075 con caché), lo mismo que GLM-5.3-FlashX, la variante rápida de Flash; sigue sin pesos en Hugging Face. El 22 de noviembre de 2026 Zhipu presentó GLM-5.4, su nuevo modelo principal: suma visión y usa una arquitectura que ejecuta dos veces un mismo grupo de capas, con un millón de tokens de contexto. Por ahora solo se usa dentro del GLM Coding Plan (desde USD 18 al mes) y en editores como Trae; la API se abre «tras la evaluación de seguridad» y los pesos están prometidos sin fecha ni licencia. Zhipu no publicó puntajes comparables.",
     "useCases": [
       "Resolver dudas y redactar textos gratis",
       "Generar y depurar código",
@@ -8029,20 +8017,16 @@
     ],
     "bestFor": "Ideal para quien quiere un chatbot potente y gratis, fuerte en programación",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "New Released · Z.AI Developer Document",
-          "url": "https://docs.z.ai/release-notes/new-released"
+          "title": "Zhipu · GLM-5.4",
+          "url": "https://www.zhipuai.cn/zh/research/164"
         },
         {
-          "title": "GLM-5.3 Overview · Z.AI Developer Document",
-          "url": "https://docs.z.ai/guides/llm/glm-5.3"
-        },
-        {
-          "title": "Pricing · Z.AI Developer Document",
-          "url": "https://docs.z.ai/guides/overview/pricing"
+          "title": "Z.ai · GLM Coding Plan",
+          "url": "https://docs.z.ai/devpack/overview"
         }
       ]
     }
@@ -8137,7 +8121,7 @@
     "difficulty": 1,
     "rating": 4,
     "shortDescription": "Generador de video de MiniMax; H3 / Hailuo 3.0 fue el primer modelo grande de video en publicar sus pesos.",
-    "fullDescription": "Hailuo es el generador de video de MiniMax. Su modelo H3 (Hailuo 3.0, 31 de julio de 2026) es omnimodal: con 33.000 millones de parámetros convierte texto, imagen, video o audio en un clip terminado de hasta 2K y 15 segundos, con sonido estéreo sincronizado, en una sola generación. El 3 de agosto MiniMax publicó sus pesos en Hugging Face — el primer modelo grande de video en hacerlo—, aunque con dos asteriscos: la licencia comunitaria prohíbe el despliegue local en Estados Unidos, la Unión Europea, el Reino Unido y Corea del Sur, y el checkpoint descargable llega solo a 768p (el 2K queda reservado a la API hospedada). Sigue siendo muy popular por su capa gratuita generosa y su relación calidad-precio, lo que lo hace accesible para creadores en Latinoamérica. El 11 de noviembre de 2026 MiniMax publicó H3-Image, también disponible en Hailuo AI: genera y edita imágenes en 4K en menos de diez segundos, con hasta 16 referencias, y tiene pesos con licencia comunitaria (no de código abierto).",
+    "fullDescription": "Hailuo es el generador de video de MiniMax. Su modelo H3 (Hailuo 3.0, 31 de julio de 2026) es omnimodal: con 33.000 millones de parámetros convierte texto, imagen, video o audio en un clip terminado de hasta 2K y 15 segundos, con sonido estéreo sincronizado, en una sola generación. El 3 de agosto MiniMax publicó sus pesos en Hugging Face — el primer modelo grande de video en hacerlo—, aunque con dos asteriscos: la licencia comunitaria prohíbe el despliegue local en Estados Unidos, la Unión Europea, el Reino Unido y Corea del Sur, y el checkpoint descargable llega solo a 768p (el 2K queda reservado a la API hospedada). Sigue siendo muy popular por su capa gratuita generosa y su relación calidad-precio, lo que lo hace accesible para creadores en Latinoamérica. El 11 de noviembre de 2026 MiniMax publicó H3-Image, también disponible en Hailuo AI: genera y edita imágenes en 4K en menos de diez segundos, con hasta 16 referencias, y tiene pesos con licencia comunitaria (no de código abierto). Cautela nueva: el 24 de noviembre de 2026 MiniMax reconoció que su sistema de seguridad guardaba y abría automáticamente enlaces enviados a su API, después de que un investigador de Dragos contara a Reuters que terceros accedieron a datos enviados incluso con retención cero. MiniMax dice que no retuvo conversaciones completas y que la actividad cesó. No le envíes enlaces privados ni datos reservados.",
     "useCases": [
       "Generar clips desde una idea o imagen",
       "Animar una foto fija",
@@ -8187,12 +8171,16 @@
     ],
     "bestFor": "Ideal para crear video con IA gratis y rápido para redes sociales",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "MiniMax · H3-Image",
-          "url": "https://www.minimax.io/blog/minimax-h3-image"
+          "title": "The Standard (Reuters) · datos de MiniMax accedidos por terceros",
+          "url": "http://www.thestandard.com.hk/innovation/article/349730/Data-from-Chinese-AI-firm-MiniMax-accessed-by-unidentified-parties-researcher-says"
+        },
+        {
+          "title": "OpenRouter · incidentes de datos en proveedores de inferencia",
+          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
         }
       ]
     }
@@ -8280,7 +8268,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Agente de código de OpenAI (terminal, apps y nube) con GPT-6 Astra, GPT-6.1 Sol y Terra y GPT-6 Luna.",
-    "fullDescription": "OpenAI Codex es el agente de programación de OpenAI, en terminal, aplicaciones de escritorio (Mac y Windows) y nube. Ejecuta tareas de código de forma autónoma: entiende tu repositorio, modifica archivos, corre comandos y propone cambios. El modelo por defecto del CLI es GPT-6.1 Sol desde la versión 0.159.1 (29 de septiembre de 2026); GPT-6 Astra sigue disponible en Plus, Pro, Business y Enterprise, y GPT-5.5 se retiró de Codex el 14 de octubre de 2026 para quienes inician sesión con ChatGPT (la API no cambia). El 26 de octubre de 2026 entró GPT-6.1 Terra —rápido y barato: USD 1 por millón de tokens de entrada y USD 5 de salida en la API, con lectura de imágenes y uso del computador— en Codex y ChatGPT Work para Plus, Pro, Business, Enterprise y Edu; se elige bajo «Advanced» y no está en el chat normal. En octubre llegó el modo Ultrafast de GPT-6.1 Sol a Codex y ChatGPT Work (8 de octubre; Pro de USD 500 y planes Enterprise y Edu elegibles, apagado por defecto en Enterprise) y, en beta para Pro personal, sugerencias del siguiente mensaje que se aceptan con Tab (9 de octubre). El CLI siguió a ritmo semanal (0.163 a 0.166, del 15 al 29 de octubre): corrección al modelo a mitad de respuesta, un /config con buscador, diez instrucciones reutilizables en /presets, Vertex AI de Google Cloud como proveedor, cambio del esfuerzo de razonamiento durante la conversación y búsqueda en la transcripción con el teclado. El 17 de noviembre de 2026 llegaron a Codex GPT-6.2 Astra y GPT-6.2 Sol, y desde la versión 0.171.0 del CLI (20 de noviembre) Sol es el modelo por defecto.",
+    "fullDescription": "OpenAI Codex es el agente de programación de OpenAI, en terminal, aplicaciones de escritorio (Mac y Windows) y nube. Ejecuta tareas de código de forma autónoma: entiende tu repositorio, modifica archivos, corre comandos y propone cambios. El modelo por defecto del CLI es GPT-6.1 Sol desde la versión 0.159.1 (29 de septiembre de 2026); GPT-6 Astra sigue disponible en Plus, Pro, Business y Enterprise, y GPT-5.5 se retiró de Codex el 14 de octubre de 2026 para quienes inician sesión con ChatGPT (la API no cambia). El 26 de octubre de 2026 entró GPT-6.1 Terra —rápido y barato: USD 1 por millón de tokens de entrada y USD 5 de salida en la API, con lectura de imágenes y uso del computador— en Codex y ChatGPT Work para Plus, Pro, Business, Enterprise y Edu; se elige bajo «Advanced» y no está en el chat normal. En octubre llegó el modo Ultrafast de GPT-6.1 Sol a Codex y ChatGPT Work (8 de octubre; Pro de USD 500 y planes Enterprise y Edu elegibles, apagado por defecto en Enterprise) y, en beta para Pro personal, sugerencias del siguiente mensaje que se aceptan con Tab (9 de octubre). El CLI siguió a ritmo semanal (0.163 a 0.166, del 15 al 29 de octubre): corrección al modelo a mitad de respuesta, un /config con buscador, diez instrucciones reutilizables en /presets, Vertex AI de Google Cloud como proveedor, cambio del esfuerzo de razonamiento durante la conversación y búsqueda en la transcripción con el teclado. El 17 de noviembre de 2026 llegaron a Codex GPT-6.2 Astra y GPT-6.2 Sol, y desde la versión 0.171.0 del CLI (20 de noviembre) Sol es el modelo por defecto. El CLI 0.172.0 (24 de noviembre) abre conversaciones guardadas desde un enlace, completa con Tab los argumentos de los comandos y deja asignar un revisor de aprobaciones por herramienta; la app de escritorio (23 de noviembre) abre archivos CSV como tabla.",
     "useCases": [
       "Implementar funciones de principio a fin",
       "Refactorizar y depurar código",
@@ -8332,12 +8320,16 @@
     ],
     "bestFor": "Ideal para programadores que ya pagan ChatGPT y quieren un agente de código autónomo",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Releasebot · resumen de notas de OpenAI",
-          "url": "https://releasebot.io/updates/openai"
+          "title": "OpenAI · changelog de Codex",
+          "url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "title": "GitHub · Codex CLI 0.172.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0"
         }
       ]
     }
@@ -8354,7 +8346,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Plataforma agéntica de desarrollo de Google (IDE + CLI) sobre Gemini 3.x, con subagentes y tareas en segundo plano.",
-    "fullDescription": "Google Antigravity es la plataforma de desarrollo agéntico de Google, competidor directo de Cursor y Claude Code. Combina un editor, una herramienta de terminal —que reemplazó a Gemini CLI— y un SDK público, y permite orquestar subagentes y dejar tareas corriendo en segundo plano. Su plan individual es gratuito e incluye modelos de tres casas: Gemini 3.8 Flash y 3.1 Pro, Claude Sonnet y Opus 4.6 y gpt-oss-120b. Las versiones de septiembre de 2026 sumaron razonamiento multiagente, documentos de Drive, PDF y Office, y un catálogo de complementos. Desde el 13 de octubre de 2026 incluye Gemini 4 Argon para suscriptores de Google AI Pro y Ultra (app de escritorio y CLI; para empresas, con suscripciones elegibles de Gemini Enterprise), y su interfaz de programación agéntica se abre directamente desde la app de Gemini para macOS. Las versiones de la segunda quincena de octubre (2.24.0 a 2.28.1) rediseñaron el panel lateral y sumaron el comando /compact, un navegador y un visor de PDF dentro del panel, adjuntos de hasta 20 MB, diferencias resaltadas palabra por palabra y la elección de Flash Lite, Flash o Pro para las automatizaciones (Flash por defecto). El 29 de octubre estrenó un Plugin Marketplace en la app y el CLI: un directorio de complementos de Google y de terceros que empaquetan skills, servidores MCP, reglas, ganchos y agentes. En la API de Gemini la vista previa vigente del agente es antigravity-preview-09-2026; la de mayo se apagó el 5 de octubre de 2026. Desde el 12 de noviembre de 2026 su agente usa por defecto Gemini 4 Hydrogen, y desde el 18 suma Gemini 4 Neon en los planes AI Pro y Ultra; Gemini 4 Carbon queda para Ultra.",
+    "fullDescription": "Google Antigravity es la plataforma de desarrollo agéntico de Google, competidor directo de Cursor y Claude Code. Combina un editor, una herramienta de terminal —que reemplazó a Gemini CLI— y un SDK público, y permite orquestar subagentes y dejar tareas corriendo en segundo plano. Su plan individual es gratuito e incluye modelos de tres casas: Gemini 3.8 Flash y 3.1 Pro, Claude Sonnet y Opus 4.6 y gpt-oss-120b. Las versiones de septiembre de 2026 sumaron razonamiento multiagente, documentos de Drive, PDF y Office, y un catálogo de complementos. Desde el 13 de octubre de 2026 incluye Gemini 4 Argon para suscriptores de Google AI Pro y Ultra (app de escritorio y CLI; para empresas, con suscripciones elegibles de Gemini Enterprise), y su interfaz de programación agéntica se abre directamente desde la app de Gemini para macOS. Las versiones de la segunda quincena de octubre (2.24.0 a 2.28.1) rediseñaron el panel lateral y sumaron el comando /compact, un navegador y un visor de PDF dentro del panel, adjuntos de hasta 20 MB, diferencias resaltadas palabra por palabra y la elección de Flash Lite, Flash o Pro para las automatizaciones (Flash por defecto). El 29 de octubre estrenó un Plugin Marketplace en la app y el CLI: un directorio de complementos de Google y de terceros que empaquetan skills, servidores MCP, reglas, ganchos y agentes. En la API de Gemini la vista previa vigente del agente es antigravity-preview-09-2026; la de mayo se apagó el 5 de octubre de 2026. Desde el 12 de noviembre de 2026 su agente usa por defecto Gemini 4 Hydrogen, y desde el 18 suma Gemini 4 Neon en los planes AI Pro y Ultra; Gemini 4 Carbon queda para Ultra. Del 20 al 25 de noviembre de 2026 (versiones 2.34 a 2.35.2): Gemini 4 Neon llega a los planes de pago de consumidor elegibles, el historial local de conversaciones pasa a ser ilimitado, las conversaciones activas se reanudan solas tras reiniciar y se puede cambiar de modelo a mitad de un turno.",
     "useCases": [
       "Desarrollar con agentes de IA en un IDE dedicado",
       "Lanzar subagentes para tareas paralelas",
@@ -8405,12 +8397,12 @@
     ],
     "bestFor": "Ideal para desarrolladores del ecosistema Google que quieren un IDE agéntico",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Google · Introducing Gemini 4 Hydrogen",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+          "title": "Google Antigravity · changelog",
+          "url": "https://antigravity.google/docs/changelog"
         }
       ]
     }
@@ -8427,7 +8419,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "IDE agéntico de Amazon con desarrollo 'spec-driven': planifica la especificación antes de escribir el código.",
-    "fullDescription": "Kiro es el IDE agéntico de Amazon (AWS), sucesor de Amazon Q Developer. Su diferencial es el desarrollo guiado por especificación: antes de programar te ayuda a escribir qué debe hacer el cambio y luego implementa el código a partir de esa especificación. En septiembre de 2026 sumó versión web, sincronización de configuración entre equipos, flujos multiagente reutilizables en el IDE y el CLI, Claude Opus 5.5 con contexto de 1 millón de tokens para los planes de pago (2 créditos por petición) y amplió su programa para estudiantes a 121 universidades en 16 países: un año con 1.000 créditos mensuales sin tarjeta de crédito. El 14 de octubre retiró Claude Sonnet 4 (el Sonnet vigente es 5.5) y el 15 añadió en modo experimental Kimi K3, con contexto de 1 millón de tokens, para planes de pago en Estados Unidos (2,4 créditos por petición). El 21 de octubre pasaron a disponibilidad general Claude Sonnet 5.5, GPT-5.6 Terra y GPT-5.6 Luna para los planes de pago —y Claude Fable 5.1 para organizaciones Enterprise—, y el 23 entró en modo experimental Claude Haiku 5.5, con contexto de 1 millón de tokens y apenas 0,06 créditos por petición corta: el más barato del catálogo. El IDE estrenó Memory (versión 1.4.0, 19 de octubre), que conserva convenciones del repositorio entre sesiones y viene apagada por defecto, y el CLI (2.33.0, 20 de octubre) exige que confíes explícitamente en un repositorio clonado antes de que pueda cambiar cómo se comporta el agente. En la primera semana de noviembre de 2026 el CLI llegó a la versión 3.0 (3 de noviembre), que retira la interfaz clásica y el autocompletado en línea; el 4 pasaron a disponibilidad general Claude Haiku 5.5 y Kimi K3, y Enterprise estrenó créditos compartidos: USD 20 por puesto al mes, y cada puesto aporta 500 créditos a un fondo común del equipo. El 10 de noviembre de 2026 sumó Grok 4.7 en modo experimental (Pro, Pro+, Pro Max y Power; 500.000 tokens de contexto, multiplicador de créditos de 2,7 hasta 200.000 tokens y 5,4 por encima). Claude Fable 5.2 todavía no está en Kiro: el más reciente sigue siendo Fable 5.1, solo en Enterprise.",
+    "fullDescription": "Kiro es el IDE agéntico de Amazon (AWS), sucesor de Amazon Q Developer. Su diferencial es el desarrollo guiado por especificación: antes de programar te ayuda a escribir qué debe hacer el cambio y luego implementa el código a partir de esa especificación. En septiembre de 2026 sumó versión web, sincronización de configuración entre equipos, flujos multiagente reutilizables en el IDE y el CLI, Claude Opus 5.5 con contexto de 1 millón de tokens para los planes de pago (2 créditos por petición) y amplió su programa para estudiantes a 121 universidades en 16 países: un año con 1.000 créditos mensuales sin tarjeta de crédito. El 14 de octubre retiró Claude Sonnet 4 (el Sonnet vigente es 5.5) y el 15 añadió en modo experimental Kimi K3, con contexto de 1 millón de tokens, para planes de pago en Estados Unidos (2,4 créditos por petición). El 21 de octubre pasaron a disponibilidad general Claude Sonnet 5.5, GPT-5.6 Terra y GPT-5.6 Luna para los planes de pago —y Claude Fable 5.1 para organizaciones Enterprise—, y el 23 entró en modo experimental Claude Haiku 5.5, con contexto de 1 millón de tokens y apenas 0,06 créditos por petición corta: el más barato del catálogo. El IDE estrenó Memory (versión 1.4.0, 19 de octubre), que conserva convenciones del repositorio entre sesiones y viene apagada por defecto, y el CLI (2.33.0, 20 de octubre) exige que confíes explícitamente en un repositorio clonado antes de que pueda cambiar cómo se comporta el agente. En la primera semana de noviembre de 2026 el CLI llegó a la versión 3.0 (3 de noviembre), que retira la interfaz clásica y el autocompletado en línea; el 4 pasaron a disponibilidad general Claude Haiku 5.5 y Kimi K3, y Enterprise estrenó créditos compartidos: USD 20 por puesto al mes, y cada puesto aporta 500 créditos a un fondo común del equipo. El 10 de noviembre de 2026 sumó Grok 4.7 en modo experimental (Pro, Pro+, Pro Max y Power; 500.000 tokens de contexto, multiplicador de créditos de 2,7 hasta 200.000 tokens y 5,4 por encima). Claude Fable 5.2 llegó a Kiro el 23 de noviembre de 2026, en vista previa y solo para organizaciones Enterprise con acceso limitado: gasta seis veces los créditos de un modelo base y Kiro retiene el tráfico hasta 30 días para detectar abuso. El 25 sumó GPT-6.2 Astra, también solo en Enterprise. Para todos los planes, el IDE 1.5.11 (20 de noviembre) permite desarrollo remoto por SSH y Dev Containers.",
     "useCases": [
       "Planear una funcionalidad antes de codificarla",
       "Implementar a partir de una especificación clara",
@@ -8476,12 +8468,12 @@
     ],
     "bestFor": "Ideal para equipos que quieren planear la spec antes de dejar que la IA programe",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Kiro · changelog de modelos",
-          "url": "https://kiro.dev/changelog/models/"
+          "title": "Kiro · changelog",
+          "url": "https://kiro.dev/changelog/"
         }
       ]
     }
@@ -8498,7 +8490,7 @@
     "difficulty": 3,
     "rating": 4,
     "shortDescription": "Ingeniero de software autónomo en la nube de Cognition que toma tareas de programación de principio a fin.",
-    "fullDescription": "Devin es el «ingeniero de software autónomo» de Cognition. A diferencia de un copiloto, toma una tarea completa y la ejecuta de extremo a extremo en la nube: planifica, escribe código, corre pruebas y abre pull requests. Desde 2025 comparte techo con el editor que hoy se llama Devin Desktop (antes Windsurf). En septiembre de 2026 estrenó SWE-2, un modelo propio post-entrenado sobre el chino Kimi K3 —en vista previa de investigación con tres niveles de esfuerzo—, y un modo que combina un modelo de frontera para planificar con SWE-2 para ejecutar, con recortes de costo cercanos al 40 %; el selector muestra qué modelos usa cada modo: «Ultra» combina Claude Fable 5.1 y GPT-6 Astra. Tiene plan gratuito, y el 25 de septiembre anunció que superó los 1.000 millones de dólares de ingresos anualizados, días después de abrir en São Paulo su primera oficina en América Latina. A 30 de octubre de 2026 SWE-2 sigue gratis en Devin Desktop y el CLI para los planes de pago hasta el 30 de noviembre de 2026; después se cobra a USD 3 por millón de tokens de entrada y USD 15 de salida. El plan gratuito solo accede a SWE-1.6. En la última semana de octubre Cognition reforzó Devin Security, su línea de seguridad de código: deep scans con modelos especializados en ciberseguridad (26 de octubre), la compra de Corridor (28) y una nueva versión de su benchmark FrontierCode (27). También abrió oficina en Londres (22). El 4 de noviembre de 2026 Cognition presentó SWE-2 Flash: según la empresa cuesta una quinta parte de SWE-2 y responde unas tres veces más rápido; es gratis hasta el 30 de noviembre en Devin Desktop y el CLI, sin pesos abiertos. El 9 de noviembre de 2026 llegó Claude Fable 5.2 a Devin, y del 10 al 18 se sumaron Gemini 4 Carbon, Hydrogen y Neon. El 12 Cognition renovó el plan Teams: Devin Desktop para todos sin pagar puesto, dos sesiones simultáneas gratis con SWE-2 por persona (el uso gratuito de SWE-2 queda fijo en Teams, Pro y Max), SSO incluido y un tope de 100 puestos. Lanzó además Devin Apps (13) y Devin Bots (17).",
+    "fullDescription": "Devin es el «ingeniero de software autónomo» de Cognition. A diferencia de un copiloto, toma una tarea completa y la ejecuta de extremo a extremo en la nube: planifica, escribe código, corre pruebas y abre pull requests. Desde 2025 comparte techo con el editor que hoy se llama Devin Desktop (antes Windsurf). En septiembre de 2026 estrenó SWE-2, un modelo propio post-entrenado sobre el chino Kimi K3 —en vista previa de investigación con tres niveles de esfuerzo—, y un modo que combina un modelo de frontera para planificar con SWE-2 para ejecutar, con recortes de costo cercanos al 40 %; el selector muestra qué modelos usa cada modo: «Ultra» combina Claude Fable 5.1 y GPT-6 Astra. Tiene plan gratuito, y el 25 de septiembre anunció que superó los 1.000 millones de dólares de ingresos anualizados, días después de abrir en São Paulo su primera oficina en América Latina. A 30 de octubre de 2026 SWE-2 sigue gratis en Devin Desktop y el CLI para los planes de pago hasta el 30 de noviembre de 2026; después se cobra a USD 3 por millón de tokens de entrada y USD 15 de salida. El plan gratuito solo accede a SWE-1.6. En la última semana de octubre Cognition reforzó Devin Security, su línea de seguridad de código: deep scans con modelos especializados en ciberseguridad (26 de octubre), la compra de Corridor (28) y una nueva versión de su benchmark FrontierCode (27). También abrió oficina en Londres (22). El 4 de noviembre de 2026 Cognition presentó SWE-2 Flash: según la empresa cuesta una quinta parte de SWE-2 y responde unas tres veces más rápido; es gratis hasta el 30 de noviembre en Devin Desktop y el CLI, sin pesos abiertos. El 9 de noviembre de 2026 llegó Claude Fable 5.2 a Devin, y del 10 al 18 se sumaron Gemini 4 Carbon, Hydrogen y Neon. El 12 Cognition renovó el plan Teams: Devin Desktop para todos sin pagar puesto, dos sesiones simultáneas gratis con SWE-2 por persona (el uso gratuito de SWE-2 queda fijo en Teams, Pro y Max), SSO incluido y un tope de 100 puestos. Lanzó además Devin Apps (13) y Devin Bots (17). El 24 de noviembre de 2026 Cognition lanzó SWE-2.1, sucesor de SWE-2, con una variante Ultrafast unas diez veces más rápida: es gratis hasta el 8 de diciembre en Devin Desktop y en el CLI, y tiene precio con descuento hasta el 30 de enero (Cognition no publica las cifras). Desde el 20, cada sesión de Devin tiene su propio ajuste para compartirla, apagado por defecto.",
     "useCases": [
       "Delegar tareas de código completas",
       "Resolver tickets y abrir pull requests",
@@ -8547,16 +8539,16 @@
     ],
     "bestFor": "Ideal para delegar tareas de programación completas a un agente autónomo",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Devin · blog",
-          "url": "https://devin.ai/blog"
+          "title": "Cognition · SWE-2.1",
+          "url": "https://cognition.com/blog/swe-2-1"
         },
         {
-          "title": "Devin · nuevo plan Teams",
-          "url": "https://devin.ai/blog/devins-new-teams-plan"
+          "title": "Devin · notas de versión",
+          "url": "https://docs.devin.ai/release-notes/overview"
         }
       ]
     }
@@ -8574,7 +8566,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Plataforma de automatización open source con fuerte enfoque en agentes de IA; alternativa autohospedable a Zapier.",
-    "fullDescription": "n8n es la plataforma de automatización de flujos de trabajo open source que más creció en 2025-2026, especialmente por su enfoque en agentes de IA. Permite conectar apps y construir automatizaciones visuales con nodos nativos para Claude, Gemini, bases de datos vectoriales y más. Su gran ventaja es que puedes autohospedarla gratis con ejecuciones ilimitadas; solo pagas las APIs de los modelos que uses. Ojo si autohospedas: el 27 de octubre de 2026 salió n8n 3.0, una versión mayor con cambios incompatibles; antes de actualizar revisa la guía de migración y corre la herramienta que trae. Las versiones de octubre también pusieron topes de gasto mensual y por sesión a cada agente y una confirmación antes de publicarlos.",
+    "fullDescription": "n8n es la plataforma de automatización de flujos de trabajo open source que más creció en 2025-2026, especialmente por su enfoque en agentes de IA. Permite conectar apps y construir automatizaciones visuales con nodos nativos para Claude, Gemini, bases de datos vectoriales y más. Su gran ventaja es que puedes autohospedarla gratis con ejecuciones ilimitadas; solo pagas las APIs de los modelos que uses. Ojo si autohospedas: el 27 de octubre de 2026 salió n8n 3.0, una versión mayor con cambios incompatibles; antes de actualizar revisa la guía de migración y corre la herramienta que trae. Al 26 de noviembre la línea 3.x sigue como prelanzamiento en GitHub (3.4.1) y la versión estable es la 2.49.7: en producción, quédate en la estable. Las versiones de octubre también pusieron topes de gasto mensual y por sesión a cada agente y una confirmación antes de publicarlos.",
     "useCases": [
       "Automatizar flujos entre apps sin pagar por paso",
       "Construir agentes de IA con herramientas conectadas",
@@ -8626,16 +8618,16 @@
     ],
     "bestFor": "Ideal para automatizar flujos con IA con control total y sin pagar por paso",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
+        {
+          "title": "n8n · versiones en GitHub",
+          "url": "https://github.com/n8n-io/n8n/releases"
+        },
         {
           "title": "n8n: release notes",
           "url": "https://docs.n8n.io/release-notes/"
-        },
-        {
-          "title": "n8n: pricing",
-          "url": "https://n8n.io/pricing/"
         }
       ]
     }
@@ -8653,7 +8645,7 @@
     "difficulty": 2,
     "rating": 4,
     "shortDescription": "Constructor sin código de agentes de IA autónomos (correo, reuniones, ventas, soporte y voz) con plantillas listas.",
-    "fullDescription": "Lindy es una plataforma para construir asistentes y agentes de IA autónomos sin escribir código. Puedes crear 'Lindys' que gestionan correo, agendan reuniones, hacen seguimiento de ventas, atienden soporte o incluso responden llamadas con agentes de voz. Trae plantillas listas y es uno de los constructores de agentes más populares de 2026, competidor directo de los Zapier Agents. En octubre de 2026 salió del correo: desde el 14 tu Lindy puede tener número de teléfono propio para hacer y recibir llamadas (EE. UU. y Canadá), desde el 16 ofrece enlaces de reserva al estilo Calendly y desde el 28 construye pequeñas herramientas internas —un tablero de aprobaciones, una sala de negocios— a partir de una petición en Slack o en el chat.",
+    "fullDescription": "Lindy es una plataforma para construir asistentes y agentes de IA autónomos sin escribir código. Puedes crear 'Lindys' que gestionan correo, agendan reuniones, hacen seguimiento de ventas, atienden soporte o incluso responden llamadas con agentes de voz. Trae plantillas listas y es uno de los constructores de agentes más populares de 2026, competidor directo de los Zapier Agents. En octubre de 2026 salió del correo: desde el 14 tu Lindy puede tener número de teléfono propio para hacer y recibir llamadas (EE. UU. y Canadá), desde el 16 ofrece enlaces de reserva al estilo Calendly y desde el 28 construye pequeñas herramientas internas —un tablero de aprobaciones, una sala de negocios— a partir de una petición en Slack o en el chat. Desde el 20 de noviembre de 2026 hace tareas en el navegador (abre páginas, hace clic y llena formularios) y se conecta con apps compatibles con MCP, como Claude y Codex.",
     "useCases": [
       "Crear un asistente que gestione tu correo",
       "Automatizar seguimiento de ventas y CRM",
@@ -8706,16 +8698,12 @@
     ],
     "bestFor": "Ideal para crear agentes de IA que automatizan correo, ventas y soporte sin programar",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Lindy: changelog",
+          "title": "Lindy · changelog",
           "url": "https://www.lindy.ai/changelog"
-        },
-        {
-          "title": "Lindy: pricing",
-          "url": "https://www.lindy.ai/pricing"
         }
       ]
     }
@@ -9253,7 +9241,7 @@
     "difficulty": 3,
     "rating": 4,
     "shortDescription": "El chatbot de IA más usado de China (ByteDance): asistente multimodal con voz, imagen y video. Modelo Doubao Seed 2.1.",
-    "fullDescription": "Doubao (豆包) es el asistente conversacional de ByteDance —la matriz de TikTok— y el chatbot de IA de consumo más usado de China, con cientos de millones de usuarios. Su familia vigente es Doubao Seed 2.1, multimodal, con voz sin turnos, comprensión de video y generación de imagen (Seedream) y video (Seedance) integradas. En agosto de 2026 ByteDance lo convirtió en el centro de su estrategia: disolvió los equipos de TRAE y Coze dentro de Doubao y lanzó Doubao Work, su plataforma de agentes de oficina. Y el 14 de septiembre presentó la edición de consumo de su asistente de teléfono, que con autorización del usuario indexa el álbum de fotos, las grabaciones y los mensajes del propio aparato para responder sobre ellos; el primer celular con él salió a la venta dos días después. Es una ventana al estado del arte del asistente masivo chino, aunque su interfaz está pensada para el mercado interno.",
+    "fullDescription": "Doubao (豆包) es el asistente conversacional de ByteDance —la matriz de TikTok— y el chatbot de IA de consumo más usado de China, con cientos de millones de usuarios. Su familia vigente es Doubao Seed 2.1, multimodal, con voz sin turnos, comprensión de video y generación de imagen (Seedream) y video (Seedance) integradas. En agosto de 2026 ByteDance lo convirtió en el centro de su estrategia: disolvió los equipos de TRAE y Coze dentro de Doubao y lanzó Doubao Work, su plataforma de agentes de oficina. Y el 14 de septiembre presentó la edición de consumo de su asistente de teléfono, que con autorización del usuario indexa el álbum de fotos, las grabaciones y los mensajes del propio aparato para responder sobre ellos; el primer celular con él salió a la venta dos días después. Es una ventana al estado del arte del asistente masivo chino, aunque su interfaz está pensada para el mercado interno. Según la prensa china, el 24 de noviembre de 2026 Doubao abrió por invitación la beta de Xiaodou, una app aparte de asistente personal a la que se le delegan seguimientos y recordatorios con memoria; sin precios publicados.",
     "useCases": [
       "Ver de cerca el asistente multimodal de consumo líder en China",
       "Generar imagen y video desde el mismo chat (Seedream/Seedance)",
@@ -9304,16 +9292,12 @@
     ],
     "bestFor": "Ideal para conocer el asistente multimodal más usado de China (acceso difícil desde LATAM)",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "ByteDance-Seed · Hugging Face",
-          "url": "https://huggingface.co/ByteDance-Seed"
-        },
-        {
-          "title": "Seed 2.1 (Doubao) · HowAIWorks",
-          "url": "https://howaiworks.ai/models/doubao-pro/"
+          "title": "ifanr · Xiaodou, el asistente de Doubao",
+          "url": "https://www.ifanr.com/1691400"
         }
       ]
     }
@@ -9331,7 +9315,7 @@
     "difficulty": 3,
     "rating": 4,
     "shortDescription": "Chatbot omnimodal de Baidu (ERNIE 5.1) integrado a su buscador; la serie abierta 4.5 es autohospedable.",
-    "fullDescription": "ERNIE (文心, Wenxin Yiyan) es el modelo de lenguaje de Baidu. La versión ERNIE 5.1 (mayo 2026), construida sobre el buque insignia omnimodal ERNIE 5.0, procesa texto, imagen, audio y video, y se apalanca en la búsqueda y los mapas de Baidu. El linaje anterior, ERNIE 4.5, fue liberado como código abierto (10 modelos) y sí puede autohospedarse. El acceso al chatbot está muy orientado al mercado chino. Sin ERNIE nuevo en octubre —el blog oficial sigue en la 5.1 de mayo—, Baidu dio dos noticias distintas. El 27 de octubre liberó Unlimited OCR 2, un modelo de 3.000 millones de parámetros con licencia MIT que lee documentos de cualquier cantidad de páginas en una sola pasada; para quien procesa expedientes escaneados es lo más aprovechable de Baidu fuera de China. Y el 29 confirmó la salida de Wu Tian, la vicepresidenta que dirigió el desarrollo de ERNIE. Según China Daily (15 de octubre), Baidu será además socio de Apple en China para búsqueda y funciones ligadas a Siri e Inteligencia Visual, mientras Alibaba pone los modelos de base. En Baidu World, el 12 de noviembre de 2026, Baidu presentó ERNIE 5.5 Flash Preview, ya disponible por API en Qianfan; la llama de pesos abiertos, pero al 20 de noviembre los pesos no están publicados (solo la versión base, con licencia propia). Según la prensa, tiene unos 280.000 millones de parámetros con 14.000 millones activos.",
+    "fullDescription": "ERNIE (文心, Wenxin Yiyan) es el modelo de lenguaje de Baidu. La versión ERNIE 5.1 (mayo 2026), construida sobre el buque insignia omnimodal ERNIE 5.0, procesa texto, imagen, audio y video, y se apalanca en la búsqueda y los mapas de Baidu. El linaje anterior, ERNIE 4.5, fue liberado como código abierto (10 modelos) y sí puede autohospedarse. El acceso al chatbot está muy orientado al mercado chino. Sin ERNIE nuevo en octubre —el blog oficial sigue en la 5.1 de mayo—, Baidu dio dos noticias distintas. El 27 de octubre liberó Unlimited OCR 2, un modelo de 3.000 millones de parámetros con licencia MIT que lee documentos de cualquier cantidad de páginas en una sola pasada; para quien procesa expedientes escaneados es lo más aprovechable de Baidu fuera de China. Y el 29 confirmó la salida de Wu Tian, la vicepresidenta que dirigió el desarrollo de ERNIE. Según China Daily (15 de octubre), Baidu será además socio de Apple en China para búsqueda y funciones ligadas a Siri e Inteligencia Visual, mientras Alibaba pone los modelos de base. En Baidu World, el 12 de noviembre de 2026, Baidu presentó ERNIE 5.5 Flash Preview, ya disponible por API en Qianfan; el 23 de noviembre, dos días antes de lo prometido, publicó los pesos en Hugging Face con licencia Apache 2.0 (la versión base conserva su licencia propia). La ficha confirma 280.000 millones de parámetros, 14.000 millones activos y un millón de tokens de contexto; los puntajes son de Baidu, sin réplica independiente, y la descarga pesa entre 166 y 600 GB.",
     "useCases": [
       "Consultas omnimodales integradas al buscador de Baidu",
       "Autohospedar la serie abierta ERNIE 4.5",
@@ -9383,12 +9367,12 @@
     ],
     "bestFor": "Ideal para conocer el omnimodal de Baidu; fuera de China, útil por su serie abierta 4.5",
     "releaseReview": {
-      "date": "2026-11-20",
-      "label": "20 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "Baidu AI Cloud · Qianfan",
-          "url": "https://qianfan.cloud.baidu.com/"
+          "title": "Hugging Face · baidu/ERNIE-5.5-Flash-Preview",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
         }
       ]
     }
@@ -10191,7 +10175,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Una sola cuenta y una sola API para usar cientos de modelos de IA de todas las casas, y comparar precios entre ellos.",
-    "fullDescription": "OpenRouter es la «central telefónica» de los modelos de IA: en vez de abrir una cuenta y un método de pago con OpenAI, otra con Anthropic, otra con Google y otra con cada laboratorio chino, abres una sola en OpenRouter y desde ahí llamas a cientos de modelos con la misma clave y el mismo formato de petición. Muestra en tiempo real el precio por millón de tokens, la latencia y la disponibilidad de cada uno, permite definir alternativas automáticas si un proveedor se cae y publica rankings de qué modelos usa realmente la gente, una de las pocas fuentes públicas de uso real. Es la puerta más práctica desde Colombia para probar modelos chinos como DeepSeek, Kimi, GLM, LongCat o Hunyuan sin lidiar con registros locales, y la vía más simple para probar Muse Spark Open de Meta y Mistral Large 4 sin montar cientos de gigas de GPU. En agosto de 2026 anunció su compra por Stripe, por más de USD 7.000 millones: el enrutamiento de modelos se volvió infraestructura de pagos. Desde entonces sumó enrutamiento por región (peticiones servidas solo dentro de Estados Unidos o de la Unión Europea), retención cero como garantía explícita, texto a voz unificado con las voces de ElevenLabs (7 de octubre), comparativas públicas de enrutadores y, para Enterprise, endpoints privados para modelos ajustados propios (14 de octubre). El 28 de octubre cambió el enrutador por defecto: ya no manda casi todo al proveedor más barato, sino que vigila cada endpoint y equilibra costo, velocidad y fiabilidad; si dependías del más barato, fija el proveedor en tu configuración.",
+    "fullDescription": "OpenRouter es la «central telefónica» de los modelos de IA: en vez de abrir una cuenta y un método de pago con OpenAI, otra con Anthropic, otra con Google y otra con cada laboratorio chino, abres una sola en OpenRouter y desde ahí llamas a cientos de modelos con la misma clave y el mismo formato de petición. Muestra en tiempo real el precio por millón de tokens, la latencia y la disponibilidad de cada uno, permite definir alternativas automáticas si un proveedor se cae y publica rankings de qué modelos usa realmente la gente, una de las pocas fuentes públicas de uso real. Es la puerta más práctica desde Colombia para probar modelos chinos como DeepSeek, Kimi, GLM, LongCat o Hunyuan sin lidiar con registros locales, y la vía más simple para probar Muse Spark Open de Meta y Mistral Large 4 sin montar cientos de gigas de GPU. En agosto de 2026 anunció su compra por Stripe, por más de USD 7.000 millones: el enrutamiento de modelos se volvió infraestructura de pagos. Desde entonces sumó enrutamiento por región (peticiones servidas solo dentro de Estados Unidos o de la Unión Europea), retención cero como garantía explícita, texto a voz unificado con las voces de ElevenLabs (7 de octubre), comparativas públicas de enrutadores y, para Enterprise, endpoints privados para modelos ajustados propios (14 de octubre). El 28 de octubre cambió el enrutador por defecto: ya no manda casi todo al proveedor más barato, sino que vigila cada endpoint y equilibra costo, velocidad y fiabilidad; si dependías del más barato, fija el proveedor en tu configuración. El 22 de noviembre de 2026 OpenRouter informó que investigadores de Dragos encontraron proveedores de inferencia con datos comprometidos o que no cumplían sus políticas de datos. Dice que su propia plataforma no fue vulnerada; retiró tres proveedores y 125 endpoints perdieron la garantía de cero retención. Si envías datos sensibles, fija en tu configuración los proveedores que aceptas y revisa su política de retención.",
     "useCases": [
       "Probar y comparar modelos de distintas casas sin abrir una cuenta en cada una",
       "Conectar un editor o una app a varios modelos con una sola clave",
@@ -10248,12 +10232,12 @@
     ],
     "bestFor": "Ideal para quien quiere probar y comparar muchos modelos —incluidos los chinos— pagando solo por lo que usa",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-11-26",
+      "label": "26 de noviembre de 2026",
       "sources": [
         {
-          "title": "OpenRouter Announcements",
-          "url": "https://openrouter.ai/blog/announcements/"
+          "title": "OpenRouter · incidentes de datos en proveedores de inferencia",
+          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
         }
       ]
     }

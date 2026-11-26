@@ -20,6 +20,58 @@ const METRICS = [
 
 const LATEST_RELEASES = [
   {
+    date: '26 nov 2026',
+    name: 'Regla de chips de EE. UU.',
+    company: 'Departamento de Comercio · EE. UU.',
+    icon: Landmark,
+    color: 'text-warm',
+    bg: 'bg-warm/8',
+    tag: 'Regulación · primeros efectos',
+    title: 'La regla de chips ya frena servidores hacia el Sudeste Asiático y retrasa modelos chinos',
+    body: 'La regla provisional que la Oficina de Industria y Seguridad (BIS) publicó el 16 de noviembre exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil. Esta semana se vieron los primeros efectos. CNBC contó el 25 que revendedores ofrecen miles de GPU que iban a centros de datos con clientes chinos. Según el Financial Times, citado por The Decoder el 26, Nvidia pidió a Dell y Supermicro detener envíos de servidores a los cuatro países asiáticos. Y según Reuters, citado por medios especializados, Z.ai aplazaría GLM-5.5 y Moonshot estiraría su calendario; ninguna de las dos empresas lo confirmó.',
+    use: 'Para Colombia no cambia el acceso a los modelos que ya existen. Lo que cambia es el ritmo: los próximos modelos chinos grandes pueden tardar más. Quien planee cómputo en Brasil debe preguntar a su proveedor si necesita licencia. Cautela: los retrasos son estimaciones de fuentes anónimas, no anuncios.',
+    url: 'https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html',
+  },
+  {
+    date: '24 nov 2026',
+    name: 'MiniMax · incidente de datos',
+    company: 'MiniMax · China',
+    icon: ShieldAlert,
+    color: 'text-warm',
+    bg: 'bg-warm/8',
+    tag: 'Privacidad · API',
+    title: 'MiniMax admite que su sistema abría enlaces enviados a su API',
+    body: 'Un investigador de la firma Dragos contó a Reuters que datos enviados a la API de MiniMax fueron vistos por terceros no identificados, incluso con la opción de no retención: enlaces secretos enviados en las pruebas se abrieron días después desde otra conexión. Dragos hizo casi dos millones de solicitudes de prueba entre julio y noviembre. El 24 de noviembre MiniMax respondió que su sistema de seguridad guardaba y abría automáticamente algunos enlaces, que no retuvo conversaciones completas y que la actividad cesó. OpenRouter retiró tres proveedores y quitó la garantía de cero retención a 125 endpoints; Atlas Cloud dejó de reenviar solicitudes a MiniMax.',
+    use: 'Si usas modelos de MiniMax (M3, M3.1 Flash) directamente o por un intermediario, no envíes enlaces privados, llaves ni datos reservados, y fija en tu configuración qué proveedores aceptas. La lección sirve para cualquier modelo barato: «cero retención» es una promesa del proveedor, no una garantía técnica.',
+    url: 'https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/',
+  },
+  {
+    date: '23 nov 2026',
+    name: 'ERNIE 5.5 Flash Preview',
+    company: 'Baidu · China',
+    icon: Cpu,
+    color: 'text-primary',
+    bg: 'bg-primary/8',
+    tag: 'Pesos · Apache 2.0',
+    title: 'Baidu cumple antes de tiempo: los pesos de ERNIE 5.5 Flash ya se pueden descargar',
+    body: 'Baidu presentó ERNIE 5.5 Flash Preview el 12 de noviembre y prometió los pesos para el 25. Aparecieron el 23 en Hugging Face, sin anuncio y con licencia Apache 2.0; la versión base conserva la licencia propia de Baidu. La ficha confirma lo que antes solo decía la prensa: 280.000 millones de parámetros, 14.000 millones activos y un millón de tokens de contexto. Hay tres variantes, de 166 a 600 GB. Baidu reporta 71,2 en DeepSWE v1.1 y 46,5 en Terminal-Bench 4.0; son evaluaciones propias, y la ficha advierte que el post-entrenamiento sigue en curso.',
+    use: 'Para laboratorios y empresas que quieran autohospedar un modelo grande con una licencia limpia, sin vetos geográficos ni reparto de ingresos. Cautela: es una vista previa, exige un servidor con varias GPU y nadie ha replicado sus cifras; para probarlo, empieza por la API de Qianfan.',
+    url: 'https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview',
+  },
+  {
+    date: '22 nov 2026',
+    name: 'GLM-5.4',
+    company: 'Zhipu AI · China',
+    icon: Brain,
+    color: 'text-accent',
+    bg: 'bg-accent/8',
+    tag: 'Solo Coding Plan · sin API ni pesos',
+    title: 'Zhipu estrena GLM-5.4, pero por ahora solo dentro de su plan de programación',
+    body: 'Zhipu presentó el 22 de noviembre GLM-5.4, su nuevo modelo principal y el primero con lo que llama «Loop Transformer»: un grupo de capas con pesos compartidos se ejecuta dos veces. Suma visión y mantiene un millón de tokens de contexto. Desde el 23 está abierto a todos los usuarios del GLM Coding Plan (desde USD 18 al mes en la versión internacional) y en editores como Trae y Qoder. La API se abrirá «tras completar la evaluación de seguridad» y los pesos se publicarán «de forma responsable», sin fecha ni licencia. No hay puntajes públicos: Zhipu solo cita 200 pruebas internas de programación.',
+    use: 'Para quien ya programa con el GLM Coding Plan: lo recibe sin pagar más. Para todos los demás, una señal: el laboratorio que más defendía los pesos abiertos ahora lanza primero cerrado. Cautela: sin API no puedes medirlo con tus propios casos; espera evaluaciones independientes.',
+    url: 'https://www.zhipuai.cn/zh/research/164',
+  },
+  {
     date: '17 nov 2026',
     name: 'Hy4 Flash',
     company: 'Tencent · China',
@@ -59,45 +111,6 @@ const LATEST_RELEASES = [
     url: 'https://technode.com/2026/11/17/bytedance-opens-seedance-2-5s-4k-video-generation-api-to-developers/',
   },
   {
-    date: '16 nov 2026',
-    name: 'Regla de chips de EE. UU.',
-    company: 'Departamento de Comercio · EE. UU.',
-    icon: Landmark,
-    color: 'text-warm',
-    bg: 'bg-warm/8',
-    tag: 'Regulación · incluye a Brasil',
-    title: 'Washington exige licencia para llevar chips de IA a Brasil y al Sudeste Asiático',
-    body: 'La Oficina de Industria y Seguridad (BIS) de EE. UU. publicó el 16 de noviembre una regla provisional que exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil, por «riesgo inaceptable de desvío». El objetivo es cortar el acceso remoto de empresas chinas a esos chips a través de centros de datos en terceros países. La regla también deroga la Regla de Difusión de IA de la administración Biden. China la rechazó al día siguiente.',
-    use: 'Es la primera vez que un país latinoamericano entra en esta lista. Para Colombia no cambia nada hoy, pero quien planee nube o cómputo en Brasil para entrenar o servir modelos debe preguntar a su proveedor si le afecta. Cautela: es una regla provisional y puede cambiar.',
-    url: 'https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal',
-  },
-  {
-    date: '12 nov 2026',
-    name: 'ERNIE 5.5 Flash Preview',
-    company: 'Baidu · China',
-    icon: Cpu,
-    color: 'text-primary',
-    bg: 'bg-primary/8',
-    tag: 'API · pesos anunciados',
-    title: 'Baidu presenta en Baidu World un ERNIE ligero que se mejora a sí mismo',
-    body: 'En Baidu World, el 12 de noviembre, Baidu presentó ERNIE 5.5 Flash Preview: según la prensa, unos 280.000 millones de parámetros con 14.000 millones activos y un millón de tokens de contexto, ajustado con ERNIE Evolve, una técnica de automejora. Ya se usa por API en Qianfan. Baidu lo llama de pesos abiertos, pero al 20 de noviembre los pesos no están en Hugging Face; solo está la versión base, con licencia propia de Baidu. También mostró un modelo de video de microexpresiones y uno de razonamiento ligero, ambos solo por API.',
-    use: 'Por ahora, una señal para seguir: si los pesos salen con licencia permisiva, será otra opción barata para autohospedar. Cautela: el precio en dólares y las cifras técnicas vienen de prensa, no de una ficha oficial; espera los pesos antes de planear algo con él.',
-    url: 'https://qianfan.cloud.baidu.com/',
-  },
-  {
-    date: '11 nov 2026',
-    name: 'MiniMax H3-Image',
-    company: 'MiniMax · China',
-    icon: ImageIcon,
-    color: 'text-accent',
-    bg: 'bg-accent/8',
-    tag: 'Pesos · licencia comunitaria',
-    title: 'MiniMax libera un generador de imágenes en 4K en menos de diez segundos',
-    body: 'MiniMax publicó H3-Image el 11 de noviembre, con pesos en Hugging Face: genera y edita imágenes, acepta hasta 16 imágenes de referencia y entrega 4K (4096×4096) en menos de diez segundos, según la empresa. Se usa también por la API de MiniMax, MiniMax Code y Hailuo AI, con 50 % de descuento la semana de lanzamiento en resoluciones 4K o mayores. Lo que no está: el número de parámetros y un precio por imagen; MiniMax solo dice que cuesta entre el 50 % y el 70 % de las ofertas comparables. La licencia comunitaria no es de código abierto y, según agregadores, excluye por defecto a EE. UU. y la Unión Europea.',
-    use: 'Para fotos de producto y piezas en alta resolución de PyMEs y agencias, por API o en un servidor propio. Cautela: lee la licencia antes de usarlo comercialmente, sobre todo si tus clientes están en EE. UU. o Europa.',
-    url: 'https://www.minimax.io/blog/minimax-h3-image',
-  },
-  {
     date: '4 nov 2026',
     name: 'LongCat-2.5',
     company: 'Meituan · China',
@@ -135,19 +148,6 @@ const LATEST_RELEASES = [
     body: 'Moonshot subió a Hugging Face los pesos de Kimi K3.1 Pro el 2 de noviembre, dos días antes de la fecha prometida. La ficha resuelve lo que faltaba en el anuncio del 23 de octubre: 2,8 billones de parámetros, 104.000 millones activos, un millón de tokens de contexto y entrada de texto e imagen. La licencia es propia, tipo MIT modificada: quien venda el modelo como servicio y facture más de 20 millones de dólares al año necesita un acuerdo aparte, y los productos muy grandes deben mostrar el nombre del modelo. La API sigue en 2 dólares por millón de tokens de entrada y 10 de salida (0,20 con acierto de caché); la variante Highspeed cuesta el doble.',
     use: 'Para expedientes largos y agentes de código a bajo precio, por API con tarjeta internacional, o para laboratorios con cómputo propio. Cautela: Moonshot sigue bajo investigación del regulador chino y señalado por Anthropic y OpenAI; no le entregues datos personales ni reservados.',
     url: 'https://huggingface.co/moonshotai/Kimi-K3.1-Pro',
-  },
-  {
-    date: '31 oct 2026',
-    name: 'dsh-superagent',
-    company: 'DeepSeek · China',
-    icon: Code2,
-    color: 'text-primary',
-    bg: 'bg-primary/8',
-    tag: 'Código MIT · prototipo',
-    title: 'DeepSeek suelta un agente que escucha al equipo y responde con pull requests',
-    body: 'DeepSeek abrió en GitHub, con licencia MIT, dsh-superagent: un agente de programación «proactivo» que vive en un solo repositorio, se empaqueta para su DeepSeek Harness y recibe pedidos por GitHub o, si se configura, por Feishu, el chat de trabajo de ByteDance. Cuando una persona autorizada le pide algo, abre su propio ítem de trabajo, trabaja en una sesión aparte y contesta en el hilo original, por ejemplo con un pull request; un panel web muestra lo que necesita a un humano. Por defecto no fusiona código con su cuenta, ningún mensaje puede ampliarle los permisos y los pedidos que no van dirigidos a él solo se registran. Bloomberg lo leyó como un tiro a Claude Code de Anthropic; en tres días pasó de 16.000 estrellas. Lo que no está: el README no dice qué modelo usa, no hay puntajes ni precio, y DeepSeek advierte que es «un prototipo de investigación», «no un producto oficial» y «no idéntico» a su versión interna.',
-    use: 'Para equipos de software que quieran estudiar cómo se diseña un agente con permisos acotados y trazabilidad, en un repositorio de prueba. Cautela: es código de un solo commit y sin soporte; no lo conectes a repositorios con secretos ni a chats con datos de clientes, y revisa cada pull request a mano.',
-    url: 'https://github.com/deepseek-ai/dsh-superagent-prototype',
   }
 ]
 
@@ -248,7 +248,7 @@ const CHINA_SECTIONS = [
         url: 'https://www.kimi.com',
       },
       {
-        name: 'Z.ai (GLM)', company: 'Zhipu AI (智谱)', version: 'GLM-5.3 · pesos el 28 ago-2026', ficha: 'glm-zai',
+        name: 'Z.ai (GLM)', company: 'Zhipu AI (智谱)', version: 'GLM-5.3 con pesos · GLM-5.4 solo en Coding Plan (22 nov-2026)', ficha: 'glm-zai',
         what: 'Programación y agentes de larga duración con 1M de contexto y 128K de salida. GLM-5.3 conserva la base de 743.000 millones de parámetros de la 5.2 y toda la mejora viene del post-entrenamiento: encabeza CyberGym (84,5 %), el banco de pruebas de hallazgo de vulnerabilidades reales.',
         price: 'Chat freemium · API a USD 1,40/4,40 por millón · GLM Coding Plan desde ~$18/mes', west: '≈ Claude (más barato)', open: 'GLM-5.3 con licencia propia; GLM-5.3-Flash con MIT',
         access: 'chat.z.ai — global, interfaz en inglés',
@@ -792,7 +792,7 @@ export default function HerramientasAsiaticas() {
             Mientras Occidente discute, Asia despliega. China convirtió la IA en una guerra de{' '}
             <span className="text-text font-semibold">precios y código abierto</span>; Corea, Japón e India construyen{' '}
             <span className="text-text font-semibold">modelos soberanos</span> en su propia lengua. Una guía práctica
-            —en español, verificada al 20 de noviembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
+            —en español, verificada al 26 de noviembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2 mb-10 text-sm">

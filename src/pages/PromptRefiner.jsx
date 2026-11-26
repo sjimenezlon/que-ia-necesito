@@ -13,7 +13,7 @@ import ConstraintsStep from '../components/prompt-refiner/ConstraintsStep'
 import GeneratedPrompt from '../components/prompt-refiner/GeneratedPrompt'
 import { updates } from '../data/editorial'
 
-const UPDATED_AT = '20 de noviembre de 2026'
+const UPDATED_AT = '26 de noviembre de 2026'
 
 const DOMAINS = [
   { id: 'artes', label: 'Artes', icon: Palette, desc: 'Creación artística, visual, musical, literaria y escénica.', color: 'bg-red-50 text-red-600 border-red-200' },
@@ -247,7 +247,7 @@ const MODEL_SNAPSHOT = [
   {
     name: 'GPT-6.2 Astra y Sol',
     house: 'OpenAI · 17 nov 2026',
-    note: 'Astra, para trabajo profesional complejo, y Sol, para el día a día, llegan a ChatGPT Work y Codex en Plus, Pro, Enterprise y Edu; el modo Chat conserva sus modelos. Por API, Astra cuesta USD 8 de entrada y 40 de salida por millón de tokens (un 20 % menos que GPT-6 Astra) y Sol, 2 y 10.',
+    note: 'Astra, para trabajo profesional complejo, y Sol, para el día a día, llegaron a ChatGPT Work y Codex en Plus, Pro, Enterprise y Edu; desde el 23 de noviembre una versión de Sol también está en el modo Chat de los planes de pago (no en Free ni Go). Por API, Astra cuesta USD 8 de entrada y 40 de salida por millón de tokens (un 20 % menos que GPT-6 Astra) y Sol, 2 y 10.',
   },
   {
     name: 'Gemini 4 Hydrogen',
