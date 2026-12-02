@@ -21,6 +21,7 @@ import {
 } from 'lucide-react'
 import CopyButton from '../components/CopyButton'
 import ShareLink from '../components/ShareLink'
+import DataLab from '../components/DataLab'
 import { ToolFavicon } from '../components/ToolCard'
 import { getToolById } from '../utils/recommender'
 import { SITE_URL } from '../utils/site'
@@ -420,8 +421,8 @@ export default function SectorPublico() {
               Encontrar mi caso de uso
               <ArrowRight size={17} aria-hidden="true" />
             </a>
-            <a className="action-text" href="#novedades">
-              Qué cambió en 2026
+            <a className="action-text" href="#tablero">
+              Hacer un tablero con datos públicos
               <ArrowRight size={15} aria-hidden="true" />
             </a>
           </div>
@@ -493,6 +494,7 @@ export default function SectorPublico() {
         <a href="#novedades">Novedades 2026</a>
         <a href="#madurez">Preparar un piloto</a>
         <a href="#notebook-lab">Gemini Notebook</a>
+        <a href="#tablero">Tablero con datos</a>
         <a href="#primera-semana">Primera semana</a>
         <a href="#fuentes">Fuentes</a>
       </nav>
@@ -823,9 +825,11 @@ export default function SectorPublico() {
 
         <NotebookLab />
 
+        <DataLab />
+
         <section id="primera-semana" className="public-section">
           <SectionHeading
-            number="04"
+            number="05"
             title="Un primer piloto en cinco jornadas"
           >
             Una propuesta de trabajo para una tarea acotada con información
@@ -858,7 +862,7 @@ export default function SectorPublico() {
 
         <section id="fuentes" className="public-section">
           <SectionHeading
-            number="05"
+            number="06"
             title="Fuentes para verificar y profundizar"
           >
             Referencias consultadas el {REVIEW_DATE}. Esta selección orienta la

@@ -1,0 +1,1104 @@
+﻿codigo_dane,departamento,municipio,pdet,ruralidad,categoria_ley617,poblacion_2024,pobreza_multidimensional_2018,desempeno_municipal_2024,mdm_educacion,desempeno_fiscal_2024,ingresos_totales_2024_millones,ingresos_tributarios_2024_millones,riesgo_agua_2024
+05001,Antioquia,Medellín,No,Ciudades y aglomeraciones,ESP,2524747,12.8,83.3,74.2,69.7,9550875,3430336,Sin riesgo
+05002,Antioquia,Abejorral,No,Rural,6,21121,40.6,48.8,59.9,49.9,38553,4692,Medio
+05004,Antioquia,Abriaquí,No,Rural disperso,6,2810,34.8,43.3,50.4,55.8,9200,607,Alto
+05021,Antioquia,Alejandría,No,Rural,6,5196,31.9,44.7,59.9,61.4,16264,1795,Medio
+05030,Antioquia,Amagá,No,Intermedio,5,32595,22.9,49.4,64.6,65.3,79522,18632,Medio
+05031,Antioquia,Amalfi,Si,Rural,6,28716,43.3,57.9,54.8,47.8,53305,8101,Alto
+05034,Antioquia,Andes,No,Intermedio,6,45212,40.1,65.1,59.3,63.2,88019,18429,Medio
+05036,Antioquia,Angelópolis,No,Intermedio,6,6149,30.7,50.9,68.2,42.9,14054,2074,Alto
+05038,Antioquia,Angostura,No,Rural disperso,6,12413,53.8,60.9,49.9,54.1,29012,3908,Alto
+05040,Antioquia,Anorí,Si,Rural,6,20688,53.3,44.4,51.8,49.6,65454,4901,Sin riesgo
+05042,Antioquia,Santafé de Antioquia,No,Intermedio,5,28130,29.7,68.4,68.2,65.3,87053,33635,Medio
+05044,Antioquia,Anzá,No,Rural disperso,6,7628,47.1,51.8,60.2,47.9,20240,1967,Alto
+05045,Antioquia,Apartadó,Si,Ciudades y aglomeraciones,3,124423,28,74.8,64.6,51.4,336622,56625,Sin riesgo
+05051,Antioquia,Arboletes,No,Rural,6,31449,59.1,52.6,58.7,58.8,81324,7745,Alto
+05055,Antioquia,Argelia,No,Rural,6,8170,48.7,47.5,56.9,45.5,19655,1348,Bajo
+05059,Antioquia,Armenia,No,Rural,6,5308,37.7,48.3,41.9,40.6,11092,1281,Sin riesgo
+05079,Antioquia,Barbosa,No,Ciudades y aglomeraciones,4,62506,22.2,50.1,61.2,58,99920,39944,Medio
+05086,Antioquia,Belmira,No,Rural,6,6193,40.8,53.8,65.5,48,17276,3553,Medio
+05088,Antioquia,Bello,No,Ciudades y aglomeraciones,1,593344,14.2,73.7,70.8,68.4,836289,269106,Sin riesgo
+05091,Antioquia,Betania,No,Intermedio,6,10758,53.6,61.3,52.7,58.4,22049,3508,Medio
+05093,Antioquia,Betulia,No,Intermedio,6,16861,53.1,50,59.9,51.5,35481,4214,Medio
+05101,Antioquia,Ciudad Bolívar,No,Intermedio,6,27391,40.4,66.4,58,53.4,52319,10825,Medio
+05107,Antioquia,Briceño,Si,Rural,6,8023,55.4,62.3,48.1,55.4,28051,7602,Alto
+05113,Antioquia,Buriticá,No,Rural disperso,6,10848,51.3,60,60.9,55.5,63558,10254,Sin riesgo
+05120,Antioquia,Cáceres,Si,Rural disperso,6,29159,66.4,53.8,55.9,44.6,55201,5412,Medio
+05125,Antioquia,Caicedo,No,Rural disperso,6,9036,54.6,48.4,60.4,46.9,23988,1910,Sin riesgo
+05129,Antioquia,Caldas,No,Ciudades y aglomeraciones,3,88316,16,64.4,75.7,55.7,104509,44248,Bajo
+05134,Antioquia,Campamento,No,Rural,6,9940,59.3,37.4,50.3,40.4,22307,1229,Alto
+05138,Antioquia,Cañasgordas,No,Rural,6,15570,45.3,50.1,62.1,59.3,41483,7556,Alto
+05142,Antioquia,Caracolí,No,Rural,6,4538,35.9,66,56.4,36.5,13879,2408,Sin riesgo
+05145,Antioquia,Caramanta,No,Intermedio,6,4556,30.5,55.7,60.4,41.7,11628,2008,Alto
+05147,Antioquia,Carepa,Si,Intermedio,6,50543,34.4,52.7,61.8,49.2,69189,20872,Medio
+05148,Antioquia,El Carmen de Viboral,No,Intermedio,2,68325,18.5,56.6,77.6,54.6,116314,53603,Sin riesgo
+05150,Antioquia,Carolina,No,Rural,6,3947,20.4,71.6,81.8,56,18142,2233,Bajo
+05154,Antioquia,Caucasia,Si,Ciudades y aglomeraciones,5,93572,36,38.3,64,57.9,183970,40450,Bajo
+05172,Antioquia,Chigorodó,Si,Intermedio,6,56758,37.7,51.1,67.6,62,116290,19788,Bajo
+05190,Antioquia,Cisneros,No,Intermedio,6,10040,28.8,56.1,64.5,54,30146,5263,Alto
+05197,Antioquia,Cocorná,No,Intermedio,6,16062,42.9,49.8,75.5,53.8,45705,4519,Medio
+05206,Antioquia,Concepción,No,Rural,6,5108,33,57.1,59.2,61,15891,2442,Sin riesgo
+05209,Antioquia,Concordia,No,Intermedio,6,22182,48.5,64.3,52.1,46.8,47428,6413,Sin riesgo
+05212,Antioquia,Copacabana,No,Ciudades y aglomeraciones,3,89546,11.6,71.4,75.9,75.3,111715,59517,Sin riesgo
+05234,Antioquia,Dabeiba,Si,Rural,6,24651,60.5,44.5,57.4,48.3,69419,7119,Alto
+05237,Antioquia,Don Matías,No,Intermedio,6,19689,19.7,61.6,71.7,59.4,42770,12225,Medio
+05240,Antioquia,Ebéjico,No,Rural,6,12627,39.1,58.7,57.7,49.5,24767,3555,Medio
+05250,Antioquia,El Bagre,Si,Intermedio,4,55742,53.7,51.8,56.7,62.4,132914,14561,Medio
+05264,Antioquia,Entrerrios,No,Intermedio,6,12568,23.1,62.1,69.4,71,33710,10406,Bajo
+05266,Antioquia,Envigado,No,Ciudades y aglomeraciones,1,260430,4.9,83.1,72.5,70.5,762668,427768,Sin riesgo
+05282,Antioquia,Fredonia,No,Intermedio,6,26245,31.6,62.7,48.5,51.3,39636,11646,Bajo
+05284,Antioquia,Frontino,No,Rural,6,21716,51.3,55.1,62.1,44.1,52577,4347,Alto
+05306,Antioquia,Giraldo,No,Intermedio,6,6331,33.4,66.5,74.4,52.5,20068,5296,Alto
+05308,Antioquia,Girardota,No,Ciudades y aglomeraciones,2,60604,13.9,70.9,72.1,56.6,132970,89200,Bajo
+05310,Antioquia,Gómez Plata,No,Rural,6,10301,34.1,63.8,53.6,69,25019,4245,Alto
+05313,Antioquia,Granada,No,Intermedio,6,10463,33.4,38.9,66.5,56.1,26936,2252,Alto
+05315,Antioquia,Guadalupe,No,Intermedio,6,6975,41.1,62.6,59.5,55.4,22147,3892,Alto
+05318,Antioquia,Guarne,No,Intermedio,2,64068,17,78.1,69.2,64.4,136069,79466,Sin riesgo
+05321,Antioquia,Guatapé,No,Intermedio,6,9518,11.4,66.4,84.5,67.8,33931,11557,Sin riesgo
+05347,Antioquia,Heliconia,No,Rural,6,5126,37.5,57.9,64.6,48.9,14169,1886,Alto
+05353,Antioquia,Hispania,No,Intermedio,6,5862,36.9,43,58.6,43.9,12208,2118,Bajo
+05360,Antioquia,Itagüí,No,Ciudades y aglomeraciones,1,302075,10.9,81.2,69.5,75.1,902896,426044,Sin riesgo
+05361,Antioquia,Ituango,Si,Rural,6,29342,57.6,48.4,46.7,57.1,65264,5921,Alto
+05364,Antioquia,Jardín,No,Intermedio,6,15350,28.5,65,64.6,47,35053,8241,Medio
+05368,Antioquia,Jericó,No,Intermedio,6,14317,25.8,58.6,59.7,50.3,33418,9515,Medio
+05376,Antioquia,La Ceja,No,Intermedio,2,72033,11.5,80.6,75.2,68.2,143332,84906,Sin riesgo
+05380,Antioquia,La Estrella,No,Ciudades y aglomeraciones,2,81925,9.2,71.8,80.8,64.3,198390,122388,Sin riesgo
+05390,Antioquia,La Pintada,No,Intermedio,6,8554,31.2,73.1,65.9,60.7,20605,6290,Sin riesgo
+05400,Antioquia,La Unión,No,Intermedio,6,23718,23,70.8,79.7,65.9,44826,15189,Bajo
+05411,Antioquia,Liborina,No,Rural disperso,6,10817,43.3,41.5,53.3,38.5,23335,2051,Alto
+05425,Antioquia,Maceo,No,Rural,6,8808,36,43,69.9,53.9,25167,7516,Medio
+05440,Antioquia,Marinilla,No,Intermedio,3,73095,15.4,65.4,78.6,63.6,125249,49503,Sin riesgo
+05467,Antioquia,Montebello,No,Intermedio,6,6595,39.5,63.9,63.7,47.3,20234,2166,Alto
+05475,Antioquia,Murindó,Si,Rural disperso,6,5769,81.5,40,53.1,44.3,29932,1117,
+05480,Antioquia,Mutatá,Si,Rural,6,13872,57.8,57.9,69.1,57.9,56250,4932,Medio
+05483,Antioquia,Nariño,No,Rural,6,10906,51.8,54.9,51.5,49.8,24554,1859,Alto
+05490,Antioquia,Necoclí,Si,Rural,6,42718,62.7,57.2,64.2,51.3,136237,14969,Alto
+05495,Antioquia,Nechí,Si,Rural,6,28955,61.5,46.3,61.8,55.8,63720,4467,Sin riesgo
+05501,Antioquia,Olaya,No,Rural disperso,6,3431,33.4,53.7,52.2,46.8,11015,828,Medio
+05541,Antioquia,Peñol,No,Intermedio,6,23491,20,49.8,81.1,62.5,52817,14534,Sin riesgo
+05543,Antioquia,Peque,No,Rural,6,8733,53.5,48.3,55.8,60.6,27546,2184,Alto
+05576,Antioquia,Pueblorrico,No,Intermedio,6,9040,45.7,52.3,55.2,51,20738,2537,Medio
+05579,Antioquia,Puerto Berrío,No,Intermedio,6,39164,32.1,57.6,56.1,54.5,82492,26916,Bajo
+05585,Antioquia,Puerto Nare,No,Rural,6,15465,33.1,55,52.4,54.1,37824,10036,Medio
+05591,Antioquia,Puerto Triunfo,No,Rural,6,20006,29.3,67.6,72.3,62.2,49303,13506,Medio
+05604,Antioquia,Remedios,Si,Rural,5,32457,42.1,47.1,79,68.1,86797,22250,Sin riesgo
+05607,Antioquia,Retiro,No,Intermedio,3,26766,11.7,68.9,72.7,72.3,86362,64998,Bajo
+05615,Antioquia,Rionegro,No,Ciudades y aglomeraciones,1,151872,9.5,85.8,83,74.5,741397,409196,Sin riesgo
+05628,Antioquia,Sabanalarga,No,Rural,6,9827,52.8,56.1,52.3,40,34748,2534,Sin riesgo
+05631,Antioquia,Sabaneta,No,Ciudades y aglomeraciones,1,103765,4.5,76,80.2,73.1,353719,205644,Sin riesgo
+05642,Antioquia,Salgar,No,Intermedio,6,18915,49.7,64.2,54.3,51,41567,5229,Bajo
+05647,Antioquia,San Andrés de Cuerquía,No,Rural,6,7406,48.5,41.8,52.2,34.3,20323,2176,Medio
+05649,Antioquia,San Carlos,No,Rural,6,16912,30.5,49.3,64,64.9,50734,6772,Alto
+05652,Antioquia,San Francisco,No,Rural,6,6013,46.4,64.1,55.7,52.1,20734,1335,Medio
+05656,Antioquia,San Jerónimo,No,Intermedio,6,17982,30.5,73,64.8,76.7,44157,15065,Medio
+05658,Antioquia,San José de la Montaña,No,Rural,6,3963,34,38.8,50.2,40.6,9229,1210,Sin riesgo
+05659,Antioquia,San Juan de Urabá,No,Intermedio,6,20025,61.1,59.6,56.2,60.7,63766,6117,Sin riesgo
+05660,Antioquia,San Luis,No,Rural,6,14242,32.4,66.1,72.5,61.2,31755,3951,Medio
+05664,Antioquia,San Pedro de los Milagros,No,Intermedio,5,22297,19.5,69.3,83.7,56.9,66381,23195,Sin riesgo
+05665,Antioquia,San Pedro de Urabá,Si,Intermedio,6,32352,62.3,52.4,55.7,54.7,77772,5482,Alto
+05667,Antioquia,San Rafael,No,Rural,6,17222,36.8,51.3,64,42.2,38906,5679,Medio
+05670,Antioquia,San Roque,No,Intermedio,6,24238,40.8,58.9,58.4,54,43232,5704,Alto
+05674,Antioquia,San Vicente,No,Intermedio,6,24534,27.8,62,66.8,60.3,45402,8244,Bajo
+05679,Antioquia,Santa Bárbara,No,Intermedio,6,29171,28.1,67.2,54.5,49.3,35691,17769,Bajo
+05686,Antioquia,Santa Rosa de Osos,No,Rural,5,39788,30.9,57.3,68.3,63,75641,21754,Bajo
+05690,Antioquia,Santo Domingo,No,Rural disperso,6,13434,41.5,52.1,73.1,60.1,40289,6777,Alto
+05697,Antioquia,El Santuario,No,Intermedio,6,39396,22,65.5,71.6,61.5,59628,18209,Bajo
+05736,Antioquia,Segovia,Si,Intermedio,2,39116,42.8,61.5,69.5,46.8,139478,29035,Sin riesgo
+05756,Antioquia,Sonson,No,Rural,5,36144,37.9,62.2,66.1,65.3,85335,25761,Medio
+05761,Antioquia,Sopetrán,No,Intermedio,6,16366,28.7,59.2,72.7,56,41154,12375,Sin riesgo
+05789,Antioquia,Támesis,No,Intermedio,6,16676,36.6,56.6,61.4,48.3,37403,7611,Medio
+05790,Antioquia,Tarazá,Si,Rural,6,29027,53.5,46.5,54.8,49.2,52907,3574,Alto
+05792,Antioquia,Tarso,No,Intermedio,6,6530,42.6,68.7,60.3,46.1,16488,4716,Bajo
+05809,Antioquia,Titiribí,No,Intermedio,6,11449,30.3,58.3,55.5,40.7,23553,5840,Alto
+05819,Antioquia,Toledo,No,Rural,6,4867,53.5,58.4,55.4,47.9,21881,2864,Sin riesgo
+05837,Antioquia,Turbo,Si,Ciudades y aglomeraciones,5,130019,49.9,62.6,64.3,41.9,406927,32735,Medio
+05842,Antioquia,Uramita,No,Rural,6,7406,55.6,54.5,50.7,41.1,20714,2048,Alto
+05847,Antioquia,Urrao,No,Rural,6,31776,46.1,51,66,41.8,60000,9041,Alto
+05854,Antioquia,Valdivia,Si,Rural,6,14927,59.3,65.7,56.8,54.1,37452,3830,Alto
+05856,Antioquia,Valparaíso,No,Intermedio,6,6683,25.9,67.2,53.4,47.2,13412,3951,Medio
+05858,Antioquia,Vegachí,No,Rural,6,12126,41,74.1,78,57.9,36801,6800,Bajo
+05861,Antioquia,Venecia,No,Intermedio,6,12343,25.8,59.9,59.8,49.6,26424,7942,Medio
+05873,Antioquia,Vigía del Fuerte,Si,Rural disperso,6,11150,76.1,29.6,47.6,46.6,33548,3089,Alto
+05885,Antioquia,Yalí,No,Rural,6,7746,44,34.3,54.3,51.8,18992,2368,Alto
+05887,Antioquia,Yarumal,No,Intermedio,5,41862,33.8,56.8,60,41.7,87237,25215,Medio
+05890,Antioquia,Yolombó,No,Rural,6,24828,45,52.9,52.6,55.4,50428,8526,Alto
+05893,Antioquia,Yondó,Si,Rural,5,21677,46.3,64,64.6,64.5,69725,16545,Bajo
+05895,Antioquia,Zaragoza,Si,Rural,6,26532,58,55.6,64.1,58.1,77483,16171,Inviable sanitariamente
+08001,Atlántico,Barranquilla,No,Ciudades y aglomeraciones,ESP,1279120,17.4,82,71.7,75.5,5000441,2239621,Sin riesgo
+08078,Atlántico,Baranoa,No,Ciudades y aglomeraciones,6,73740,33.5,44.7,65,60.5,102346,16974,Bajo
+08137,Atlántico,Campo de la Cruz,No,Intermedio,6,26781,64.6,32.5,65.1,51.5,50123,1650,Sin riesgo
+08141,Atlántico,Candelaria,No,Intermedio,6,19104,52,44.3,57.4,33.5,35145,1794,Sin riesgo
+08296,Atlántico,Galapa,No,Ciudades y aglomeraciones,4,69030,23.8,76.1,58.1,61.3,123324,46879,Sin riesgo
+08372,Atlántico,Juan de Acosta,No,Intermedio,6,23939,36.7,35.9,63.5,63.8,43160,7094,Sin riesgo
+08421,Atlántico,Luruaco,No,Intermedio,6,32443,55.4,53.4,60.3,51.9,53303,9356,Bajo
+08433,Atlántico,Malambo,No,Ciudades y aglomeraciones,3,149019,30,37.6,61.6,43.4,279848,52972,Sin riesgo
+08436,Atlántico,Manatí,No,Intermedio,6,23362,48.4,41.7,57.8,51.8,44836,1643,Sin riesgo
+08520,Atlántico,Palmar de Varela,No,Ciudades y aglomeraciones,6,34647,36,49.3,69.3,62,45495,7811,Sin riesgo
+08549,Atlántico,Piojó,No,Rural,6,7724,45.2,48.7,52.4,43.6,15886,2724,Sin riesgo
+08558,Atlántico,Polonuevo,No,Ciudades y aglomeraciones,6,21012,30.5,49.5,54.6,42.6,32712,2241,Sin riesgo
+08560,Atlántico,Ponedera,No,Ciudades y aglomeraciones,6,27097,46.7,43.8,62.2,60.3,48014,4253,Bajo
+08573,Atlántico,Puerto Colombia,No,Ciudades y aglomeraciones,3,62582,14.4,81.3,67.6,62.7,146309,101963,Sin riesgo
+08606,Atlántico,Repelón,No,Intermedio,6,29894,54.6,56.9,62.9,53.6,53193,6043,Sin riesgo
+08634,Atlántico,Sabanagrande,No,Ciudades y aglomeraciones,6,38726,31.9,58.5,70.1,57.7,46924,6580,Sin riesgo
+08638,Atlántico,Sabanalarga,No,Ciudades y aglomeraciones,5,103909,36.5,52.7,67.3,69.3,149654,22456,Sin riesgo
+08675,Atlántico,Santa Lucía,No,Intermedio,6,19147,47.2,50,49.5,59.8,29052,754,Sin riesgo
+08685,Atlántico,Santo Tomás,No,Ciudades y aglomeraciones,6,36050,25.8,44.6,56.1,56.8,42522,5634,Sin riesgo
+08758,Atlántico,Soledad,No,Ciudades y aglomeraciones,2,710269,18.6,55.8,69.6,58.3,1112597,146529,Sin riesgo
+08770,Atlántico,Suan,No,Intermedio,6,14150,43.8,44.2,59.3,51.6,21903,755,Sin riesgo
+08832,Atlántico,Tubará,No,Ciudades y aglomeraciones,6,20017,32.8,60.8,44.8,71.2,30074,4168,Sin riesgo
+08849,Atlántico,Usiacurí,No,Ciudades y aglomeraciones,6,15033,32.7,56.2,54.9,71.6,22426,2489,Sin riesgo
+11001,"Bogotá, D.C.","Bogotá, D.C.",No,Ciudades y aglomeraciones,ESP,7918660,9,58.6,66.5,77,25039941,14031892,Sin riesgo
+13001,Bolívar,Cartagena,No,Ciudades y aglomeraciones,ESP,1010408,19.9,78.4,74.1,63.4,3574724,1376553,Sin riesgo
+13006,Bolívar,Achí,No,Rural disperso,6,27507,62.4,36.5,53.7,44.3,56605,1450,Medio
+13030,Bolívar,Altos del Rosario,No,Rural,6,11401,70.7,24.6,50.4,56,29598,808,Alto
+13042,Bolívar,Arenal,Si,Rural,6,8533,62,39.5,63.1,64.7,38311,1038,Bajo
+13052,Bolívar,Arjona,No,Ciudades y aglomeraciones,6,73374,47.4,48.5,61,53.8,116613,13554,Sin riesgo
+13062,Bolívar,Arroyohondo,No,Intermedio,6,8531,68.4,13.4,57.7,56.3,28439,1534,Bajo
+13074,Bolívar,Barranco de Loba,No,Rural,6,17222,68.9,28.6,65.7,47.6,40278,1185,Alto
+13140,Bolívar,Calamar,No,Intermedio,6,24810,62.5,28.1,60.9,59.8,58244,3217,Bajo
+13160,Bolívar,Cantagallo,Si,Rural,6,8825,50.6,48.8,66,64,28095,6507,Sin riesgo
+13188,Bolívar,Cicuco,No,Intermedio,6,15697,61.3,53.8,55.1,56.5,33194,2718,Bajo
+13212,Bolívar,Córdoba,Si,Rural disperso,6,18180,61.9,30.1,54.4,49,41016,2905,Medio
+13222,Bolívar,Clemencia,No,Ciudades y aglomeraciones,6,15919,63,25.9,58.3,49,47417,3495,Medio
+13244,Bolívar,El Carmen de Bolívar,Si,Intermedio,6,76463,58.4,47.6,65.6,66.4,157073,8384,Sin riesgo
+13248,Bolívar,El Guamo,Si,Rural,6,9616,59.5,35.4,53.5,49.7,24903,1387,Medio
+13268,Bolívar,El Peñón,No,Rural,6,8018,67.7,32.8,59,53,24254,939,Bajo
+13300,Bolívar,Hatillo de Loba,No,Rural,6,13252,73.8,36.1,63.5,55.4,36428,1339,Alto
+13430,Bolívar,Magangué,No,Intermedio,5,149065,49.1,60.3,59.9,65,418652,35261,Bajo
+13433,Bolívar,Mahates,No,Intermedio,6,31676,54.3,41.5,57.7,52.5,52248,3216,Medio
+13440,Bolívar,Margarita,No,Rural disperso,6,11721,65.6,50.1,56,46,29759,939,Alto
+13442,Bolívar,María la Baja,Si,Intermedio,6,48970,63.2,29.9,60.8,57.7,93426,8110,Sin riesgo
+13458,Bolívar,Montecristo,No,Rural disperso,6,16510,70.1,26.2,51.7,49.2,41477,2559,Bajo
+13468,Bolívar,Santa Cruz de Mompox,No,Intermedio,6,48552,49.1,24.8,67.6,42.1,93123,6662,Bajo
+13473,Bolívar,Morales,Si,Rural,6,25591,57.6,40.7,51.2,52.2,64988,9249,Bajo
+13490,Bolívar,Norosí,No,Rural disperso,6,12515,66.2,58.5,58.5,61,26817,407,Medio
+13549,Bolívar,Pinillos,No,Rural disperso,6,25747,67.5,36,53.1,32.3,37084,390,Bajo
+13580,Bolívar,Regidor,No,Rural,6,7810,48.9,39,49.6,60.3,25936,605,Bajo
+13600,Bolívar,Río Viejo,No,Rural,6,12277,57.3,48.2,51.6,41.9,23896,1290,Bajo
+13620,Bolívar,San Cristóbal,No,Ciudades y aglomeraciones,6,9542,49.9,28.4,63.2,51.9,21128,1857,Medio
+13647,Bolívar,San Estanislao,No,Intermedio,6,21053,50.7,31.3,56.5,62.5,47313,2876,Bajo
+13650,Bolívar,San Fernando,No,Rural disperso,6,12766,64.3,9.3,48.5,46.1,29967,1093,Alto
+13654,Bolívar,San Jacinto,Si,Intermedio,6,27176,60.3,31.6,58.9,54.5,58070,2986,
+13655,Bolívar,San Jacinto del Cauca,No,Rural disperso,6,10708,66.7,31.9,49.8,54.8,30703,1354,Alto
+13657,Bolívar,San Juan Nepomuceno,Si,Intermedio,6,42048,56.2,39.3,61.8,53.9,72416,6624,Medio
+13667,Bolívar,San Martín de Loba,No,Rural,6,15853,60.6,32.5,65.4,42.5,39493,1108,Medio
+13670,Bolívar,San Pablo,Si,Rural,6,29026,54,37,61.2,54.8,68431,4647,Sin riesgo
+13673,Bolívar,Santa Catalina,No,Intermedio,6,15213,54.8,55.5,61,46.8,38594,3006,Alto
+13683,Bolívar,Santa Rosa,No,Ciudades y aglomeraciones,6,22371,54.3,22.3,53.3,61.6,63399,8447,Medio
+13688,Bolívar,Santa Rosa del Sur,Si,Rural,6,33643,43.6,57.4,81.5,62.5,117899,8035,Sin riesgo
+13744,Bolívar,Simití,Si,Rural,6,18510,54.8,31.7,59.4,63.9,40497,3232,Sin riesgo
+13760,Bolívar,Soplaviento,No,Intermedio,6,12824,39.4,36.2,48.9,66,45226,509,Sin riesgo
+13780,Bolívar,Talaigua Nuevo,No,Intermedio,6,14965,50.7,32.3,55.5,39,27798,2329,Medio
+13810,Bolívar,Tiquisio,No,Rural,6,18535,73,43.5,61.7,36,33690,251,Alto
+13836,Bolívar,Turbaco,No,Ciudades y aglomeraciones,3,124939,30.4,57.2,73.1,65.1,185378,60526,Sin riesgo
+13838,Bolívar,Turbaná,No,Ciudades y aglomeraciones,6,17726,42.8,41.2,64,51.6,49385,5906,Sin riesgo
+13873,Bolívar,Villanueva,No,Ciudades y aglomeraciones,6,28802,54.1,26.9,50.3,50.4,47000,1424,Medio
+13894,Bolívar,Zambrano,Si,Rural,6,13291,62.4,33.1,59.2,53.3,34504,2662,Bajo
+15001,Boyacá,Tunja,No,Ciudades y aglomeraciones,1,187765,11.4,74.8,78.3,60.8,485493,215683,Sin riesgo
+15022,Boyacá,Almeida,No,Rural disperso,6,1825,37.5,58.4,56.2,44.8,7102,457,Medio
+15047,Boyacá,Aquitania,No,Rural,6,15405,33.5,64.7,64.9,55.2,37002,3830,Medio
+15051,Boyacá,Arcabuco,No,Rural,6,6370,24.8,59.2,61.8,62.1,19006,2376,Alto
+15087,Boyacá,Belén,No,Rural,6,7638,25.2,66.7,79.1,59,17669,2800,Medio
+15090,Boyacá,Berbeo,No,Rural,6,1645,40.5,62.4,54.8,63.6,18494,1504,Alto
+15092,Boyacá,Betéitiva,No,Rural disperso,6,1825,43.3,67,52.2,48.3,6804,435,Alto
+15097,Boyacá,Boavita,No,Rural,6,5145,48.1,50.2,67,53.5,21306,1774,Alto
+15104,Boyacá,Boyacá,No,Intermedio,6,5297,39.7,61.5,53.8,67.4,18343,2263,Alto
+15106,Boyacá,Briceño,No,Rural disperso,6,2247,48.5,59.4,63.6,48.7,11305,520,Alto
+15109,Boyacá,Buenavista,No,Rural disperso,6,4509,44.9,57.5,67.9,51,15092,1042,Alto
+15114,Boyacá,Busbanzá,No,Rural,6,1288,31.3,63,54,55.6,4719,312,Bajo
+15131,Boyacá,Caldas,No,Rural disperso,6,2893,43.7,56.3,49.1,49.9,11688,1055,Alto
+15135,Boyacá,Campohermoso,No,Rural disperso,6,3186,52.3,62.4,60.5,68.6,18770,4403,Bajo
+15162,Boyacá,Cerinza,No,Intermedio,6,3583,29.4,54.2,66.3,48.1,8020,624,Medio
+15172,Boyacá,Chinavita,No,Rural,6,3093,41.1,51.6,64.5,45.3,10414,1058,Alto
+15176,Boyacá,Chiquinquirá,No,Intermedio,5,58135,17.3,60.6,70.4,68,74715,25951,Bajo
+15180,Boyacá,Chiscas,No,Rural disperso,6,4078,60.1,51.5,61.6,45.4,14902,594,Medio
+15183,Boyacá,Chita,No,Rural disperso,6,8239,69.1,44.4,62.7,62.3,26594,1388,Medio
+15185,Boyacá,Chitaraque,No,Rural disperso,6,5961,46.4,50.2,60.7,53.4,16485,1572,Alto
+15187,Boyacá,Chivatá,No,Rural,6,2858,42.3,54.4,52.6,60.9,13313,904,Medio
+15189,Boyacá,Ciénega,No,Intermedio,6,4535,40.5,62.1,56.2,57.1,15269,1335,Alto
+15204,Boyacá,Cómbita,No,Intermedio,6,13473,36.1,61.2,65.7,58.7,23305,5360,Bajo
+15212,Boyacá,Coper,No,Rural disperso,6,3513,38.8,39.9,55.9,47.2,11763,678,Medio
+15215,Boyacá,Corrales,No,Rural,6,2561,26.6,73.1,71.3,55.1,9890,1926,Medio
+15218,Boyacá,Covarachía,No,Rural disperso,6,2873,55.6,54.2,65.1,47.7,15486,645,Medio
+15223,Boyacá,Cubará,No,Rural disperso,6,12974,69.7,60.3,39.6,64.4,40402,3507,Alto
+15224,Boyacá,Cucaita,No,Intermedio,6,3801,25.9,61.6,52.2,48.7,12765,1870,Medio
+15226,Boyacá,Cuítiva,No,Rural disperso,6,1837,40.7,60.1,54.1,65.2,7379,681,Bajo
+15232,Boyacá,Chíquiza,No,Rural disperso,6,4813,51.3,60.8,51.8,57.3,15365,842,Bajo
+15236,Boyacá,Chivor,No,Rural,6,2702,45.8,42.6,45.6,60,10150,656,Alto
+15238,Boyacá,Duitama,No,Ciudades y aglomeraciones,3,134425,10.5,58.7,75.5,57.8,270877,64057,Sin riesgo
+15244,Boyacá,El Cocuy,No,Rural,6,4305,49.4,50.6,68.6,50.4,15947,1105,Medio
+15248,Boyacá,El Espino,No,Rural,6,3128,31.3,61.7,62.4,47.6,10448,986,Medio
+15272,Boyacá,Firavitoba,No,Intermedio,6,7088,21.7,51.6,44.9,66.9,12836,2233,Bajo
+15276,Boyacá,Floresta,No,Rural,6,3328,43.9,52.2,64.9,63.6,15969,856,Medio
+15293,Boyacá,Gachantivá,No,Rural disperso,6,2765,51.2,63.6,61.1,55.1,8716,810,Alto
+15296,Boyacá,Gámeza,No,Rural,6,4687,43.7,36.8,56.2,49.6,15448,764,Alto
+15299,Boyacá,Garagoa,No,Intermedio,6,19295,20.3,61.5,62.6,52.5,36753,5731,Medio
+15317,Boyacá,Guacamayas,No,Rural,6,1811,30.4,58.4,56,53.6,9384,655,Alto
+15322,Boyacá,Guateque,No,Intermedio,6,11331,19.4,63.9,71.9,60.3,31013,5825,Medio
+15325,Boyacá,Guayatá,No,Rural,6,3455,36.1,49.7,54.1,51.4,9593,858,Medio
+15332,Boyacá,Güicán de la Sierra,No,Rural disperso,6,4383,48.1,54.4,49.4,50.8,15130,769,Alto
+15362,Boyacá,Iza,No,Intermedio,6,1934,24.8,70.8,61.4,59,7212,462,Sin riesgo
+15367,Boyacá,Jenesano,No,Intermedio,6,7401,38.8,65.2,54.4,63.2,26997,7365,Bajo
+15368,Boyacá,Jericó,No,Rural,6,4024,64.7,47.6,62,47.4,18077,1241,Alto
+15377,Boyacá,Labranzagrande,No,Rural disperso,6,3741,57.4,49.8,66.4,60,15194,1147,Alto
+15380,Boyacá,La Capilla,No,Intermedio,6,2586,31.6,65.2,60.3,48.9,12103,984,Alto
+15401,Boyacá,La Victoria,No,Rural,6,1142,38.4,56.4,58.5,55.6,7091,530,Bajo
+15403,Boyacá,La Uvita,No,Rural,6,2854,41.9,55.4,61.1,50.4,9704,836,Alto
+15407,Boyacá,Villa de Leyva,No,Intermedio,6,19143,15.2,70.3,80.4,64.1,40946,17262,Bajo
+15425,Boyacá,Macanal,No,Rural disperso,6,5314,28.9,65.6,57.9,63.4,21532,2445,Alto
+15442,Boyacá,Maripí,No,Rural disperso,6,5887,67,48.6,57.5,51.2,22706,1755,Bajo
+15455,Boyacá,Miraflores,No,Rural,6,9038,21.1,66.3,71.8,70.4,27810,10222,Bajo
+15464,Boyacá,Mongua,No,Rural,6,4526,50.7,63.8,60.5,57.9,14058,1063,Alto
+15466,Boyacá,Monguí,No,Intermedio,6,4325,28.8,54.9,72,52.9,12571,736,Alto
+15469,Boyacá,Moniquirá,No,Intermedio,6,23763,27.1,54.6,70.3,69,55721,11567,Medio
+15476,Boyacá,Motavita,No,Intermedio,6,5281,49.8,59.4,46,67,18951,1449,Bajo
+15480,Boyacá,Muzo,No,Intermedio,6,8228,40.7,40.3,64.8,43.9,24900,4174,Medio
+15491,Boyacá,Nobsa,No,Intermedio,5,16962,10.5,53.8,82.2,63.1,53757,37574,Bajo
+15494,Boyacá,Nuevo Colón,No,Intermedio,6,5229,46.2,54.6,71,57.6,17782,1477,Medio
+15500,Boyacá,Oicatá,No,Rural,6,2929,22.8,45,62.5,51.6,8176,1453,Medio
+15507,Boyacá,Otanche,No,Rural,6,8190,44.7,63,61.6,68.3,34543,11890,Alto
+15511,Boyacá,Pachavita,No,Rural disperso,6,2301,37.5,59.2,61.7,44.8,8557,518,Alto
+15514,Boyacá,Páez,No,Rural,6,3376,36.5,65.5,63.5,65.3,18907,6660,Alto
+15516,Boyacá,Paipa,No,Intermedio,5,37880,16.2,66.2,77.7,63.5,67680,22815,Bajo
+15518,Boyacá,Pajarito,No,Rural disperso,6,2205,27.8,44.8,51.6,58.4,10995,948,Bajo
+15522,Boyacá,Panqueba,No,Rural,6,1725,42.7,61.2,63.1,57.1,11673,555,Alto
+15531,Boyacá,Pauna,No,Rural,6,7346,47.4,50.9,65.3,51.3,25108,1410,Alto
+15533,Boyacá,Paya,No,Rural disperso,6,2735,68.2,59.7,53.2,58.2,21827,1238,Bajo
+15537,Boyacá,Paz de Río,No,Rural,6,4373,21.6,71.5,63.7,67.3,12980,2125,Medio
+15542,Boyacá,Pesca,No,Rural,6,7014,39.3,52.4,60.6,63.9,18264,1655,Alto
+15550,Boyacá,Pisba,No,Rural disperso,6,1951,57.9,42.6,60,58.1,12357,706,Medio
+15572,Boyacá,Puerto Boyacá,No,Intermedio,2,47787,33.6,61.9,69.9,66.8,190745,78021,Medio
+15580,Boyacá,Quípama,No,Rural,6,5005,64.6,56.1,63,48,21214,2001,Bajo
+15599,Boyacá,Ramiriquí,No,Intermedio,6,10131,31.4,64.3,70.6,55.8,25970,6579,Medio
+15600,Boyacá,Ráquira,No,Rural,6,8043,31.3,56.8,67.9,57.2,16894,2264,Medio
+15621,Boyacá,Rondón,No,Rural disperso,6,2467,46.9,62,57.2,55.2,8823,627,Alto
+15632,Boyacá,Saboyá,No,Rural,6,14424,41.8,57.2,56.2,49.5,28788,3047,Medio
+15638,Boyacá,Sáchica,No,Intermedio,6,6250,23.8,59.2,69.5,68.3,15752,4394,Bajo
+15646,Boyacá,Samacá,No,Intermedio,6,19327,21.5,69.1,84.4,81.1,48330,14127,Medio
+15660,Boyacá,San Eduardo,No,Rural,6,1672,35.9,55.7,70.9,61.4,8082,431,Alto
+15664,Boyacá,San José de Pare,No,Rural,6,4871,50.8,43.5,69.8,51.9,13742,933,Alto
+15667,Boyacá,San Luis de Gaceno,No,Rural,6,5304,31.4,68.3,54.7,57.6,16561,3247,Medio
+15673,Boyacá,San Mateo,No,Rural,6,3397,45.8,55.7,62.8,61.4,18371,746,Medio
+15676,Boyacá,San Miguel de Sema,No,Rural disperso,6,3081,35.6,63.7,67.8,55.5,8955,1676,Medio
+15681,Boyacá,San Pablo de Borbur,No,Rural disperso,6,6772,53.7,64.5,63.2,61.2,26907,3144,Alto
+15686,Boyacá,Santana,No,Intermedio,6,7746,40.5,55.8,66.7,59.3,18427,1976,Medio
+15690,Boyacá,Santa María,No,Rural,6,3640,29,64,62.2,58.5,16788,5282,Sin riesgo
+15693,Boyacá,Santa Rosa de Viterbo,No,Intermedio,6,13452,19,58.2,62.1,58.4,19593,2435,Medio
+15696,Boyacá,Santa Sofía,No,Rural,6,3338,31.4,64.9,68.4,60.9,13434,5814,Medio
+15720,Boyacá,Sativanorte,No,Rural,6,2080,51.6,51.1,54.6,51.1,15362,850,Medio
+15723,Boyacá,Sativasur,No,Rural,6,1055,29.7,67.3,59.6,59.9,5207,500,Bajo
+15740,Boyacá,Siachoque,No,Rural,6,6894,45.1,59.4,68.8,61.2,20151,1549,Medio
+15753,Boyacá,Soatá,No,Intermedio,6,9285,17.3,61.4,67.4,62,21786,2273,Medio
+15755,Boyacá,Socotá,No,Rural disperso,6,7460,52.9,58.6,73.7,62,23965,1975,Alto
+15757,Boyacá,Socha,No,Intermedio,6,8424,20.8,59.8,74.4,72.9,28298,4808,Alto
+15759,Boyacá,Sogamoso,No,Ciudades y aglomeraciones,2,136725,10.4,62.3,78.7,75.7,340671,86097,Sin riesgo
+15761,Boyacá,Somondoco,No,Rural,6,2963,41,51.1,54.4,53.5,9693,890,Alto
+15762,Boyacá,Sora,No,Rural,6,3150,55.3,61.6,63.3,63.6,17851,838,Medio
+15763,Boyacá,Sotaquirá,No,Rural disperso,6,8132,35.4,59.9,60.8,64.6,23124,4520,Medio
+15764,Boyacá,Soracá,No,Intermedio,6,6179,38.5,51.4,73.8,57.8,18236,2531,Medio
+15774,Boyacá,Susacón,No,Rural disperso,6,2795,37.1,59.5,49.7,45.1,9121,539,Medio
+15776,Boyacá,Sutamarchán,No,Intermedio,6,6304,31.1,64.8,64,58.4,16268,2358,Alto
+15778,Boyacá,Sutatenza,No,Intermedio,6,4257,47.4,64.8,54.4,62.3,15286,1765,Medio
+15790,Boyacá,Tasco,No,Rural,6,6012,31.4,71.2,64.5,56.9,15953,2231,Medio
+15798,Boyacá,Tenza,No,Intermedio,6,3673,41.1,55.5,62.7,57.2,10147,1121,Alto
+15804,Boyacá,Tibaná,No,Rural,6,9107,47,63.3,58.8,63,23904,1571,Medio
+15806,Boyacá,Tibasosa,No,Intermedio,5,13579,14.3,58.4,60.1,64.9,37248,21851,Medio
+15808,Boyacá,Tinjacá,No,Rural disperso,6,3552,35.2,64.1,61.5,48.3,9374,1084,Alto
+15810,Boyacá,Tipacoque,No,Rural,6,3217,41.6,54.5,65.4,43.3,15695,719,Alto
+15814,Boyacá,Toca,No,Intermedio,6,8960,30.2,52.2,74.1,58.9,22920,1807,Alto
+15816,Boyacá,Togüí,No,Rural disperso,6,4440,50,57.5,70.4,54.3,15175,1018,Alto
+15820,Boyacá,Tópaga,No,Intermedio,6,3720,28.7,65.6,58.4,53.6,9310,1135,Alto
+15822,Boyacá,Tota,No,Rural disperso,6,5161,47.9,64.8,63,59.7,14634,1209,Alto
+15832,Boyacá,Tununguá,No,Rural,6,1570,42.1,41.1,60.3,41.9,8461,525,Alto
+15835,Boyacá,Turmequé,No,Intermedio,6,5756,45.1,60.3,62.7,59.5,16372,1410,Alto
+15837,Boyacá,Tuta,No,Intermedio,6,8251,32.8,54.8,77.8,73.1,30039,11365,Bajo
+15839,Boyacá,Tutazá,No,Rural disperso,6,2021,36.4,53,59.2,45.8,7324,504,Alto
+15842,Boyacá,Úmbita,No,Rural,6,7698,49.4,46.8,62.5,65,18326,1464,Alto
+15861,Boyacá,Ventaquemada,No,Intermedio,6,16977,25.7,60.3,61.6,62.7,26757,6393,Medio
+15879,Boyacá,Viracachá,No,Rural disperso,6,2910,45.1,54.8,45.9,46.5,10413,392,Alto
+15897,Boyacá,Zetaquira,No,Rural disperso,6,4740,50.7,63.6,76.1,67.5,21018,5396,Alto
+17001,Caldas,Manizales,No,Ciudades y aglomeraciones,1,467681,13.9,68.5,61.8,59.6,912933,276450,Sin riesgo
+17013,Caldas,Aguadas,No,Rural,6,22674,30,56.3,62.4,54.3,46629,6569,Medio
+17042,Caldas,Anserma,No,Intermedio,6,37428,32.5,55.8,59.3,58,57896,10118,Medio
+17050,Caldas,Aranzazu,No,Intermedio,6,10820,32.1,56.9,70.8,51.7,17954,2738,Medio
+17088,Caldas,Belalcázar,No,Intermedio,6,10467,41.2,32.3,64.5,53,25557,3325,Medio
+17174,Caldas,Chinchiná,No,Intermedio,5,51007,21.8,51,67.6,57.2,84887,22773,Bajo
+17272,Caldas,Filadelfia,No,Intermedio,6,11182,36.2,60.1,48.7,63.5,28560,2631,Alto
+17380,Caldas,La Dorada,No,Intermedio,5,72044,26.8,67.3,57,63.5,138760,34097,Sin riesgo
+17388,Caldas,La Merced,No,Intermedio,6,5844,34.5,32.9,62.3,52.4,13051,1032,Alto
+17433,Caldas,Manzanares,No,Intermedio,6,18375,37.5,65.3,58.6,58.5,34927,3560,Medio
+17442,Caldas,Marmato,No,Intermedio,6,9394,37.6,65.4,73.3,58.1,20883,3346,Alto
+17444,Caldas,Marquetalia,No,Intermedio,6,13619,40.7,60.2,59.6,62.1,32975,2824,Alto
+17446,Caldas,Marulanda,No,Rural disperso,6,2685,34.6,63.8,47.5,53,6888,576,Alto
+17486,Caldas,Neira,No,Intermedio,6,21568,31.3,66,66,56.5,41965,6613,Medio
+17495,Caldas,Norcasia,No,Rural,6,6171,41.4,69,66.2,56.2,19120,2784,Medio
+17513,Caldas,Pácora,No,Intermedio,6,15748,33.3,60.8,61.1,61.1,37014,4203,Medio
+17524,Caldas,Palestina,No,Intermedio,6,16059,30.1,62.6,65.2,50.8,32470,6835,Alto
+17541,Caldas,Pensilvania,No,Rural,6,20493,37.3,66.8,60,56.6,36819,3962,Alto
+17614,Caldas,Riosucio,No,Intermedio,6,52440,29.3,60.2,63,61.1,110269,9582,Alto
+17616,Caldas,Risaralda,No,Intermedio,6,11157,39.4,62.6,61.4,60,27683,2949,Medio
+17653,Caldas,Salamina,No,Intermedio,6,19511,28.7,35,50.7,54.2,36498,4040,Medio
+17662,Caldas,Samaná,No,Rural,6,21128,39.9,58.2,57.1,63.9,42724,3663,Alto
+17665,Caldas,San José,No,Intermedio,6,5002,39.9,54.4,57.9,55.9,13262,1867,Alto
+17777,Caldas,Supía,No,Intermedio,6,31325,31.3,60.6,60.4,59.3,52019,6573,Alto
+17867,Caldas,Victoria,No,Rural,6,10927,34.9,58,54.9,56.7,22178,3828,Medio
+17873,Caldas,Villamaría,No,Ciudades y aglomeraciones,5,72649,17,62.7,61.8,63.2,62176,22220,Bajo
+17877,Caldas,Viterbo,No,Intermedio,6,12728,26,61,70.8,58.7,24568,5497,Bajo
+18001,Caquetá,Florencia,Si,Ciudades y aglomeraciones,2,184170,29.6,59.5,69.6,39.2,460831,78794,Sin riesgo
+18029,Caquetá,Albania,Si,Rural,6,4833,38.8,63.6,59.7,53.8,13998,1298,Sin riesgo
+18094,Caquetá,Belén de los Andaquíes,Si,Rural disperso,6,11371,50,58.9,56.6,57.3,33780,2274,Sin riesgo
+18150,Caquetá,Cartagena del Chairá,Si,Rural disperso,6,32224,63.3,51.6,65.4,60.7,79896,8887,Sin riesgo
+18205,Caquetá,Curillo,Si,Rural,6,7783,55.4,58.8,56,56.5,21249,1779,Sin riesgo
+18247,Caquetá,El Doncello,Si,Rural,6,19817,44.3,50.4,57.6,50.4,41070,4585,Sin riesgo
+18256,Caquetá,El Paujíl,Si,Rural,6,18838,45.5,57.3,49.2,55.5,37801,3183,Sin riesgo
+18410,Caquetá,La Montañita,Si,Rural disperso,6,15382,56.2,46.8,52.7,57.4,40174,3312,Sin riesgo
+18460,Caquetá,Milán,Si,Rural disperso,6,10177,64.6,46.7,54.5,54.1,31152,2067,Sin riesgo
+18479,Caquetá,Morelia,Si,Rural disperso,6,3807,42.4,53.7,54,51.7,13269,1306,Alto
+18592,Caquetá,Puerto Rico,Si,Rural disperso,6,27339,54.3,47.8,60,59.9,71123,5344,Bajo
+18610,Caquetá,San José del Fragua,Si,Rural,6,13229,48.7,58.4,63.5,58.6,30275,3246,Bajo
+18753,Caquetá,San Vicente del Caguán,Si,Rural,6,52473,56.3,55.4,68.6,59.8,124090,14563,Sin riesgo
+18756,Caquetá,Solano,Si,Rural disperso,6,10830,71.9,49.4,58.6,51,28106,1290,Bajo
+18785,Caquetá,Solita,Si,Rural,6,6398,58.1,56.4,55.6,59.4,30119,1765,Bajo
+18860,Caquetá,Valparaíso,Si,Rural disperso,6,7156,50,63.2,56.8,57.5,21354,2163,Sin riesgo
+19001,Cauca,Popayán,No,Ciudades y aglomeraciones,1,348444,18.4,65.4,76,66.2,645824,199108,
+19022,Cauca,Almaguer,No,Rural,6,18432,62.9,51.6,49.5,46.5,33926,1326,Sin riesgo
+19050,Cauca,Argelia,Si,Rural disperso,6,27464,50.1,39.7,73.3,58.1,53667,3734,Medio
+19075,Cauca,Balboa,Si,Rural,6,22220,47.1,53.1,60,53.4,55211,2441,Bajo
+19100,Cauca,Bolívar,No,Rural disperso,6,38005,51.1,48.4,55.4,48.5,78567,2578,Sin riesgo
+19110,Cauca,Buenos Aires,Si,Rural,6,33003,42.5,56.9,49.4,51.1,45116,2120,Sin riesgo
+19130,Cauca,Cajibío,Si,Rural,6,45786,56.9,51.5,58.5,52.1,73038,5664,Sin riesgo
+19137,Cauca,Caldono,Si,Intermedio,6,43991,56,40.6,64.6,50.6,69043,2524,Medio
+19142,Cauca,Caloto,Si,Intermedio,5,31061,37.4,49.4,56.5,48.2,60422,16643,Sin riesgo
+19212,Cauca,Corinto,Si,Intermedio,6,27157,33.7,50.5,68.8,47.3,51611,4284,Sin riesgo
+19256,Cauca,El Tambo,Si,Rural disperso,6,57546,46,52.5,58.7,52.5,93852,4482,Sin riesgo
+19290,Cauca,Florencia,No,Rural,6,5213,36.3,47.7,67.7,56,17359,274,Sin riesgo
+19300,Cauca,Guachené,No,Intermedio,4,20320,20.2,57.1,53.9,64.5,43668,18715,Sin riesgo
+19318,Cauca,Guapi,Si,Rural,6,29275,68.9,49.4,49.5,48.1,62418,2906,Bajo
+19355,Cauca,Inzá,No,Rural disperso,6,29139,59,39.5,63.2,44.8,53185,2192,Medio
+19364,Cauca,Jambaló,Si,Rural,6,19163,46.5,45,52.1,57.8,36716,2091,Sin riesgo
+19392,Cauca,La Sierra,No,Rural,6,11305,53.6,40.2,58.4,54,29205,1071,Sin riesgo
+19397,Cauca,La Vega,No,Rural,6,24423,56.7,35.7,44.2,45.6,43107,866,Sin riesgo
+19418,Cauca,López de Micay,Si,Rural disperso,6,19491,81.2,46.8,54.9,50.9,40412,2276,
+19450,Cauca,Mercaderes,Si,Rural disperso,6,25765,46.6,40.4,46.3,54.2,51085,878,Sin riesgo
+19455,Cauca,Miranda,Si,Intermedio,5,32570,21.6,70.6,69.5,51,38061,18567,Bajo
+19473,Cauca,Morales,Si,Rural,6,44523,48.7,47.2,55,43.7,64150,3976,Sin riesgo
+19513,Cauca,Padilla,No,Ciudades y aglomeraciones,6,10541,22,49.6,48,42.1,13992,1593,Medio
+19517,Cauca,Páez,No,Rural disperso,6,52403,56.3,37,56.3,55,66865,2271,Sin riesgo
+19532,Cauca,Patía,Si,Intermedio,6,38915,44.1,51.5,58.7,42.7,61633,5250,Sin riesgo
+19533,Cauca,Piamonte,No,Rural disperso,6,9705,44,46.8,58.1,61.5,24030,2709,Bajo
+19548,Cauca,Piendamó - Tunía,Si,Intermedio,6,42676,30.7,54.8,64.6,50.7,71878,6490,Sin riesgo
+19573,Cauca,Puerto Tejada,No,Ciudades y aglomeraciones,5,43471,16.6,57.3,66.3,48.5,61331,17979,Sin riesgo
+19585,Cauca,Puracé,No,Rural disperso,6,18062,39.5,54.9,51.8,49.1,33618,1588,Bajo
+19622,Cauca,Rosas,No,Rural,6,12028,43.2,53.5,50,44,14595,1160,Bajo
+19693,Cauca,San Sebastián,No,Rural disperso,6,10813,46.4,28.7,43.9,48.5,25155,615,Sin riesgo
+19698,Cauca,Santander de Quilichao,Si,Intermedio,4,126198,23.8,56.5,71.2,48.5,164543,29339,Sin riesgo
+19701,Cauca,Santa Rosa,No,Rural disperso,6,5328,66.1,37.8,59.7,53.7,19698,531,Sin riesgo
+19743,Cauca,Silvia,No,Rural,6,39887,43.8,55.5,54.5,49.5,58911,2587,Sin riesgo
+19760,Cauca,Sotará Paispamba,No,Rural disperso,6,14596,32.3,50,41.2,54.2,29279,2425,Sin riesgo
+19780,Cauca,Suárez,Si,Rural,6,37158,44.1,40.8,50.6,51.1,46179,4154,Sin riesgo
+19785,Cauca,Sucre,No,Rural,6,9756,75.5,45.7,40.7,48.8,26972,1255,Sin riesgo
+19807,Cauca,Timbío,No,Intermedio,6,38572,35.7,46.2,62.3,54.9,57656,3834,Sin riesgo
+19809,Cauca,Timbiquí,Si,Rural disperso,6,29010,72.4,44.5,47,54.5,66292,1731,Medio
+19821,Cauca,Toribío,Si,Rural,6,39282,45.1,43.9,58.6,56.4,59814,2971,Sin riesgo
+19824,Cauca,Totoró,No,Rural,6,27100,55.1,49.6,48.8,42,42593,2301,Sin riesgo
+19845,Cauca,Villa Rica,No,Ciudades y aglomeraciones,5,23298,22.7,59.9,54.6,58.9,49580,27024,Sin riesgo
+20001,Cesar,Valledupar,Si,Ciudades y aglomeraciones,1,601259,30.5,57.6,65.1,62,1250281,247852,Sin riesgo
+20011,Cesar,Aguachica,No,Ciudades y aglomeraciones,4,132237,37,47.7,62.7,52.2,172829,32194,Sin riesgo
+20013,Cesar,Agustín Codazzi,Si,Intermedio,5,67850,44.5,41.2,71.9,69.6,187786,21216,Sin riesgo
+20032,Cesar,Astrea,No,Rural,6,22144,52.8,47.9,58.4,52,42554,3462,Alto
+20045,Cesar,Becerril,Si,Rural,6,26931,48.6,60.6,67.7,73.3,67090,23185,Alto
+20060,Cesar,Bosconia,No,Intermedio,6,47690,43.8,51.2,59.9,39.7,56933,11150,Alto
+20175,Cesar,Chimichagua,No,Rural,6,37732,52.5,50.2,60.9,55.7,59037,4441,Alto
+20178,Cesar,Chiriguaná,No,Rural,6,32424,41.3,51,61.9,50,53683,9185,Alto
+20228,Cesar,Curumaní,No,Intermedio,6,44811,45.8,60.9,63.8,54.9,82304,9250,Sin riesgo
+20238,Cesar,El Copey,No,Intermedio,6,34776,48.2,58.4,64,60.1,60943,8326,Medio
+20250,Cesar,El Paso,No,Rural,6,45704,40.7,59.5,62.9,73.7,101270,20092,Alto
+20295,Cesar,Gamarra,No,Intermedio,6,16058,48.6,48,49.4,54.7,33919,4026,Medio
+20310,Cesar,González,No,Rural,6,4928,56.6,62.5,63.1,39.7,12599,852,Sin riesgo
+20383,Cesar,La Gloria,No,Rural,6,19514,44.4,52,53.2,60.7,45675,13791,Bajo
+20400,Cesar,La Jagua de Ibirico,Si,Intermedio,5,58996,32.6,47.9,56.3,73.6,190220,30957,Bajo
+20443,Cesar,Manaure,Si,Intermedio,6,11548,41.2,49.9,61.9,57,52258,3007,Alto
+20517,Cesar,Pailitas,No,Rural,6,21068,46.1,52.6,58.5,52.2,48850,5673,Bajo
+20550,Cesar,Pelaya,No,Intermedio,6,24204,51,52.4,61.4,66.5,49274,4395,Sin riesgo
+20570,Cesar,Pueblo Bello,Si,Rural,6,33724,74.9,46.1,52,40,42929,4012,Medio
+20614,Cesar,Río de Oro,No,Rural,6,19390,48.3,50.7,63.3,64.4,38183,3625,Bajo
+20621,Cesar,La Paz,Si,Rural,6,32751,41.7,51.6,63.9,59,55043,11085,Medio
+20710,Cesar,San Alberto,No,Intermedio,6,31199,31.9,61.9,62.5,58.9,50095,10651,Sin riesgo
+20750,Cesar,San Diego,Si,Rural,6,23324,40.7,42.8,64.2,59.3,49084,3492,Bajo
+20770,Cesar,San Martín,No,Rural,6,33351,41.7,54.6,61.7,56.8,52847,18302,Sin riesgo
+20787,Cesar,Tamalameque,No,Rural,6,16871,47.5,53.4,63.5,47.2,33521,3595,Bajo
+23001,Córdoba,Montería,No,Ciudades y aglomeraciones,1,563597,27.1,61.3,66.1,66.8,1444683,305482,Sin riesgo
+23068,Córdoba,Ayapel,No,Intermedio,6,49883,62.4,53,57.8,66.9,112513,9479,Medio
+23079,Córdoba,Buenavista,No,Rural,6,22295,58,46.5,55.7,62.2,46263,8101,Sin riesgo
+23090,Córdoba,Canalete,No,Rural disperso,6,16420,68.2,60.9,61.6,58.7,70660,3906,
+23162,Córdoba,Cereté,No,Intermedio,5,119389,34.4,33.9,61,70.8,258694,20148,Sin riesgo
+23168,Córdoba,Chimá,No,Rural,6,19407,57.8,57.1,47.7,42.1,32471,1532,Sin riesgo
+23182,Córdoba,Chinú,No,Intermedio,6,52071,45.3,53.6,62.1,60.8,98641,12555,Sin riesgo
+23189,Córdoba,Ciénaga de Oro,No,Intermedio,6,62594,52.3,47.9,59.4,62.9,124931,15828,Medio
+23300,Córdoba,Cotorra,No,Intermedio,6,21334,39.7,54.6,50.8,48.3,34784,1794,Bajo
+23350,Córdoba,La Apartada,No,Intermedio,6,16297,52.6,53.6,52.9,64.3,45743,6478,Sin riesgo
+23417,Córdoba,Lorica,No,Intermedio,6,120346,41.1,44.8,65.1,48.1,356562,18399,Sin riesgo
+23419,Córdoba,Los Córdobas,No,Rural,6,19217,60.5,52.9,53.2,73.7,82816,5580,
+23464,Córdoba,Momil,No,Intermedio,6,22186,42.1,33.7,55.8,48.2,35657,3222,Sin riesgo
+23466,Córdoba,Montelíbano,Si,Intermedio,5,87467,41.1,49.3,61.4,60.2,157614,28220,Sin riesgo
+23500,Córdoba,Moñitos,No,Intermedio,6,32846,65.4,41.3,51.1,49.7,85636,3923,Sin riesgo
+23555,Córdoba,Planeta Rica,No,Intermedio,6,66459,43,42.4,60.3,50.1,155954,20314,Sin riesgo
+23570,Córdoba,Pueblo Nuevo,No,Rural disperso,6,37976,52.9,52.5,50.5,56.2,76498,10570,Medio
+23574,Córdoba,Puerto Escondido,No,Rural,6,24650,67.9,49.6,52.4,64.8,68192,5802,Alto
+23580,Córdoba,Puerto Libertador,Si,Rural disperso,6,45697,58.9,46.7,54.7,67,102569,12378,Sin riesgo
+23586,Córdoba,Purísima de la Concepción,No,Intermedio,6,19091,53.1,50.4,58.6,50.5,45687,1959,Medio
+23660,Córdoba,Sahagún,No,Intermedio,6,118572,40.4,45.8,61.9,52.9,302386,26516,Sin riesgo
+23670,Córdoba,San Andrés de Sotavento,No,Intermedio,6,52225,76.3,42,48.8,54.6,129482,7224,Medio
+23672,Córdoba,San Antero,No,Intermedio,6,38802,46,48,59.6,56,61920,10174,Medio
+23675,Córdoba,San Bernardo del Viento,No,Intermedio,6,40897,57,40,51.2,57.8,78522,4485,Medio
+23678,Córdoba,San Carlos,No,Rural,6,28745,58,54.7,51.2,56.7,61374,3802,Sin riesgo
+23682,Córdoba,San José de Uré,Si,Rural,6,15244,61.3,41.8,46.8,66.8,72137,1746,
+23686,Córdoba,San Pelayo,No,Intermedio,6,57804,45.8,45.5,48.2,56.1,95405,9037,Bajo
+23807,Córdoba,Tierralta,Si,Intermedio,6,100490,63.8,52.6,61.7,62.2,191962,13978,Alto
+23815,Córdoba,Tuchín,No,Intermedio,6,60386,78,45.9,42.3,54.5,97116,4895,
+23855,Córdoba,Valencia,Si,Rural,6,36721,53.1,52.6,56.4,64.7,66936,5757,
+25001,Cundinamarca,Agua de Dios,No,Intermedio,6,11820,17.9,58.5,54.4,53.3,22816,4126,Sin riesgo
+25019,Cundinamarca,Albán,No,Intermedio,6,6911,25.8,65.5,52.1,54.2,16119,2762,Bajo
+25035,Cundinamarca,Anapoima,No,Intermedio,4,16635,22.6,74.7,67.3,60.8,60519,33456,Sin riesgo
+25040,Cundinamarca,Anolaima,No,Intermedio,6,14581,22.7,58.3,67.4,57.5,26872,5451,Bajo
+25053,Cundinamarca,Arbeláez,No,Intermedio,6,10753,20,61.9,62,53.4,23315,4358,Medio
+25086,Cundinamarca,Beltrán,No,Rural disperso,6,1805,38.3,66.6,53.6,64.1,7966,1208,Bajo
+25095,Cundinamarca,Bituima,No,Rural disperso,6,2476,29.3,56.8,65.5,53.5,9317,1248,Bajo
+25099,Cundinamarca,Bojacá,No,Ciudades y aglomeraciones,6,10793,16.8,65.9,57.2,59.5,21047,5561,Sin riesgo
+25120,Cundinamarca,Cabrera,No,Rural,6,4887,39.5,46.1,50.4,47.8,11984,1024,Medio
+25123,Cundinamarca,Cachipay,No,Intermedio,6,10338,20.6,59.8,57,65.6,21105,4744,Bajo
+25126,Cundinamarca,Cajicá,No,Ciudades y aglomeraciones,2,118870,6.8,64,62.6,61.3,173597,123929,Sin riesgo
+25148,Cundinamarca,Caparrapí,No,Rural,6,11509,41.2,54.5,55.9,60.4,27885,2344,Medio
+25151,Cundinamarca,Cáqueza,No,Intermedio,6,18061,21.7,41.9,57.9,54.8,25264,7328,Bajo
+25154,Cundinamarca,Carmen de Carupa,No,Rural,6,7764,31.2,48.9,53.8,53.3,17547,1721,Sin riesgo
+25168,Cundinamarca,Chaguaní,No,Rural,6,4366,58.7,65.7,47.1,56,14096,1552,Medio
+25175,Cundinamarca,Chía,No,Ciudades y aglomeraciones,1,169539,6.7,72.3,74,59.3,414458,238129,Sin riesgo
+25178,Cundinamarca,Chipaque,No,Intermedio,6,10150,31.1,51.6,54.6,58.5,22376,4131,Bajo
+25181,Cundinamarca,Choachí,No,Intermedio,6,11283,22.5,50.1,61,56.5,27298,6215,Bajo
+25183,Cundinamarca,Chocontá,No,Intermedio,6,21836,27.5,50.7,61.1,58.3,38460,9143,Sin riesgo
+25200,Cundinamarca,Cogua,No,Ciudades y aglomeraciones,5,24963,12.6,70.2,62.8,67.2,42083,24661,Bajo
+25214,Cundinamarca,Cota,No,Ciudades y aglomeraciones,2,46260,9,70.1,81.3,65.8,234595,188944,Sin riesgo
+25224,Cundinamarca,Cucunubá,No,Rural,6,8234,25,65.4,49.6,65.3,17380,4609,Bajo
+25245,Cundinamarca,El Colegio,No,Intermedio,6,26618,18.3,66.7,59.8,63.6,44074,12575,Bajo
+25258,Cundinamarca,El Peñón,No,Rural disperso,6,4710,49.5,50.6,43.5,53.5,13354,1108,Sin riesgo
+25260,Cundinamarca,El Rosal,No,Intermedio,6,26497,12.8,49.1,78.9,73.5,25156,14686,Sin riesgo
+25269,Cundinamarca,Facatativá,No,Ciudades y aglomeraciones,2,161874,10.5,65.8,64.5,59.7,257077,85899,Sin riesgo
+25279,Cundinamarca,Fómeque,No,Rural,6,12340,27.4,67.5,59,51.2,17444,3405,Sin riesgo
+25281,Cundinamarca,Fosca,No,Intermedio,6,5631,45.2,67.6,58.9,55.9,13751,877,Bajo
+25286,Cundinamarca,Funza,No,Ciudades y aglomeraciones,1,118457,7.8,69.2,70.3,68.4,389364,207552,Sin riesgo
+25288,Cundinamarca,Fúquene,No,Rural,6,4961,23.6,69.9,80.3,64.3,12964,3112,Sin riesgo
+25290,Cundinamarca,Fusagasugá,No,Ciudades y aglomeraciones,2,156943,12.2,63.8,69,58.1,351723,119043,Sin riesgo
+25293,Cundinamarca,Gachalá,No,Rural,6,4548,51.5,54.5,59.9,53.3,21602,2754,Sin riesgo
+25295,Cundinamarca,Gachancipá,No,Ciudades y aglomeraciones,6,20800,11.1,65.6,75,62,39774,20226,Bajo
+25297,Cundinamarca,Gachetá,No,Rural,6,8619,43.2,33.2,60.1,56,27282,3285,Bajo
+25299,Cundinamarca,Gama,No,Rural,6,3193,42.9,38.9,57,49.6,12544,980,Bajo
+25307,Cundinamarca,Girardot,No,Ciudades y aglomeraciones,2,103831,13.4,83.7,67.3,58.4,281376,94949,Sin riesgo
+25312,Cundinamarca,Granada,No,Intermedio,6,7614,19.9,56.8,68.8,69.8,16107,4519,Sin riesgo
+25317,Cundinamarca,Guachetá,No,Intermedio,6,14716,25.7,56,56.5,64.6,40981,7910,Bajo
+25320,Cundinamarca,Guaduas,No,Rural,6,30787,27.2,60.5,57.9,50.3,48050,13061,Bajo
+25322,Cundinamarca,Guasca,No,Intermedio,6,17529,15.5,69.5,63.2,61.6,27512,12339,Sin riesgo
+25324,Cundinamarca,Guataquí,No,Rural,6,3118,32.9,56,55,51.4,10550,1112,Sin riesgo
+25326,Cundinamarca,Guatavita,No,Rural,6,6391,33.1,71,52.9,56,15568,5687,Sin riesgo
+25328,Cundinamarca,Guayabal de Síquima,No,Intermedio,6,5062,29.4,56.2,60.6,51.3,11415,1566,Sin riesgo
+25335,Cundinamarca,Guayabetal,No,Rural,6,6989,29.6,53.2,58.3,53.7,15175,3694,Sin riesgo
+25339,Cundinamarca,Gutiérrez,No,Rural disperso,6,3512,37.6,53.8,58,66.3,10761,1510,Bajo
+25368,Cundinamarca,Jerusalén,No,Rural,6,2169,34.9,57.3,60.5,54.6,13833,1515,Sin riesgo
+25372,Cundinamarca,Junín,No,Rural disperso,6,5105,57.8,57.7,54.1,52.7,18803,1645,Sin riesgo
+25377,Cundinamarca,La Calera,No,Ciudades y aglomeraciones,4,42445,9.8,63.5,76.8,61,54089,31990,Bajo
+25386,Cundinamarca,La Mesa,No,Intermedio,5,36901,18.3,70.7,67.9,60.7,80277,27620,Bajo
+25394,Cundinamarca,La Palma,No,Intermedio,6,9706,39.4,50.9,48.9,49.7,21409,1969,Sin riesgo
+25398,Cundinamarca,La Peña,No,Rural,6,6051,50.3,51.8,46.7,55,17617,843,Sin riesgo
+25402,Cundinamarca,La Vega,No,Intermedio,6,18891,22.1,69.6,61.8,66.6,42075,14381,Bajo
+25407,Cundinamarca,Lenguazaque,No,Intermedio,6,10629,29.1,57.4,59.5,64.8,25764,2991,Alto
+25426,Cundinamarca,Machetá,No,Rural,6,6273,38.2,48.7,62.1,61.4,15361,1956,Medio
+25430,Cundinamarca,Madrid,No,Ciudades y aglomeraciones,2,139289,10.4,65.7,73.1,59.8,163491,100066,Sin riesgo
+25436,Cundinamarca,Manta,No,Rural,6,3502,35.5,57.2,56.1,50.2,9290,710,Bajo
+25438,Cundinamarca,Medina,No,Rural disperso,6,8472,38.5,43.9,50.6,51.6,26330,1974,Medio
+25473,Cundinamarca,Mosquera,No,Ciudades y aglomeraciones,1,173675,9.6,76.1,75.2,62.3,310257,149135,Sin riesgo
+25483,Cundinamarca,Nariño,No,Intermedio,6,2462,27.8,59,55.7,54.8,9007,1147,Bajo
+25486,Cundinamarca,Nemocón,No,Ciudades y aglomeraciones,6,14659,14.2,68,70.6,52.8,20108,7653,Bajo
+25488,Cundinamarca,Nilo,No,Intermedio,6,11030,22.1,78.7,58,65.3,30717,15504,Bajo
+25489,Cundinamarca,Nimaima,No,Rural,6,3674,30.2,71,54.2,54.7,13856,2013,Sin riesgo
+25491,Cundinamarca,Nocaima,No,Intermedio,6,5654,26.2,77.2,47.7,49.2,16838,3415,Alto
+25506,Cundinamarca,Venecia,No,Rural,6,4505,38.1,53.9,63,52.9,12780,911,Bajo
+25513,Cundinamarca,Pacho,No,Intermedio,6,25018,27.7,44.7,59.9,58.8,34633,9785,Sin riesgo
+25518,Cundinamarca,Paime,No,Rural disperso,6,3853,55,61.7,49,47.2,16504,1401,Sin riesgo
+25524,Cundinamarca,Pandi,No,Intermedio,6,4941,36.7,47.8,55.7,57.2,9158,1431,Bajo
+25530,Cundinamarca,Paratebueno,No,Rural,6,8841,37.4,65.9,58.1,62,23705,8279,Bajo
+25535,Cundinamarca,Pasca,No,Rural,6,9386,30.6,58,66.1,57.3,19695,2136,Bajo
+25572,Cundinamarca,Puerto Salgar,No,Rural,6,15771,31,83.9,61.1,60.7,41398,17015,Bajo
+25580,Cundinamarca,Pulí,No,Rural disperso,6,3652,46,47.9,39.9,54.1,8703,741,Bajo
+25592,Cundinamarca,Quebradanegra,No,Rural,6,4922,32.1,73.3,68,49.4,15290,2859,Bajo
+25594,Cundinamarca,Quetame,No,Rural,6,5182,37.7,48.2,60.1,59.8,14087,2077,Sin riesgo
+25596,Cundinamarca,Quipile,No,Rural,6,5777,44.1,55.9,56.6,45.3,17566,1684,Bajo
+25599,Cundinamarca,Apulo,No,Intermedio,6,8624,28.4,62.4,50.6,57.8,21148,6638,Medio
+25612,Cundinamarca,Ricaurte,No,Intermedio,3,15191,17.5,74.1,57,56.1,65617,47318,Sin riesgo
+25645,Cundinamarca,San Antonio del Tequendama,No,Intermedio,6,12208,21.8,66.6,55,62.5,20404,4469,Sin riesgo
+25649,Cundinamarca,San Bernardo,No,Rural,6,8709,34.8,55.7,50.9,53.2,19522,1609,Sin riesgo
+25653,Cundinamarca,San Cayetano,No,Rural disperso,6,4839,36.9,58.8,42.9,51.4,11775,851,Sin riesgo
+25658,Cundinamarca,San Francisco,No,Intermedio,6,12563,20.2,59.6,58.5,57.9,18921,5605,Sin riesgo
+25662,Cundinamarca,San Juan de Rioseco,No,Rural,6,8423,35.6,46.2,65.1,62.9,24416,1862,Sin riesgo
+25718,Cundinamarca,Sasaima,No,Intermedio,6,11389,22.9,54.3,53.7,58.4,18629,3364,Sin riesgo
+25736,Cundinamarca,Sesquilé,No,Ciudades y aglomeraciones,6,12723,17.7,78.4,68.6,66.2,36162,21044,Bajo
+25740,Cundinamarca,Sibaté,No,Ciudades y aglomeraciones,4,40013,13.5,68,68,60.2,65127,29208,Medio
+25743,Cundinamarca,Silvania,No,Intermedio,6,22445,23.5,62.3,58.6,64.7,43682,12488,Medio
+25745,Cundinamarca,Simijaca,No,Intermedio,6,14289,22.4,53.6,57.8,51.3,21814,3987,Medio
+25754,Cundinamarca,Soacha,No,Ciudades y aglomeraciones,1,842579,14.1,53.8,62.7,56,969026,266059,Sin riesgo
+25758,Cundinamarca,Sopó,No,Ciudades y aglomeraciones,3,32937,8,78.2,65.4,61.4,70228,54231,Sin riesgo
+25769,Cundinamarca,Subachoque,No,Intermedio,6,17703,12.6,73.3,66.4,74.3,22364,10296,Bajo
+25772,Cundinamarca,Suesca,No,Intermedio,6,19171,14,63.5,60.5,59.8,20166,4506,Sin riesgo
+25777,Cundinamarca,Supatá,No,Rural,6,5529,28.2,74.8,60.2,51.9,12993,2719,Sin riesgo
+25779,Cundinamarca,Susa,No,Intermedio,6,6595,27.1,62.9,48.2,48.9,13495,1916,Sin riesgo
+25781,Cundinamarca,Sutatausa,No,Ciudades y aglomeraciones,6,6727,21.3,59,61.9,64.7,16996,3881,Bajo
+25785,Cundinamarca,Tabio,No,Ciudades y aglomeraciones,6,22884,9.6,66.1,72.7,63.6,32265,13896,Sin riesgo
+25793,Cundinamarca,Tausa,No,Rural disperso,6,8560,24.3,75.7,62.4,70.1,18746,6505,Medio
+25797,Cundinamarca,Tena,No,Intermedio,6,11062,18.5,60.9,62.5,54.2,16869,4673,Medio
+25799,Cundinamarca,Tenjo,No,Intermedio,3,24623,10.4,81.9,71.8,70.7,122120,103166,Bajo
+25805,Cundinamarca,Tibacuy,No,Rural,6,4276,27.4,75.3,57.7,60.6,11057,1587,Sin riesgo
+25807,Cundinamarca,Tibirita,No,Rural,6,3346,52.3,57.9,48.7,52.7,11811,1473,Bajo
+25815,Cundinamarca,Tocaima,No,Intermedio,6,16059,24.4,72.6,52.6,55.7,34708,11342,Sin riesgo
+25817,Cundinamarca,Tocancipá,No,Ciudades y aglomeraciones,2,48367,10.1,66.5,74.1,69.6,208076,164303,Sin riesgo
+25823,Cundinamarca,Topaipí,No,Rural disperso,6,3994,47.1,43.3,51.5,54.5,14990,2071,Bajo
+25839,Cundinamarca,Ubalá,No,Rural disperso,6,7889,47,57,67.2,63.1,30417,3780,Bajo
+25841,Cundinamarca,Ubaque,No,Rural,6,6923,34.1,54.4,55.1,56.5,32231,3072,Bajo
+25843,Cundinamarca,Villa de San Diego de Ubaté,No,Intermedio,5,47305,14.2,72.3,68.5,66.9,71331,29062,Sin riesgo
+25845,Cundinamarca,Une,No,Rural,6,6730,29.6,53.9,63,62.1,15753,1648,Sin riesgo
+25851,Cundinamarca,Útica,No,Intermedio,6,4342,35.5,57.4,44.5,65.3,13458,1635,Sin riesgo
+25862,Cundinamarca,Vergara,No,Rural,6,6708,50,68.7,51.2,67.7,21173,2952,Sin riesgo
+25867,Cundinamarca,Vianí,No,Intermedio,6,4624,31.6,59.6,50.3,53.1,12504,1044,Bajo
+25871,Cundinamarca,Villagómez,No,Rural,6,1645,38.2,46.1,51.9,52.3,7756,367,Bajo
+25873,Cundinamarca,Villapinzón,No,Intermedio,6,18129,31.4,64.9,64.6,64.1,36334,8290,Sin riesgo
+25875,Cundinamarca,Villeta,No,Intermedio,6,29130,18.7,73.8,65,63.1,53916,22305,Sin riesgo
+25878,Cundinamarca,Viotá,No,Intermedio,6,13500,36.3,57.5,62,69.3,31476,4358,Bajo
+25885,Cundinamarca,Yacopí,No,Rural,6,11191,55.5,60.4,51.6,53.3,33958,1903,Alto
+25898,Cundinamarca,Zipacón,No,Intermedio,6,4679,20.5,61.4,59,56.6,10229,1429,Alto
+25899,Cundinamarca,Zipaquirá,No,Ciudades y aglomeraciones,2,163372,10.3,73.5,72.2,74,371657,102222,Sin riesgo
+27001,Chocó,Quibdó,No,Ciudades y aglomeraciones,3,140076,44.4,62.7,70.7,56.7,459694,41415,Sin riesgo
+27006,Chocó,Acandí,Si,Rural,6,15963,51.4,62.4,76.9,56.7,33791,3563,Inviable sanitariamente
+27025,Chocó,Alto Baudó,No,Rural disperso,6,28940,90.6,38.7,60.8,50.8,80278,1149,
+27050,Chocó,Atrato,No,Rural,6,6409,61.5,57,58.6,52.1,24293,2001,Alto
+27073,Chocó,Bagadó,No,Rural disperso,6,12471,81,42.6,72.3,52.3,35546,1424,Medio
+27075,Chocó,Bahía Solano,No,Rural,6,10756,46.6,56.7,76,54.4,28981,4410,Alto
+27077,Chocó,Bajo Baudó,No,Rural disperso,6,34197,80.4,71.4,41.3,58.9,68690,10721,
+27099,Chocó,Bojayá,Si,Rural disperso,6,13019,77.1,48.2,62.8,62.7,42485,1728,
+27135,Chocó,El Cantón del San Pablo,No,Rural,6,6486,60.2,59.7,58.3,64.5,29610,3024,Alto
+27150,Chocó,Carmen del Darién,Si,Rural disperso,6,21234,77.8,43.9,48.8,59.9,33236,2351,
+27160,Chocó,Cértegui,No,Rural,6,5986,55.9,34.5,51.3,56.1,18447,1018,Inviable sanitariamente
+27205,Chocó,Condoto,Si,Rural,6,12664,53.2,56.1,56.1,63.1,37380,2330,Alto
+27245,Chocó,El Carmen de Atrato,No,Rural disperso,6,8622,54,60.9,80.4,64.5,26215,2658,Alto
+27250,Chocó,El Litoral del San Juan,Si,Rural disperso,6,26236,83.1,71.1,40.9,67.2,48780,11257,
+27361,Chocó,Istmina,Si,Rural,6,35215,55.1,44.3,65.3,59.8,129947,7055,
+27372,Chocó,Juradó,No,Rural disperso,6,8260,71.8,67.4,41.8,57.2,30260,4298,
+27413,Chocó,Lloró,No,Rural,6,10316,74.4,39.9,58.7,32.8,36372,1053,Alto
+27425,Chocó,Medio Atrato,Si,Rural disperso,6,11179,76.6,35.5,48.4,49,28421,600,
+27430,Chocó,Medio Baudó,No,Rural disperso,6,17004,80.2,21.8,51.2,49.6,39470,2077,
+27450,Chocó,Medio San Juan,Si,Rural disperso,6,11112,69.7,30.1,63.9,58.8,33985,1716,Alto
+27491,Chocó,Nóvita,Si,Rural,6,9825,60.1,48.8,52,62,36655,1516,Inviable sanitariamente
+27493,Chocó,Nuevo Belén de Bajirá,No,,,29812,,,,54,22856,820,
+27495,Chocó,Nuquí,No,Rural disperso,6,18555,72.9,60.9,36.5,56.6,38679,3537,Medio
+27580,Chocó,Río Iró,No,Rural disperso,6,5747,75.1,23.9,68.4,66.1,19150,757,
+27600,Chocó,Río Quito,No,Rural disperso,6,8434,66.8,46.4,54.2,51.8,37387,1896,
+27615,Chocó,Riosucio,Si,Rural disperso,5,30082,70.9,48.1,68.4,56.6,71457,2230,
+27660,Chocó,San José del Palmar,No,Rural disperso,6,5164,59.1,59.3,61.3,58.5,16285,985,
+27745,Chocó,Sipí,Si,Rural disperso,6,3325,69.7,50.2,53.4,74.2,27089,1126,
+27787,Chocó,Tadó,No,Rural,6,19134,59.9,63.6,71.5,61.7,54616,5142,Inviable sanitariamente
+27800,Chocó,Unguía,Si,Rural disperso,6,12703,63.4,48.4,72,44.7,29468,1139,Inviable sanitariamente
+27810,Chocó,Unión Panamericana,No,Rural,6,7202,57.4,60.5,67.3,42.8,24928,1969,Inviable sanitariamente
+41001,Huila,Neiva,No,Ciudades y aglomeraciones,1,396442,17.6,71.5,68.7,50.6,981653,205634,Sin riesgo
+41006,Huila,Acevedo,No,Rural,6,25976,51,58.8,73,63.8,60581,4397,Bajo
+41013,Huila,Agrado,No,Rural,6,9282,50,66,62.5,56.4,26486,2554,Alto
+41016,Huila,Aipe,No,Rural,6,17200,35.4,65,60.2,55.8,67101,9608,Bajo
+41020,Huila,Algeciras,Si,Rural,6,22769,45.2,61.5,66.1,58.8,48725,4571,Sin riesgo
+41026,Huila,Altamira,No,Rural,6,4710,30.4,67,66.4,48.5,12537,3325,Bajo
+41078,Huila,Baraya,No,Rural,6,8221,49.4,59.7,58.2,54.7,16056,1730,Sin riesgo
+41132,Huila,Campoalegre,No,Intermedio,6,31873,31.1,61.9,60.9,46.2,55569,9726,Bajo
+41206,Huila,Colombia,No,Rural disperso,6,7666,61.7,62.8,68.3,47.3,20476,1063,Sin riesgo
+41244,Huila,Elías,No,Intermedio,6,4683,32.3,57.2,65.4,46.7,14436,753,Medio
+41298,Huila,Garzón,No,Intermedio,5,76079,32,64.3,68.7,63.1,135590,22861,Sin riesgo
+41306,Huila,Gigante,No,Intermedio,6,23760,36.9,66.7,64.2,45.4,47903,9437,Sin riesgo
+41319,Huila,Guadalupe,No,Rural,6,18490,43.2,63.6,58,49,37810,3297,Sin riesgo
+41349,Huila,Hobo,No,Rural,6,7995,38.8,65,71.8,48.7,22726,4059,Bajo
+41357,Huila,Íquira,No,Rural disperso,6,9715,49.6,56.7,70.2,64.2,23649,1171,Bajo
+41359,Huila,Isnos,No,Rural,6,26521,43.1,55.6,67.3,64.9,60273,4358,Sin riesgo
+41378,Huila,La Argentina,No,Rural,6,13876,44,56.1,63.7,53.2,30347,2450,Sin riesgo
+41396,Huila,La Plata,No,Intermedio,6,67536,42.5,60.7,65.4,62.8,111044,15289,Sin riesgo
+41483,Huila,Nátaga,No,Intermedio,6,7007,46.9,60.9,60.2,54.7,17340,984,Bajo
+41503,Huila,Oporapa,No,Rural,6,12309,58.5,51.7,60.1,54.1,33848,1790,Bajo
+41518,Huila,Paicol,No,Rural,6,7546,39.1,59.2,53.4,58.1,14735,1929,Sin riesgo
+41524,Huila,Palermo,No,Rural,6,26677,32.6,63.8,72.2,58.8,69345,26108,Bajo
+41530,Huila,Palestina,No,Rural,6,11821,51,60,62.4,58.6,29866,1496,Sin riesgo
+41548,Huila,Pital,No,Intermedio,6,14641,43.9,59.9,70,56.1,29663,1546,Sin riesgo
+41551,Huila,Pitalito,No,Intermedio,3,140776,33.7,61.5,75.9,55.2,381986,50061,Sin riesgo
+41615,Huila,Rivera,No,Intermedio,6,28367,27.4,65.2,73.3,60,47090,13375,Sin riesgo
+41660,Huila,Saladoblanco,No,Rural disperso,6,10768,57.8,53.9,70.6,50.5,29977,1379,Sin riesgo
+41668,Huila,San Agustín,No,Rural,6,35620,36.3,50.3,68.5,59.3,71146,5129,Sin riesgo
+41676,Huila,Santa María,No,Rural disperso,6,10740,51.5,58.8,66.8,56.7,28087,1547,Sin riesgo
+41770,Huila,Suaza,No,Rural,6,25611,41.6,59,72.5,54.3,47316,4018,Sin riesgo
+41791,Huila,Tarqui,No,Intermedio,6,18649,47.1,56.6,64.9,50.9,33939,2170,Sin riesgo
+41797,Huila,Tesalia,No,Rural,6,12047,36.1,60.8,55.4,56.6,24743,4461,Sin riesgo
+41799,Huila,Tello,No,Rural,6,12495,44.5,52.5,60.7,48.3,30887,2922,Sin riesgo
+41801,Huila,Teruel,No,Rural,6,8237,39.9,60.2,57.3,51.2,16364,1042,Bajo
+41807,Huila,Timaná,No,Intermedio,6,23228,40.8,59.1,63.7,50.7,44873,3075,Sin riesgo
+41872,Huila,Villavieja,No,Rural,6,7418,37.9,64,56.6,51.3,19510,2797,Sin riesgo
+41885,Huila,Yaguará,No,Rural,6,8003,23.8,65.4,60.5,65.8,53634,6181,Sin riesgo
+44001,La Guajira,Riohacha,No,Ciudades y aglomeraciones,3,209292,45.1,32.1,81.6,51,738466,60295,Bajo
+44035,La Guajira,Albania,No,Intermedio,5,35960,49.8,52.6,62.6,64.7,179633,24877,Medio
+44078,La Guajira,Barrancas,No,Intermedio,6,42798,46.7,43.2,64,52.2,220914,22562,Sin riesgo
+44090,La Guajira,Dibulla,Si,Rural disperso,6,48596,65.5,52.9,50.2,60.5,116821,9572,Alto
+44098,La Guajira,Distracción,No,Intermedio,6,14277,40.2,44.6,60.2,54.8,60152,1015,Alto
+44110,La Guajira,El Molino,No,Rural,6,7527,37,49.2,66.1,69.8,38845,923,Medio
+44279,La Guajira,Fonseca,Si,Intermedio,6,53775,36,47.1,68.4,66.8,122153,7991,Bajo
+44378,La Guajira,Hatonuevo,No,Intermedio,6,23232,43.3,35.7,62.6,76.3,52646,5335,Medio
+44420,La Guajira,La Jagua del Pilar,No,Rural,6,4149,43,45,52,57.9,35982,1152,Alto
+44430,La Guajira,Maicao,No,Ciudades y aglomeraciones,4,208965,60,58.9,76.8,30.8,442609,31043,Bajo
+44560,La Guajira,Manaure,No,Rural,4,96422,86.7,44.1,75.8,46.1,167362,14000,Bajo
+44650,La Guajira,San Juan del Cesar,Si,Intermedio,6,57850,36.6,56,70,62.9,120724,11079,Sin riesgo
+44847,La Guajira,Uribia,No,Rural disperso,4,200665,92.2,52.2,79.7,45.6,513864,23835,Alto
+44855,La Guajira,Urumita,No,Intermedio,6,11700,32,44.3,60.5,54.2,44891,2749,Medio
+44874,La Guajira,Villanueva,No,Intermedio,6,32651,31,28.9,60,59.5,50903,4183,Bajo
+47001,Magdalena,Santa Marta,Si,Ciudades y aglomeraciones,1,574486,24.4,56.2,75.3,61.9,1394492,314693,Sin riesgo
+47030,Magdalena,Algarrobo,No,Rural,6,18615,57.3,46.7,55.8,57.6,32498,1524,Medio
+47053,Magdalena,Aracataca,Si,Intermedio,6,44403,50,34.9,57.1,38.4,56072,5527,Medio
+47058,Magdalena,Ariguaní,No,Rural,6,31525,56.4,52.4,61.5,60.3,68739,6890,Alto
+47161,Magdalena,Cerro de San Antonio,No,Intermedio,6,11374,62.4,39.4,52.1,44.4,28392,1769,Sin riesgo
+47170,Magdalena,Chivolo,No,Rural,6,25934,53.3,17.6,53.2,63.4,41983,1691,Medio
+47189,Magdalena,Ciénaga,Si,Ciudades y aglomeraciones,5,136851,44.6,45.3,66.4,54.4,330898,25687,Bajo
+47205,Magdalena,Concordia,No,Intermedio,6,11170,67.9,49,55.7,55.3,27526,588,Alto
+47245,Magdalena,El Banco,No,Intermedio,6,75024,54.7,45.5,60,50.9,113626,8323,Bajo
+47258,Magdalena,El Piñón,No,Rural disperso,6,26170,50.4,37.4,50.8,27.4,20927,751,Sin riesgo
+47268,Magdalena,El Retén,No,Intermedio,6,21274,63.6,70,59.9,54,38828,3651,Sin riesgo
+47288,Magdalena,Fundación,Si,Intermedio,6,75360,43.9,49.9,63.1,54.4,121744,12661,Sin riesgo
+47318,Magdalena,Guamal,No,Rural,6,28668,60.3,24.1,60.3,45.7,52575,3238,Medio
+47460,Magdalena,Nueva Granada,No,Rural,6,22650,66.4,24.5,60.5,53,57409,3848,Bajo
+47541,Magdalena,Pedraza,No,Rural disperso,6,10248,56.2,21.5,59.7,50.8,23519,255,Sin riesgo
+47545,Magdalena,Pijiño del Carmen,No,Rural,6,14019,60.8,45.4,65.6,57.5,35537,3179,Medio
+47551,Magdalena,Pivijay,No,Rural,6,40406,52.4,47.8,63.7,47.6,69863,6013,Bajo
+47555,Magdalena,Plato,No,Intermedio,6,72742,52.7,53.2,56.2,57.8,109998,10832,Bajo
+47570,Magdalena,Puebloviejo,No,Rural,6,34162,58,22.8,56.9,52,49810,1897,Sin riesgo
+47605,Magdalena,Remolino,No,Rural,6,13533,50.6,50.7,48.8,44.9,21531,1718,Bajo
+47660,Magdalena,Sabanas de San Ángel,No,Rural disperso,6,16704,69.4,40.5,58.5,63.2,44732,2030,Sin riesgo
+47675,Magdalena,Salamina,No,Intermedio,6,12611,44.3,53.3,57.8,55.7,25835,2620,Sin riesgo
+47692,Magdalena,San Sebastián de Buenavista,No,Rural,6,21808,63.8,41,64.7,50.5,52839,2886,Sin riesgo
+47703,Magdalena,San Zenón,No,Rural,6,13973,56.4,39.5,55.6,52.3,25744,858,Alto
+47707,Magdalena,Santa Ana,No,Rural,6,28187,47.3,52,58.9,46.8,43104,2749,Sin riesgo
+47720,Magdalena,Santa Bárbara de Pinto,No,Rural,6,11045,57.8,47.1,62.5,50.6,23820,939,Alto
+47745,Magdalena,Sitionuevo,No,Rural,5,28889,70.7,46.8,56.9,64.6,60801,20882,Medio
+47798,Magdalena,Tenerife,No,Rural,6,14340,56.3,24.1,62.5,36.7,32624,1535,Bajo
+47960,Magdalena,Zapayán,No,Rural,6,11061,70.4,52.6,53.3,65.3,29082,817,Medio
+47980,Magdalena,Zona Bananera,No,Intermedio,6,79037,48.6,31.9,66.4,54.3,94621,9461,Sin riesgo
+50001,Meta,Villavicencio,No,Ciudades y aglomeraciones,1,579176,15.9,68.2,67.1,60.7,979434,310189,Medio
+50006,Meta,Acacías,No,Intermedio,3,102025,19.2,63.6,76.1,62.1,266722,86205,Sin riesgo
+50110,Meta,Barranca de Upía,No,Rural,6,7750,36.5,66.7,65.9,62.3,26729,14339,Bajo
+50124,Meta,Cabuyaro,No,Rural disperso,6,6865,32.2,63.3,72.5,64.4,68391,26198,Sin riesgo
+50150,Meta,Castilla la Nueva,No,Rural,6,17240,23.1,60.4,71,63.6,110813,21434,Bajo
+50223,Meta,Cubarral,No,Rural disperso,6,7436,21.8,59.4,63.9,54.4,17450,2156,Alto
+50226,Meta,Cumaral,No,Rural,6,24556,22.7,58.2,74.8,61.1,46947,19701,Medio
+50245,Meta,El Calvario,No,Rural disperso,6,1896,29.7,50.7,69,49.9,6720,434,Medio
+50251,Meta,El Castillo,No,Rural,6,8473,42.2,54.5,64.1,53.8,26314,2537,Sin riesgo
+50270,Meta,El Dorado,No,Rural,6,4122,28.9,50.4,60.5,53.2,14498,1186,Sin riesgo
+50287,Meta,Fuente de Oro,No,Rural,6,12853,32,62.6,66.8,60,31240,5119,Medio
+50313,Meta,Granada,No,Intermedio,5,73899,29.6,59.4,72.5,55.9,152502,33774,Alto
+50318,Meta,Guamal,No,Rural,6,16202,22.6,65.8,78.8,59.9,46121,18788,Sin riesgo
+50325,Meta,Mapiripán,Si,Rural disperso,6,7280,64.2,36.9,65.1,50,32704,2474,Medio
+50330,Meta,Mesetas,Si,Rural disperso,6,11781,45.1,58.4,65.8,60.3,45155,5564,Bajo
+50350,Meta,La Macarena,Si,Rural disperso,6,29571,67.9,51.4,50.2,57.9,49125,4920,Bajo
+50370,Meta,Uribe,Si,Rural disperso,6,9695,60.4,50.7,81.1,52.5,33834,3761,Bajo
+50400,Meta,Lejanías,No,Rural,6,12161,39.9,62.7,61.8,56.4,27440,3063,Medio
+50450,Meta,Puerto Concordia,Si,Rural disperso,6,8692,53,56.8,69.2,55.1,31950,2211,Sin riesgo
+50568,Meta,Puerto Gaitán,No,Rural disperso,2,53006,51.8,69.1,76.6,58.6,531351,108253,Sin riesgo
+50573,Meta,Puerto López,No,Rural disperso,5,32222,32.7,72,73.6,57.6,117948,58683,Alto
+50577,Meta,Puerto Lleras,Si,Rural disperso,6,10704,43.5,67,53.4,64.7,26690,4177,Bajo
+50590,Meta,Puerto Rico,Si,Rural disperso,6,13492,47.1,58.4,63.5,41.5,39844,5745,Sin riesgo
+50606,Meta,Restrepo,No,Ciudades y aglomeraciones,6,21173,15.3,67.3,72.9,55.6,38683,15721,Sin riesgo
+50680,Meta,San Carlos de Guaroa,No,Rural,6,14424,31.9,71.1,65.4,51.1,33052,14325,Bajo
+50683,Meta,San Juan de Arama,No,Rural disperso,6,9444,37.9,64.1,64.8,50.2,21257,3268,Medio
+50686,Meta,San Juanito,No,Rural disperso,6,1395,43.2,58.2,71.4,46.8,5961,245,Medio
+50689,Meta,San Martín,No,Rural disperso,6,28332,25.5,62.8,58.3,53.3,49875,14527,Bajo
+50711,Meta,Vistahermosa,Si,Rural disperso,6,18421,48.5,51.3,66.9,56.7,49998,5742,Medio
+52001,Nariño,Pasto,No,Ciudades y aglomeraciones,1,403166,16.3,70.7,78,61.9,1035800,201838,Bajo
+52019,Nariño,Albán,No,Intermedio,6,9628,44.2,43,57.8,44.4,26739,759,Alto
+52022,Nariño,Aldana,No,Intermedio,6,7748,29.1,50.5,72.9,54,17608,777,Medio
+52036,Nariño,Ancuyá,No,Intermedio,6,8823,22.2,53.4,52.9,63.5,18836,1344,Alto
+52051,Nariño,Arboleda,No,Intermedio,6,9049,54.3,41,54.1,61.4,23818,658,Alto
+52079,Nariño,Barbacoas,Si,Rural disperso,6,63548,76.1,52.7,39.7,61.6,86578,2116,Alto
+52083,Nariño,Belén,No,Intermedio,6,6288,34.1,30.1,65.2,56.5,24648,1108,Alto
+52110,Nariño,Buesaco,No,Rural disperso,6,25040,39.2,55.1,59.5,67,44316,2370,Alto
+52203,Nariño,Colón,No,Intermedio,6,8501,42.4,58.3,61.2,55.6,18519,599,Alto
+52207,Nariño,Consacá,No,Intermedio,6,15175,34.9,51,53.7,70,32177,1193,Medio
+52210,Nariño,Contadero,No,Intermedio,6,7530,44,63.6,49.7,58.8,19649,1673,Alto
+52215,Nariño,Córdoba,No,Rural,6,16735,41.8,55.5,59.8,58.6,40357,1692,Alto
+52224,Nariño,Cuaspud Carlosama,No,Intermedio,6,9889,51.4,48.1,49.8,52.5,23456,939,Alto
+52227,Nariño,Cumbal,No,Rural disperso,6,40406,28.6,41.4,55.9,56.3,66761,1786,Alto
+52233,Nariño,Cumbitara,Si,Rural disperso,6,5948,39.4,60.4,84.2,68.8,24189,1238,Alto
+52240,Nariño,Chachagüí,No,Intermedio,6,16366,32.2,56,62.7,56,29545,5836,Alto
+52250,Nariño,El Charco,Si,Rural disperso,6,22396,75.9,26.8,49.7,51.8,49177,1090,Medio
+52254,Nariño,El Peñol,No,Rural,6,7831,43,51.9,56.3,66.6,17107,791,Alto
+52256,Nariño,El Rosario,Si,Rural disperso,6,12872,52.1,27.8,45.6,63.1,26471,803,Alto
+52258,Nariño,El Tablón de Gómez,No,Rural disperso,6,14671,50.4,31,65.7,56.7,35730,1172,Alto
+52260,Nariño,El Tambo,No,Intermedio,6,14548,31.9,36.8,61.1,49.9,27731,1898,Alto
+52287,Nariño,Funes,No,Rural,6,7441,41.1,51.4,57,49,23570,1374,Medio
+52317,Nariño,Guachucal,No,Intermedio,6,20468,30.4,28.1,60.5,59.6,37341,1885,Alto
+52320,Nariño,Guaitarilla,No,Intermedio,6,11604,33.6,43.9,56,62.8,25088,2014,Alto
+52323,Nariño,Gualmatán,No,Intermedio,6,7609,30.9,56.5,71.1,61.2,16251,1018,Medio
+52352,Nariño,Iles,No,Rural,6,7678,43.6,44.2,57.1,54.6,22644,2431,Alto
+52354,Nariño,Imués,No,Rural,6,7836,40.2,52.6,63.4,46.9,17924,2634,Alto
+52356,Nariño,Ipiales,No,Ciudades y aglomeraciones,4,121440,23.4,55.8,70.6,48.9,359988,36867,Medio
+52378,Nariño,La Cruz,No,Intermedio,6,19560,27.8,44.8,60.1,61.3,34276,1376,Medio
+52381,Nariño,La Florida,No,Rural,6,10098,59,55.9,62.2,57.3,26275,994,Medio
+52385,Nariño,La Llanada,No,Rural,6,6565,33.6,49,54.1,44.5,13934,546,Alto
+52390,Nariño,La Tola,Si,Rural,6,7838,73.9,49.2,45.2,57.5,32028,559,Medio
+52399,Nariño,La Unión,No,Intermedio,6,34338,48.6,43.8,67.2,66.1,56916,4070,Alto
+52405,Nariño,Leiva,Si,Rural,6,9779,55.3,47.2,64.9,56,27195,1820,Alto
+52411,Nariño,Linares,No,Rural,6,10242,32.9,53.7,61.5,61.6,24090,1086,Alto
+52418,Nariño,Los Andes,Si,Rural,6,9553,44.9,54.1,64.7,68.8,25170,1499,Alto
+52427,Nariño,Magüí,Si,Rural disperso,6,27970,85.3,45.2,29.6,56.1,47577,763,Medio
+52435,Nariño,Mallama,No,Rural disperso,6,8934,39,48.3,57,49,17460,754,Alto
+52473,Nariño,Mosquera,Si,Rural,6,12081,70.2,34.3,46.4,52.1,31570,1115,Medio
+52480,Nariño,Nariño,No,Ciudades y aglomeraciones,6,4530,40.8,65.2,51.2,80,22193,1615,Bajo
+52490,Nariño,Olaya Herrera,Si,Rural,6,26822,75.9,44,48.6,62.9,52817,1681,Medio
+52506,Nariño,Ospina,No,Intermedio,6,7111,28.9,51.4,54.8,42.1,16566,914,Alto
+52520,Nariño,Francisco Pizarro,Si,Rural,6,15667,69.5,46,35.1,54.5,25265,906,Alto
+52540,Nariño,Policarpa,Si,Rural disperso,6,9905,38.7,50.4,83.9,58.3,31144,2074,Alto
+52560,Nariño,Potosí,No,Rural disperso,6,10402,27.5,57,70.8,59.6,25845,917,Alto
+52565,Nariño,Providencia,No,Intermedio,6,5555,55.3,52.5,49.9,59.4,15364,362,Alto
+52573,Nariño,Puerres,No,Rural,6,8534,32.7,55.4,59.9,46.7,18619,1131,Medio
+52585,Nariño,Pupiales,No,Intermedio,6,17327,32.2,53.8,67,58.6,39916,1550,Alto
+52612,Nariño,Ricaurte,Si,Rural disperso,6,22530,71.9,65.8,49.2,59.3,51556,4331,Alto
+52621,Nariño,Roberto Payán,Si,Rural disperso,6,12427,81,55,52.1,53.9,30213,1953,Alto
+52678,Nariño,Samaniego,No,Rural,6,29401,47.7,55.4,69.4,56.9,58013,2694,Alto
+52683,Nariño,Sandoná,No,Intermedio,6,20826,28.9,55.5,68.2,55,39710,2941,Bajo
+52685,Nariño,San Bernardo,No,Intermedio,6,9192,59.4,54.9,55.8,46.7,21463,537,Medio
+52687,Nariño,San Lorenzo,No,Rural,6,18725,55.3,44.3,59.6,57.8,34404,777,Alto
+52693,Nariño,San Pablo,No,Intermedio,6,15407,41.1,49.4,59.7,63.3,30280,1692,Alto
+52694,Nariño,San Pedro de Cartago,No,Intermedio,6,6842,54.6,40.9,58.5,57.1,16963,793,Alto
+52696,Nariño,Santa Bárbara,Si,Rural disperso,6,14142,75.1,39,41.5,59.9,30355,1690,Alto
+52699,Nariño,Santacruz,No,Rural disperso,6,10666,65.1,46.2,58.7,45.1,28202,836,Alto
+52720,Nariño,Sapuyes,No,Rural,6,7368,43,45.3,59.4,54.3,20174,997,Alto
+52786,Nariño,Taminango,No,Rural,6,18398,36.1,49.5,70.3,61.2,47026,2262,Alto
+52788,Nariño,Tangua,No,Rural,6,14521,46,52,53,55.7,25794,2434,Alto
+52835,Nariño,San Andrés de Tumaco,Si,Ciudades y aglomeraciones,4,272306,53.7,39.3,49.6,48.9,511001,21827,Medio
+52838,Nariño,Túquerres,No,Intermedio,6,47014,32.5,36.4,62.7,48.3,77223,5960,Alto
+52885,Nariño,Yacuanquer,No,Intermedio,6,11573,44.2,50,60.9,57.6,22070,1198,Alto
+54001,Norte de Santander,San José de Cúcuta,No,Ciudades y aglomeraciones,1,790984,25.7,69.4,71.3,60.3,2420776,378340,Sin riesgo
+54003,Norte de Santander,Ábrego,No,Rural,6,35875,55.8,64.8,64.7,52.9,61109,6667,Bajo
+54051,Norte de Santander,Arboledas,No,Rural disperso,6,10559,53.5,54.4,59.6,52.5,28905,2091,Sin riesgo
+54099,Norte de Santander,Bochalema,No,Intermedio,6,9467,36.3,59.8,52.5,49.7,24031,2535,Medio
+54109,Norte de Santander,Bucarasica,No,Rural disperso,6,7559,67.9,50.5,50.3,48.9,18431,860,Alto
+54125,Norte de Santander,Cácota,No,Rural,6,3121,48.9,56.2,57.1,46.4,11930,662,Bajo
+54128,Norte de Santander,Cáchira,No,Rural disperso,6,12099,56.4,67.4,52.3,49.5,22676,1533,Alto
+54172,Norte de Santander,Chinácota,No,Intermedio,6,20021,30.3,66.7,67.3,56.8,38267,9506,Medio
+54174,Norte de Santander,Chitagá,No,Rural,6,13208,54.8,51.8,58.4,59.4,31259,3595,Bajo
+54206,Norte de Santander,Convención,Si,Rural,6,20973,64,44.2,63.9,50.6,45912,2544,Alto
+54223,Norte de Santander,Cucutilla,No,Rural disperso,6,8603,71.1,56.3,54.6,61.1,26056,1196,Alto
+54239,Norte de Santander,Durania,No,Rural,6,5044,44.5,60.4,64.9,54.2,15780,1108,Medio
+54245,Norte de Santander,El Carmen,Si,Rural disperso,6,14851,68.9,60.5,65.8,57.8,38560,2887,Alto
+54250,Norte de Santander,El Tarra,Si,Rural,6,26769,71.2,55.1,76,65.3,57285,3392,Alto
+54261,Norte de Santander,El Zulia,No,Intermedio,6,31482,41.9,65.1,70,62.1,64455,10539,Bajo
+54313,Norte de Santander,Gramalote,No,Intermedio,6,8430,42.3,41.3,61,50.6,16366,837,Alto
+54344,Norte de Santander,Hacarí,Si,Rural disperso,6,10775,73.4,48.6,63.6,54.4,32489,665,Alto
+54347,Norte de Santander,Herrán,No,Rural,6,8388,52.4,43.8,41.3,55.9,17480,656,Sin riesgo
+54377,Norte de Santander,Labateca,No,Rural disperso,6,6999,41.3,57.5,50.9,58.9,16273,2022,Sin riesgo
+54385,Norte de Santander,La Esperanza,No,Rural disperso,6,12516,57.1,55.8,58.1,48.3,29528,2676,Medio
+54398,Norte de Santander,La Playa,No,Rural disperso,6,8582,67.9,45.5,60.4,49.3,22066,901,Alto
+54405,Norte de Santander,Los Patios,No,Ciudades y aglomeraciones,4,103208,21.4,61.5,63.5,61.7,156886,47789,Sin riesgo
+54418,Norte de Santander,Lourdes,No,Intermedio,6,4520,45.3,51.9,55.5,55.2,13560,689,Sin riesgo
+54480,Norte de Santander,Mutiscua,No,Rural disperso,6,4636,42.2,61.1,61.7,49.2,12207,757,Alto
+54498,Norte de Santander,Ocaña,No,Ciudades y aglomeraciones,4,136427,31.4,57,68.2,43.7,185217,23776,Sin riesgo
+54518,Norte de Santander,Pamplona,No,Ciudades y aglomeraciones,6,52427,20.5,66.2,67.6,43.9,75154,15926,Sin riesgo
+54520,Norte de Santander,Pamplonita,No,Rural disperso,6,6204,41.7,57.9,57.4,52.4,16869,2008,Alto
+54553,Norte de Santander,Puerto Santander,No,Intermedio,6,9525,42.9,50.2,70.7,52.2,32680,1246,Bajo
+54599,Norte de Santander,Ragonvalia,No,Intermedio,6,6653,41.4,51.6,66.9,60,20014,1004,Sin riesgo
+54660,Norte de Santander,Salazar,No,Rural,6,11438,48.8,56.6,63,42.8,23770,1600,Alto
+54670,Norte de Santander,San Calixto,Si,Rural disperso,6,13579,73.5,44.8,49.6,57.9,35925,1536,Bajo
+54673,Norte de Santander,San Cayetano,No,Ciudades y aglomeraciones,6,8712,37.6,60.7,67,59.5,30775,8594,Medio
+54680,Norte de Santander,Santiago,No,Rural,6,4040,48.1,47.6,50.9,45.2,12466,1351,Medio
+54720,Norte de Santander,Sardinata,Si,Rural,6,28494,53.8,49.2,69.8,64.1,65381,4122,Alto
+54743,Norte de Santander,Silos,No,Rural disperso,6,7166,46.6,57.6,60.3,61.7,15535,2105,Medio
+54800,Norte de Santander,Teorama,Si,Rural disperso,6,18309,67.1,52.3,69.5,52.2,45671,2669,Sin riesgo
+54810,Norte de Santander,Tibú,Si,Rural,6,67062,57.6,62.2,77.5,65.2,115860,14314,Alto
+54820,Norte de Santander,Toledo,No,Rural,6,17424,50.1,61.6,72.5,60.2,44827,10080,Alto
+54871,Norte de Santander,Villa Caro,No,Rural,6,5381,64.8,51.5,49.6,55.7,16057,675,Sin riesgo
+54874,Norte de Santander,Villa del Rosario,No,Ciudades y aglomeraciones,4,123460,24.6,64,67.4,58,261420,46787,Sin riesgo
+63001,Quindío,Armenia,No,Ciudades y aglomeraciones,1,305676,14.4,82.7,73.5,62.2,743382,219948,Sin riesgo
+63111,Quindío,Buenavista,No,Intermedio,6,3199,29,61.4,49,42.9,5849,801,Sin riesgo
+63130,Quindío,Calarcá,No,Ciudades y aglomeraciones,5,74545,19.9,53.7,67.9,56,101832,28081,Sin riesgo
+63190,Quindío,Circasia,No,Ciudades y aglomeraciones,6,29013,17.3,63,62.2,65.6,40983,9549,Sin riesgo
+63212,Quindío,Córdoba,No,Intermedio,6,5866,30.7,47.8,61.1,48.6,11925,1055,Sin riesgo
+63272,Quindío,Filandia,No,Intermedio,6,12418,18.1,61.5,61.1,52.4,34971,5055,Sin riesgo
+63302,Quindío,Génova,No,Rural,6,7723,33.1,41.9,63.7,46.7,17283,1874,Sin riesgo
+63401,Quindío,La Tebaida,No,Ciudades y aglomeraciones,6,33885,27.4,72.5,64.5,54.8,66832,19807,Sin riesgo
+63470,Quindío,Montenegro,No,Intermedio,6,37530,25.8,62.1,69.3,56.3,67022,11133,Sin riesgo
+63548,Quindío,Pijao,No,Rural,6,5361,28.8,50.1,65.6,52.7,12683,1326,Sin riesgo
+63594,Quindío,Quimbaya,No,Intermedio,6,31400,22,58.4,73.7,55.3,55811,12484,Sin riesgo
+63690,Quindío,Salento,No,Rural,6,10264,19.7,70.7,84.1,59.6,19489,6358,Sin riesgo
+66001,Risaralda,Pereira,No,Ciudades y aglomeraciones,1,486042,15.1,82.2,74.7,62.1,1487466,551650,Sin riesgo
+66045,Risaralda,Apía,No,Intermedio,6,12754,33.6,57.7,58.1,47.9,27073,3029,Alto
+66075,Risaralda,Balboa,No,Rural,6,6647,31.6,62.6,55.8,50.5,20438,7044,Alto
+66088,Risaralda,Belén de Umbría,No,Intermedio,6,25391,35.6,58.9,61.2,53.7,51639,9679,Bajo
+66170,Risaralda,Dosquebradas,No,Ciudades y aglomeraciones,2,240061,13.7,74.5,66,49.9,479121,129721,Bajo
+66318,Risaralda,Guática,No,Intermedio,6,12548,36.5,52.8,61.4,56.2,25053,2627,Alto
+66383,Risaralda,La Celia,No,Intermedio,6,7749,37.5,60.4,65.1,52.6,16879,1340,Alto
+66400,Risaralda,La Virginia,No,Intermedio,6,28384,19,38.6,62.8,62.3,52721,10344,Sin riesgo
+66440,Risaralda,Marsella,No,Intermedio,6,17421,33.3,59.6,57.5,48.5,32175,4598,Medio
+66456,Risaralda,Mistrató,No,Rural disperso,6,18387,65.3,60.5,53.3,59.6,40991,2882,Medio
+66572,Risaralda,Pueblo Rico,No,Rural disperso,6,18266,70.5,52.8,62.1,55.1,45810,3160,Alto
+66594,Risaralda,Quinchía,No,Intermedio,6,28224,41.4,61,64.7,56.1,49014,6472,Alto
+66682,Risaralda,Santa Rosa de Cabal,No,Ciudades y aglomeraciones,4,83030,21.2,65.4,69.4,50.5,124644,40070,Bajo
+66687,Risaralda,Santuario,No,Intermedio,6,13026,39.9,59,62,56.7,24337,4171,Medio
+68001,Santander,Bucaramanga,No,Ciudades y aglomeraciones,ESP,615463,14.2,75.2,76.7,62.9,1722516,736706,Sin riesgo
+68013,Santander,Aguada,No,Rural disperso,6,1891,41.8,58.4,55.3,52.8,8863,602,Medio
+68020,Santander,Albania,No,Rural disperso,6,4223,48.1,56.6,48.7,55.7,14974,2727,Sin riesgo
+68051,Santander,Aratoca,No,Intermedio,6,8824,40.6,53,65,69.8,22434,2462,Bajo
+68077,Santander,Barbosa,No,Intermedio,6,33724,21.6,58,72.5,66.1,45250,9048,Bajo
+68079,Santander,Barichara,No,Intermedio,6,12657,28.5,68.7,56,63.8,22939,6144,Alto
+68081,Santander,Barrancabermeja,No,Ciudades y aglomeraciones,1,226559,26.4,70.9,75.2,60.7,941914,453513,Sin riesgo
+68092,Santander,Betulia,No,Rural disperso,6,6747,43.9,66.9,62.1,71.6,25123,5907,Sin riesgo
+68101,Santander,Bolívar,No,Rural disperso,6,11558,45.5,31.3,56.1,52,23707,2369,Sin riesgo
+68121,Santander,Cabrera,No,Rural disperso,6,2117,34,60.2,55.8,55.1,9585,569,Bajo
+68132,Santander,California,No,Intermedio,6,2465,21.2,63.1,57.3,46.9,4966,568,Bajo
+68147,Santander,Capitanejo,No,Intermedio,6,6215,35.7,58.7,68,56.3,15332,1377,Medio
+68152,Santander,Carcasí,No,Rural disperso,6,4852,60.8,61.1,66.4,44.6,15041,662,Medio
+68160,Santander,Cepitá,No,Rural,6,2167,32,48.7,53.4,42.9,6624,361,Sin riesgo
+68162,Santander,Cerrito,No,Rural,6,7482,41.9,53,67.8,53,16319,1275,Bajo
+68167,Santander,Charalá,No,Rural,6,13688,26.9,58.7,68.5,58.8,24367,4085,Sin riesgo
+68169,Santander,Charta,No,Rural disperso,6,3252,35.1,42.8,69.6,45.6,5924,653,Medio
+68176,Santander,Chima,No,Rural,6,3243,45.2,56.1,59.9,53.3,13831,829,Sin riesgo
+68179,Santander,Chipatá,No,Rural,6,5247,42.8,61.7,45.9,50.7,12847,1045,Medio
+68190,Santander,Cimitarra,No,Rural,6,33782,36,57.8,58.3,75.5,63710,20712,Sin riesgo
+68207,Santander,Concepción,No,Rural,6,6125,36.2,59.8,69.1,59.4,17297,1053,Sin riesgo
+68209,Santander,Confines,No,Rural disperso,6,3613,32.6,64.7,59.3,59.4,9908,1186,Bajo
+68211,Santander,Contratación,No,Rural,6,4144,29.2,44.6,64.9,44.1,9117,627,Medio
+68217,Santander,Coromoro,No,Rural disperso,6,5662,53.6,59,67.3,57,26143,1430,Sin riesgo
+68229,Santander,Curití,No,Intermedio,6,14441,35.7,63.5,60.7,62.2,23994,2843,Bajo
+68235,Santander,El Carmen de Chucurí,No,Rural disperso,6,24214,58.9,52.1,53.1,61.5,39649,4864,Alto
+68245,Santander,El Guacamayo,No,Rural,6,2201,33,64.3,48.5,59.9,10365,606,Alto
+68250,Santander,El Peñón,No,Rural disperso,6,5351,57.8,41.3,53.2,57.2,16115,905,Medio
+68255,Santander,El Playón,No,Rural,6,15124,45.7,62.1,70,64.4,37289,3506,Alto
+68264,Santander,Encino,No,Rural disperso,6,2898,32,57.5,51.1,58,8277,505,Sin riesgo
+68266,Santander,Enciso,No,Rural disperso,6,3921,35.3,39.9,69.9,56.2,12949,687,Sin riesgo
+68271,Santander,Florián,No,Rural disperso,6,5703,56,59.2,53.1,70.4,27050,8762,Sin riesgo
+68276,Santander,Floridablanca,No,Ciudades y aglomeraciones,1,312530,11,77.4,65.9,60.9,647819,246674,Sin riesgo
+68296,Santander,Galán,No,Rural,6,3063,41.9,61.6,69.6,61.9,15101,918,Sin riesgo
+68298,Santander,Gámbita,No,Rural disperso,6,4110,51.1,58.8,59.3,44.1,12583,788,Medio
+68307,Santander,Girón,No,Ciudades y aglomeraciones,2,175000,16.5,66,74.7,64.8,417932,122014,Sin riesgo
+68318,Santander,Guaca,No,Rural,6,6668,60.3,61.4,61.8,48.7,14237,1183,Bajo
+68320,Santander,Guadalupe,No,Rural,6,4608,39.1,49.6,67.3,52.8,14510,1245,Medio
+68322,Santander,Guapotá,No,Rural,6,2634,31.4,49.7,62.7,61.2,10465,917,Bajo
+68324,Santander,Guavatá,No,Rural,6,4326,40.4,60.4,50,56.2,13302,853,Bajo
+68327,Santander,Güepsa,No,Intermedio,6,5560,29.6,37.9,63.7,56.4,13131,1874,Sin riesgo
+68344,Santander,Hato,No,Rural,6,2618,46.9,63.2,62.5,52.5,10283,712,Bajo
+68368,Santander,Jesús María,No,Rural disperso,6,3429,40.8,36.1,54.9,56.8,13523,4117,Medio
+68370,Santander,Jordán,No,Rural disperso,6,1551,53.7,52.1,62,43.9,7895,311,Alto
+68377,Santander,La Belleza,No,Rural,6,6336,36.1,57.4,58,58,18065,3525,Sin riesgo
+68385,Santander,Landázuri,No,Rural,6,10619,49.1,56.2,69.8,54.6,27452,2432,Bajo
+68397,Santander,La Paz,No,Rural disperso,6,5075,36.1,47.8,52.4,48.5,12848,818,Sin riesgo
+68406,Santander,Lebríja,No,Intermedio,5,50221,27,63.1,66.9,60.4,78845,26875,Bajo
+68418,Santander,Los Santos,No,Rural,6,16737,44.6,58.8,57.5,53.4,29548,6955,Sin riesgo
+68425,Santander,Macaravita,No,Rural disperso,6,2430,50.3,36.7,62.3,59.6,12744,596,Medio
+68432,Santander,Málaga,No,Ciudades y aglomeraciones,6,23796,19.3,59.4,80.2,58,39840,6037,Sin riesgo
+68444,Santander,Matanza,No,Rural,6,5607,38.2,48,78.9,47.8,13986,650,Alto
+68464,Santander,Mogotes,No,Rural,6,11185,49.4,53.6,63.8,58.1,26550,2600,Sin riesgo
+68468,Santander,Molagavita,No,Rural disperso,6,4660,51.9,51,54.7,42.9,14556,889,Medio
+68498,Santander,Ocamonte,No,Rural,6,6494,38.6,59.5,48.4,58.7,11749,881,Sin riesgo
+68500,Santander,Oiba,No,Rural,6,11595,31.8,53.1,65.8,55.8,25219,3663,Sin riesgo
+68502,Santander,Onzaga,No,Rural disperso,6,4721,55.1,55,56.9,49.1,14107,780,Sin riesgo
+68522,Santander,Palmar,No,Intermedio,6,1523,32.5,75.2,66.6,56,7759,695,Bajo
+68524,Santander,Palmas del Socorro,No,Rural,6,2789,27.3,68.4,59.7,54.3,8700,806,Medio
+68533,Santander,Páramo,No,Intermedio,6,5496,31.5,61.5,62.6,59.3,11479,1310,Medio
+68547,Santander,Piedecuesta,No,Ciudades y aglomeraciones,2,189863,16.2,67,75.4,60,411564,117654,Sin riesgo
+68549,Santander,Pinchote,No,Rural,6,6013,23.8,64.7,51.9,69.7,12685,3582,Sin riesgo
+68572,Santander,Puente Nacional,No,Intermedio,6,15257,26.4,57.4,69.6,61.8,31795,10691,Bajo
+68573,Santander,Puerto Parra,No,Rural,6,8892,36.1,53.1,64.1,66.6,23340,6034,Bajo
+68575,Santander,Puerto Wilches,No,Rural,6,36099,40.3,63.2,62.8,65,79987,15582,Medio
+68615,Santander,Rionegro,No,Rural disperso,6,27251,37.8,56.5,70.9,69.6,48845,7782,Alto
+68655,Santander,Sabana de Torres,No,Rural,6,37531,36.6,69.5,75.5,63.4,84501,19196,Sin riesgo
+68669,Santander,San Andrés,No,Rural,6,8900,42.4,54.1,61.9,52.5,19799,1518,Bajo
+68673,Santander,San Benito,No,Rural,6,3015,49.8,37.4,51.3,59.6,9365,753,Inviable sanitariamente
+68679,Santander,San Gil,No,Ciudades y aglomeraciones,5,67893,13.7,65,77.9,59.2,102751,30250,Sin riesgo
+68682,Santander,San Joaquín,No,Rural,6,2525,41.4,64.1,58.7,49.7,7806,535,Bajo
+68684,Santander,San José de Miranda,No,Rural,6,4519,47.6,53.8,55.5,57.8,14171,1095,Medio
+68686,Santander,San Miguel,No,Rural disperso,6,2665,33.6,58.7,59.5,36.8,10379,447,Sin riesgo
+68689,Santander,San Vicente de Chucurí,No,Rural,6,35766,34.9,60.4,62.6,50.1,60579,13257,Medio
+68705,Santander,Santa Bárbara,No,Rural disperso,6,2624,53.8,59.6,69.5,48.8,9461,507,Sin riesgo
+68720,Santander,Santa Helena del Opón,No,Rural disperso,6,3472,47.9,51.4,63.3,47.5,13616,904,Alto
+68745,Santander,Simacota,No,Rural disperso,6,11483,44.5,58.6,55,59.4,24042,4099,Sin riesgo
+68755,Santander,Socorro,No,Intermedio,6,36336,15.1,61.9,71.5,56.4,53878,16813,Sin riesgo
+68770,Santander,Suaita,No,Rural disperso,6,10286,37.8,61,69.6,51.3,23139,2378,Medio
+68773,Santander,Sucre,No,Rural disperso,6,7377,47.1,51.9,56.4,58.6,16374,864,Alto
+68780,Santander,Suratá,No,Rural disperso,6,4451,44.2,59.3,66.1,47.9,7833,581,Bajo
+68820,Santander,Tona,No,Rural disperso,6,8362,45.8,63.7,70.7,60.9,15576,2743,Alto
+68855,Santander,Valle de San José,No,Intermedio,6,7004,36.6,63.5,61,63.4,13424,1432,Medio
+68861,Santander,Vélez,No,Intermedio,6,26750,32.3,50.9,60.5,56.7,34397,6364,Bajo
+68867,Santander,Vetas,No,Rural,6,2162,31.9,40.7,49.1,55.2,6083,457,Medio
+68872,Santander,Villanueva,No,Intermedio,6,8989,27.5,40.2,59,61.5,21043,2104,Alto
+68895,Santander,Zapatoca,No,Rural,6,10231,26.9,34,66.6,50,21456,4097,Medio
+70001,Sucre,Sincelejo,No,Ciudades y aglomeraciones,2,319888,30.4,64.4,73.4,54.1,917013,173380,Sin riesgo
+70110,Sucre,Buenavista,No,Intermedio,6,11927,49.1,58.2,63.8,59.1,39784,2486,Bajo
+70124,Sucre,Caimito,No,Rural disperso,6,17498,58.7,28.7,53,39.5,33288,3228,Medio
+70204,Sucre,Colosó,Si,Intermedio,6,10048,59.6,45,56.5,51.1,41772,2085,Alto
+70215,Sucre,Corozal,No,Intermedio,6,76816,34.5,54.1,71.7,44.6,199210,22356,Sin riesgo
+70221,Sucre,Coveñas,No,Intermedio,4,21748,45,64.3,75.6,69.8,128754,92941,Medio
+70230,Sucre,Chalán,Si,Intermedio,6,4847,73.9,32.5,55.3,39.8,24513,1114,Alto
+70233,Sucre,El Roble,No,Intermedio,6,10586,64.3,26.6,65.8,53.5,34558,2155,Medio
+70235,Sucre,Galeras,No,Intermedio,6,25175,46.1,30.1,61.6,51.4,47716,2329,Sin riesgo
+70265,Sucre,Guaranda,No,Intermedio,6,19509,66.1,52.8,58.1,64,90089,4934,Medio
+70400,Sucre,La Unión,No,Intermedio,6,13950,55.8,51,61.7,58.2,33402,2815,Medio
+70418,Sucre,Los Palmitos,Si,Intermedio,6,25570,41.6,26.8,66,53.1,56998,4354,Medio
+70429,Sucre,Majagual,No,Rural disperso,6,40125,64.4,30.6,61.4,50.7,89376,5499,Medio
+70473,Sucre,Morroa,Si,Intermedio,6,17030,42.8,33.1,57.4,53.8,42220,2379,Medio
+70508,Sucre,Ovejas,Si,Intermedio,6,24462,51.5,37.7,71.6,55.4,70936,6590,Bajo
+70523,Sucre,Palmito,Si,Intermedio,6,16081,65.1,51.6,57,43.8,41881,3705,Medio
+70670,Sucre,Sampués,No,Intermedio,6,53083,56.9,47.5,62.1,56.8,101544,6977,Bajo
+70678,Sucre,San Benito Abad,No,Rural disperso,6,31892,63,36.1,62.2,47.8,51805,4072,Sin riesgo
+70702,Sucre,San Juan de Betulia,No,Intermedio,6,14694,44.8,28.7,64.1,51.7,37548,2501,Alto
+70708,Sucre,San Marcos,No,Intermedio,6,64076,59.1,53.2,64.6,62,174851,17671,Bajo
+70713,Sucre,San Onofre,Si,Intermedio,6,52983,69,28.8,61.5,45.3,126271,8212,Sin riesgo
+70717,Sucre,San Pedro,No,Intermedio,6,20760,47.1,44.4,64.2,53,47190,3088,Bajo
+70742,Sucre,San Luis de Sincé,No,Intermedio,6,32683,51.1,48.2,66.9,54.2,109838,6499,Bajo
+70771,Sucre,Sucre,No,Rural disperso,6,33442,63.4,31.8,49.9,45.9,53370,1909,Medio
+70820,Sucre,Santiago de Tolú,No,Intermedio,6,37512,42.7,47.7,71.6,53.5,87866,22280,Medio
+70823,Sucre,San José de Toluviejo,Si,Rural,6,23190,45.8,37.6,72.9,53.2,61413,7266,Alto
+73001,Tolima,Ibagué,No,Ciudades y aglomeraciones,1,552035,14.8,64.9,79.4,52.4,1305626,322443,Bajo
+73024,Tolima,Alpujarra,No,Rural disperso,6,4807,30.9,53.5,66.1,49.9,14878,1430,Alto
+73026,Tolima,Alvarado,No,Rural,6,8855,38.8,63.1,61.1,53.2,26916,5992,Alto
+73030,Tolima,Ambalema,No,Rural,6,6761,32.9,62.8,57.2,52.6,15230,2741,Medio
+73043,Tolima,Anzoátegui,No,Rural disperso,6,10590,55.8,48.5,62.4,49.4,30096,1706,Sin riesgo
+73055,Tolima,Armero,No,Rural,6,12831,27.3,48,60.3,48.3,28388,6701,Sin riesgo
+73067,Tolima,Ataco,Si,Rural disperso,6,20279,64,49.8,71.8,48,48567,4632,Alto
+73124,Tolima,Cajamarca,No,Rural,6,19013,36.2,49.7,67.7,44.9,36080,4965,Alto
+73148,Tolima,Carmen de Apicalá,No,Intermedio,6,10895,20.7,74,74.1,64,30135,11718,Bajo
+73152,Tolima,Casabianca,No,Rural disperso,6,6590,43.8,55.4,62.2,54.5,18491,1692,Alto
+73168,Tolima,Chaparral,Si,Intermedio,6,52842,39.7,37.2,67.9,58,98218,12306,Bajo
+73200,Tolima,Coello,No,Rural disperso,6,8536,35.8,54.9,56.3,54.8,20135,5932,Alto
+73217,Tolima,Coyaima,No,Rural disperso,6,23625,62.1,57.5,62.6,51,58166,3820,Alto
+73226,Tolima,Cunday,No,Rural disperso,6,9022,40.8,34.7,64.2,43,16884,946,Bajo
+73236,Tolima,Dolores,No,Rural,6,8594,32.8,33.9,71.9,49,20486,1600,Alto
+73268,Tolima,Espinal,No,Intermedio,3,71777,19.2,71.2,76.9,65,151755,49045,Sin riesgo
+73270,Tolima,Falan,No,Rural disperso,6,7948,39.3,60.6,64.7,44,18904,1337,Alto
+73275,Tolima,Flandes,No,Intermedio,5,29056,17.4,64.7,64,54.3,38977,14791,Bajo
+73283,Tolima,Fresno,No,Intermedio,6,31821,33.6,49.7,71.3,50.4,56713,7251,Alto
+73319,Tolima,Guamo,No,Intermedio,6,33796,32.2,63.6,62.1,62.8,69246,16849,Medio
+73347,Tolima,Herveo,No,Rural,6,7598,54,54.5,61.1,41.1,18839,3033,Medio
+73349,Tolima,Honda,No,Ciudades y aglomeraciones,6,24953,25.8,50.4,64.8,45.4,38508,10038,Sin riesgo
+73352,Tolima,Icononzo,No,Intermedio,6,12415,33.7,61.5,67.9,45.7,22590,2525,Medio
+73408,Tolima,Lérida,No,Intermedio,6,18514,28.1,69.8,66.2,56.1,34805,7446,Medio
+73411,Tolima,Líbano,No,Intermedio,6,37508,33.4,58.6,69.9,47.9,67609,9165,Sin riesgo
+73443,Tolima,San Sebastián de Mariquita,No,Intermedio,6,40114,27.1,57.8,69,55.4,65326,15515,Medio
+73449,Tolima,Melgar,No,Intermedio,4,39096,19.7,71.4,77.7,67,106646,41965,Sin riesgo
+73461,Tolima,Murillo,No,Rural,6,4251,50.4,66.1,54.1,57.4,9650,1223,Bajo
+73483,Tolima,Natagaima,No,Rural,6,15717,42.1,35.1,72.7,53.2,41143,3330,Alto
+73504,Tolima,Ortega,No,Rural disperso,6,36303,51.3,59.9,57.4,48.5,69379,4587,Bajo
+73520,Tolima,Palocabildo,No,Intermedio,6,10120,45.5,50.9,72.1,54.6,23523,1649,Sin riesgo
+73547,Tolima,Piedras,No,Rural,6,7393,27.2,61.4,58.4,63.1,24295,4014,Medio
+73555,Tolima,Planadas,Si,Rural disperso,6,27075,55.4,57.1,73.7,55.2,62350,6105,Medio
+73563,Tolima,Prado,No,Rural,6,8623,36.6,55.3,61.4,52.5,21443,3827,Sin riesgo
+73585,Tolima,Purificación,No,Intermedio,6,24074,32.6,44.1,65.8,64.5,85617,11328,Sin riesgo
+73616,Tolima,Rioblanco,Si,Rural disperso,6,23853,60.5,43.2,64.5,59.1,51848,3668,Sin riesgo
+73622,Tolima,Roncesvalles,No,Rural disperso,6,5609,42,58.9,62.4,58,16126,1201,Alto
+73624,Tolima,Rovira,No,Rural,6,22305,47,53.6,69.4,57.5,53833,4035,Bajo
+73671,Tolima,Saldaña,No,Intermedio,6,14768,36.3,66.4,60.4,46.4,36751,8115,Bajo
+73675,Tolima,San Antonio,No,Rural,6,13284,53.7,56,72.1,54.7,35874,1532,Sin riesgo
+73678,Tolima,San Luis,No,Rural disperso,6,13979,39.4,57.5,66.2,44.3,32643,4008,Sin riesgo
+73686,Tolima,Santa Isabel,No,Rural,6,5933,50.9,57.7,61.3,52,14078,1284,Sin riesgo
+73770,Tolima,Suárez,No,Rural,6,3916,34.3,58.9,70.8,53.1,14727,2665,Alto
+73854,Tolima,Valle de San Juan,No,Rural,6,5503,40.4,52.5,65.4,51,21022,1213,Medio
+73861,Tolima,Venadillo,No,Rural,6,13031,36.3,60.5,60.2,54.5,31314,5937,Medio
+73870,Tolima,Villahermosa,No,Rural,6,9556,51.3,51.4,60.9,64.1,12061,1124,Sin riesgo
+73873,Tolima,Villarrica,No,Rural,6,5280,38.4,45.6,72.6,38.5,15920,858,Alto
+76001,Valle del Cauca,Cali,No,Ciudades y aglomeraciones,ESP,2280171,11.9,83,63.1,58.3,5753628,2496186,Sin riesgo
+76020,Valle del Cauca,Alcalá,No,Intermedio,6,14381,31.9,65,52.8,44.1,26900,5251,Bajo
+76036,Valle del Cauca,Andalucía,No,Intermedio,6,24590,15.3,54,54.1,54.9,32646,9583,Sin riesgo
+76041,Valle del Cauca,Ansermanuevo,No,Intermedio,6,17894,31.3,66.6,53.8,52.4,33269,4916,Medio
+76054,Valle del Cauca,Argelia,No,Intermedio,6,5543,36.2,56.3,59,48.6,15897,1167,Medio
+76100,Valle del Cauca,Bolívar,No,Rural,6,16071,29.7,60,57.8,47.9,28007,3252,Medio
+76109,Valle del Cauca,Buenaventura,Si,Ciudades y aglomeraciones,2,328686,41,63,46,46.6,842927,164880,Bajo
+76111,Valle del Cauca,Guadalajara de Buga,No,Ciudades y aglomeraciones,2,132138,12.3,63.1,57.8,53.3,310353,88586,Bajo
+76113,Valle del Cauca,Bugalagrande,No,Intermedio,5,25391,25.8,61.3,55.9,61.8,47602,20945,Bajo
+76122,Valle del Cauca,Caicedonia,No,Intermedio,6,30115,24.6,52.5,58.4,40.5,51617,8000,Bajo
+76126,Valle del Cauca,Calima,No,Rural,6,19194,25.7,53.4,62.6,50.6,40341,10703,Medio
+76130,Valle del Cauca,Candelaria,No,Ciudades y aglomeraciones,2,110619,15.5,73,74,63.3,166874,85403,Bajo
+76147,Valle del Cauca,Cartago,No,Ciudades y aglomeraciones,2,142792,16.6,46.5,57.7,57.4,335182,79028,Sin riesgo
+76233,Valle del Cauca,Dagua,No,Rural,6,57738,28.4,50.2,53.4,61.5,79694,17865,Medio
+76243,Valle del Cauca,El Águila,No,Rural,6,9210,43.5,61.6,50,41.9,23034,1789,Alto
+76246,Valle del Cauca,El Cairo,No,Rural,6,7034,35.8,61.9,54.4,53.6,15994,1178,Medio
+76248,Valle del Cauca,El Cerrito,No,Intermedio,5,56819,15.2,68.8,67.2,69.4,75004,36624,Sin riesgo
+76250,Valle del Cauca,El Dovio,No,Rural,6,9256,37.2,59.9,70.8,48.1,26454,2842,Medio
+76275,Valle del Cauca,Florida,Si,Ciudades y aglomeraciones,6,57543,18.9,58.3,61.6,57.7,76415,16032,Bajo
+76306,Valle del Cauca,Ginebra,No,Intermedio,6,24240,14.7,56.2,57.2,57.2,28252,9289,Medio
+76318,Valle del Cauca,Guacarí,No,Intermedio,6,34561,16,74.8,62.5,66.7,53078,17990,Bajo
+76364,Valle del Cauca,Jamundí,No,Ciudades y aglomeraciones,2,189878,14.9,72.9,64.7,53.7,349880,123316,Bajo
+76377,Valle del Cauca,La Cumbre,No,Rural,6,18290,25.3,45.7,55.9,61.2,26697,5480,Medio
+76400,Valle del Cauca,La Unión,No,Intermedio,6,34777,22.5,59.2,63,54.8,60426,12317,Bajo
+76403,Valle del Cauca,La Victoria,No,Rural,6,12681,22.9,71.7,58.2,56.6,25282,5699,Bajo
+76497,Valle del Cauca,Obando,No,Intermedio,6,12572,31.2,70,48.6,50.6,21727,4650,Medio
+76520,Valle del Cauca,Palmira,No,Ciudades y aglomeraciones,1,378446,11.5,81.8,61,63.9,891311,326527,Sin riesgo
+76563,Valle del Cauca,Pradera,Si,Ciudades y aglomeraciones,6,49776,24.8,44.7,57.7,43.4,87920,17327,Sin riesgo
+76606,Valle del Cauca,Restrepo,No,Intermedio,6,15926,20.7,62.5,66,47.7,32317,5973,Medio
+76616,Valle del Cauca,Riofrío,No,Intermedio,6,16128,23.2,60.1,61.9,58.2,34605,7906,Medio
+76622,Valle del Cauca,Roldanillo,No,Intermedio,6,38443,16.5,58.5,61.9,60.4,58223,12843,Bajo
+76670,Valle del Cauca,San Pedro,No,Intermedio,6,17270,18,68.5,55.9,59,29916,9337,Bajo
+76736,Valle del Cauca,Sevilla,No,Intermedio,6,43923,27.4,51,57.9,50.6,70793,9077,Bajo
+76823,Valle del Cauca,Toro,No,Intermedio,6,14973,32.1,65,50.2,51.2,29746,3589,Bajo
+76828,Valle del Cauca,Trujillo,No,Intermedio,6,19948,34.9,53.6,54.8,60,40199,4100,Medio
+76834,Valle del Cauca,Tuluá,No,Ciudades y aglomeraciones,2,224250,13.7,69,54.4,60.8,475104,107351,Bajo
+76845,Valle del Cauca,Ulloa,No,Intermedio,6,5636,24.2,62.6,49.1,53.9,9960,1516,Medio
+76863,Valle del Cauca,Versalles,No,Rural,6,7457,30.6,59,57.5,48.9,18568,1533,Medio
+76869,Valle del Cauca,Vijes,No,Ciudades y aglomeraciones,6,13893,19,57.1,58.3,53.7,18786,3218,Medio
+76890,Valle del Cauca,Yotoco,No,Intermedio,6,16743,20.8,66,62.4,72.1,47692,15180,Medio
+76892,Valle del Cauca,Yumbo,No,Ciudades y aglomeraciones,1,114676,15.6,87.2,77.1,61.1,481719,283531,Bajo
+76895,Valle del Cauca,Zarzal,No,Intermedio,5,43760,17.2,71,60.3,60.9,80863,34630,Sin riesgo
+81001,Arauca,Arauca,No,Intermedio,4,90619,38.6,56.5,70.8,53.6,177891,31418,Bajo
+81065,Arauca,Arauquita,Si,Rural disperso,6,53319,49.2,59.8,54.2,68.3,122800,10291,Medio
+81220,Arauca,Cravo Norte,No,Rural disperso,6,4135,48.8,48.7,62.5,43.3,17370,866,Sin riesgo
+81300,Arauca,Fortul,Si,Rural,6,20073,48.3,61.2,63.6,63.1,54576,5130,Medio
+81591,Arauca,Puerto Rondón,No,Rural disperso,6,4673,45,49.7,58.7,47.9,14658,1205,Sin riesgo
+81736,Arauca,Saravena,Si,Intermedio,6,58996,39.4,57.1,67.1,76.3,153364,14469,Bajo
+81794,Arauca,Tame,Si,Intermedio,6,46068,41.9,58.1,78.7,64,141714,14786,Medio
+85001,Casanare,Yopal,No,Ciudades y aglomeraciones,1,192468,22.9,70,76.4,59.7,567204,175327,Sin riesgo
+85010,Casanare,Aguazul,No,Intermedio,4,39218,27,64.5,69,59.1,135322,46057,Sin riesgo
+85015,Casanare,Chámeza,No,Rural disperso,6,2691,36,43.3,57.6,39.7,10591,640,Sin riesgo
+85125,Casanare,Hato Corozal,No,Rural disperso,6,13104,56.1,47.7,64.9,50.3,33789,3233,Sin riesgo
+85136,Casanare,La Salina,No,Rural disperso,6,1518,48.1,64.3,55.1,68.8,10537,564,Sin riesgo
+85139,Casanare,Maní,No,Rural disperso,6,19474,30.3,54.7,70.1,52.5,40812,13607,Bajo
+85162,Casanare,Monterrey,No,Rural,6,18836,27.5,59.7,64.4,58.3,60089,34070,Sin riesgo
+85225,Casanare,Nunchía,No,Rural disperso,6,9365,56.4,52.8,59.7,56.7,29253,4186,Sin riesgo
+85230,Casanare,Orocué,No,Rural disperso,6,14229,45.8,54.7,51.8,63.8,84842,16960,Sin riesgo
+85250,Casanare,Paz de Ariporo,No,Rural,6,38468,37.8,58.9,69.4,66,78414,15305,Sin riesgo
+85263,Casanare,Pore,No,Rural,6,13407,45.2,57.7,63.5,65.3,48897,11367,Sin riesgo
+85279,Casanare,Recetor,No,Rural disperso,6,1728,39.3,54.4,59,54.4,15163,732,Bajo
+85300,Casanare,Sabanalarga,No,Rural,6,3836,34.2,68.9,54.3,61.5,27112,11370,Sin riesgo
+85315,Casanare,Sácama,No,Rural disperso,6,2125,32.5,51.2,52.4,62.2,9866,625,Sin riesgo
+85325,Casanare,San Luis de Palenque,No,Rural disperso,6,8976,37,60.9,63.2,61.5,32307,4570,Bajo
+85400,Casanare,Támara,No,Rural disperso,6,7293,55,54.7,68.8,49.6,19355,1033,Bajo
+85410,Casanare,Tauramena,No,Rural,5,25904,27.2,66.6,69.5,62.2,150046,41287,Bajo
+85430,Casanare,Trinidad,No,Rural disperso,6,14036,38.7,56.6,66.3,59.4,29879,5298,Medio
+85440,Casanare,Villanueva,No,Intermedio,5,40889,24.6,57.3,73.3,57.2,81465,36647,Sin riesgo
+86001,Putumayo,Mocoa,Si,Intermedio,6,65766,24.8,46.8,65.3,60.9,100615,18551,Sin riesgo
+86219,Putumayo,Colón,No,Intermedio,6,5762,22.6,22.9,51.8,52.4,13377,742,Bajo
+86320,Putumayo,Orito,Si,Rural,6,38938,39.8,48.7,63.6,57.7,83668,7655,Medio
+86568,Putumayo,Puerto Asís,Si,Ciudades y aglomeraciones,6,71540,44.1,49.9,64,49.1,129907,19372,Medio
+86569,Putumayo,Puerto Caicedo,Si,Rural,6,17329,38.9,42.5,57.3,58.1,67857,2306,Sin riesgo
+86571,Putumayo,Puerto Guzmán,Si,Rural disperso,6,41134,62.2,51.3,40.5,59.6,60792,2404,Medio
+86573,Putumayo,Puerto Leguízamo,Si,Rural disperso,6,36170,53.6,48.9,43.7,41,42914,3019,Sin riesgo
+86749,Putumayo,Sibundoy,No,Intermedio,6,16037,23,52,66.8,51.5,36049,2122,Medio
+86755,Putumayo,San Francisco,No,Rural,6,5670,23.5,55.1,52.7,53.6,24591,1622,Medio
+86757,Putumayo,San Miguel,Si,Rural,6,19566,48.5,43.3,63.5,59.3,71666,4221,Sin riesgo
+86760,Putumayo,Santiago,No,Rural,6,7308,37.2,59,66.7,72.3,26599,2345,Medio
+86865,Putumayo,Valle del Guamuez,Si,Rural,6,34604,41,45.8,75,64.6,119847,7544,Bajo
+86885,Putumayo,Villagarzón,Si,Rural,6,25576,37.1,38.8,68,53.3,59405,10298,Sin riesgo
+88564,"Archipiélago de San Andrés, Providencia y Santa Catalina",Providencia,No,Intermedio,5,6285,13.7,48.4,62.1,55.2,81988,7685,Sin riesgo
+91001,Amazonas,Leticia,No,Rural,5,53059,48.4,33.8,62.5,50.2,76352,21015,Sin riesgo
+91540,Amazonas,Puerto Nariño,No,Rural disperso,6,11184,70.4,49.1,45.9,37.7,22848,1170,Bajo
+94001,Guainía,Inírida,No,Rural,6,38710,67.2,35.4,63.3,53.2,75006,9630,Medio
+94343,Guainía,Barrancominas,No,Rural disperso,6,11359,86.5,28.2,55.9,40.5,24422,937,
+95001,Guaviare,San José del Guaviare,Si,Rural,6,54315,42.1,58.2,63.2,62.8,105619,15604,Sin riesgo
+95015,Guaviare,Calamar,Si,Rural disperso,6,9862,58,62.5,56.7,57,37246,2628,Medio
+95025,Guaviare,El Retorno,Si,Rural disperso,6,13324,51.5,48.8,42.3,47.8,35265,3107,Bajo
+95200,Guaviare,Miraflores,Si,Rural disperso,6,7049,66.7,35.9,27.8,40.9,27727,1624,Medio
+97001,Vaupés,Mitú,No,Rural disperso,6,31810,74.8,49,46.1,48.9,60422,4809,
+97161,Vaupés,Carurú,No,Rural disperso,6,3025,81.1,44.6,50,44,15352,903,
+97666,Vaupés,Taraira,No,Rural disperso,6,2831,85.6,37,30.7,47.3,24499,1280,
+99001,Vichada,Puerto Carreño,No,Rural disperso,6,23959,55.7,64.4,82.7,51,68447,13133,Sin riesgo
+99524,Vichada,La Primavera,No,Rural disperso,6,10603,63.2,52.9,69.6,46.3,28573,3253,Sin riesgo
+99624,Vichada,Santa Rosalía,No,Rural disperso,6,4170,56.8,49.6,68.2,41.8,22604,1467,Medio
+99773,Vichada,Cumaribo,No,Rural disperso,4,104385,91.4,24.7,45.3,45.8,121799,7402,Medio
