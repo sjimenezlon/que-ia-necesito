@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 
 /* ══════════════════════════════════════════════════════════════════
-   Datos — herramientas de IA asiáticas, verificadas a noviembre 2026.
+   Datos — herramientas de IA asiáticas, verificadas al 1 de diciembre de 2026.
    Precios y versiones cambian rápido: siempre confirmar en el sitio oficial.
    ══════════════════════════════════════════════════════════════════ */
 
@@ -20,6 +20,45 @@ const METRICS = [
 
 const LATEST_RELEASES = [
   {
+    date: '1 dic 2026',
+    name: 'Step 5',
+    company: 'StepFun · China',
+    icon: Brain,
+    color: 'text-accent',
+    bg: 'bg-accent/8',
+    tag: 'Solo API · sin pesos',
+    title: 'StepFun saca la versión final de Step 5 y casi alcanza a Qwen4-Max por menos dinero',
+    body: 'StepFun publicó entre el 30 de noviembre y el 1 de diciembre la versión final de Step 5, sucesor de la vista previa del 20 de septiembre: 600.000 millones de parámetros, 27.000 millones activos y un millón de tokens de contexto. Cuesta 1 dólar por millón de tokens de entrada y 2,70 de salida, lo mismo que la vista previa, y está en la plataforma de StepFun, Alibaba Bailian, Tencent TokenHub, OpenRouter, Qoder y TRAE. Artificial Analysis le da 40 puntos en su índice de inteligencia (la vista previa tenía 29), puesto 57 de 97, a 107 tokens por segundo. StepFun dice que gasta 36 % menos por tarea; esa cifra es suya. Lo que no está: pesos —en Hugging Face solo sigue la vista previa— y documentación oficial accesible al cierre.',
+    use: 'Para agentes y tareas largas de texto cuando el precio manda: queda tres puntos por debajo de Qwen4-Max en la misma medición y la salida cuesta 40 % menos. Cautela: es un modelo cerrado de un laboratorio pequeño; pruébalo por OpenRouter con datos de prueba antes de montarle un flujo.',
+    url: 'https://artificialanalysis.ai/models/step-5',
+  },
+  {
+    date: '30 nov 2026',
+    name: 'Control de exportación de robots',
+    company: 'Ministerio de Comercio · China',
+    icon: Landmark,
+    color: 'text-warm',
+    bg: 'bg-warm/8',
+    tag: 'Regulación · rige el 29-dic',
+    title: 'China exigirá licencia para exportar robots con patas y el software que los entrena',
+    body: 'El Ministerio de Comercio y la Aduana de China publicaron el 30 de noviembre el Anuncio n.º 63 de 2026, que rige desde el 29 de diciembre. Exportar robots con patas necesitará licencia si cumplen al menos una condición: pesar 80 kilos o más con batería, operar a más de 55 °C o a menos de −30 °C, llevar radio o comunicación satelital, o superar los 20 km/h. También entran las articulaciones de alto par, el sistema operativo del robot, la simulación y los «sistemas de adquisición de datos y entrenamiento de modelos», además de tecnologías como la mano diestra y la navegación en enjambre. La investigación básica queda excluida. Según CNBC, la acción de Unitree cayó más de 8 %; su R1, de menos de 30 kilos, queda fuera. El texto oficial se leyó por la transcripción de IT之家, no en el sitio del ministerio.',
+    use: 'Para universidades y empresas que planean comprar humanoides o cuadrúpedos chinos en 2027: pregunta al proveedor si el modelo cae en la lista y cuánto tarda la licencia. Es el espejo de la regla de chips de Estados Unidos: China también cierra lo que domina. Cautela: no se sabe si alcanza a los pesos de los modelos de acción ni con qué criterio se darán las licencias.',
+    url: 'https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html',
+  },
+  {
+    date: '28 nov 2026',
+    name: 'Xing4.1-Preview',
+    company: 'China Telecom · China',
+    icon: Server,
+    color: 'text-primary',
+    bg: 'bg-primary/8',
+    tag: 'Pesos · Apache 2.0 · chips Ascend',
+    title: 'China Telecom abre un modelo de 285.000 millones entrenado solo con chips de Huawei',
+    body: 'China Telecom anunció el 28 de noviembre Xing4.1-Preview, un modelo para programación y agentes de larga duración cuyos pesos están en Hugging Face desde el 25. La ficha declara 285.000 millones de parámetros, 17.000 millones activos, un millón de tokens de contexto y licencia Apache 2.0. El dato que importa es dónde se entrenó: 8.192 chips Ascend 910C de Huawei con MindSpore, sin Nvidia; hay pesos convertidos a PyTorch y un informe técnico en arXiv. Según QbitAI, la tabla SuperCLUE de noviembre lo pone tercero en agentes y en código. Lo que no está: precio de API y verificación de las cifras de eficiencia, que son de la empresa.',
+    use: 'Para laboratorios que quieran autohospedar un modelo de código con licencia limpia, y para entender hacia dónde va China tras la regla de chips: ya hay modelos grandes hechos de punta a punta con hardware nacional. Cautela: es una vista previa de un operador estatal de telecomunicaciones; no le confíes datos reservados por API.',
+    url: 'https://huggingface.co/XingChen-AGI/Xing4.1-Preview',
+  },
+  {
     date: '26 nov 2026',
     name: 'Regla de chips de EE. UU.',
     company: 'Departamento de Comercio · EE. UU.',
@@ -28,7 +67,7 @@ const LATEST_RELEASES = [
     bg: 'bg-warm/8',
     tag: 'Regulación · primeros efectos',
     title: 'La regla de chips ya frena servidores hacia el Sudeste Asiático y retrasa modelos chinos',
-    body: 'La regla provisional que la Oficina de Industria y Seguridad (BIS) publicó el 16 de noviembre exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil. Esta semana se vieron los primeros efectos. CNBC contó el 25 que revendedores ofrecen miles de GPU que iban a centros de datos con clientes chinos. Según el Financial Times, citado por The Decoder el 26, Nvidia pidió a Dell y Supermicro detener envíos de servidores a los cuatro países asiáticos. Y según Reuters, citado por medios especializados, Z.ai aplazaría GLM-5.5 y Moonshot estiraría su calendario; ninguna de las dos empresas lo confirmó.',
+    body: 'La regla provisional que la Oficina de Industria y Seguridad (BIS) publicó el 16 de noviembre exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil. Esta semana se vieron los primeros efectos. CNBC contó el 25 que revendedores ofrecen miles de GPU que iban a centros de datos con clientes chinos. Según el Financial Times, citado por The Decoder el 26, Nvidia pidió a Dell y Supermicro detener envíos de servidores a los cuatro países asiáticos. Y según Reuters, citado por medios especializados, Z.ai aplazaría GLM-5.5 y Moonshot estiraría su calendario; al 1 de diciembre ninguna de las dos empresas lo ha confirmado. La regla ya figura en el Registro Federal, en vigor desde el 19 de noviembre. Los mercados ya lo leyeron: el índice chino de semiconductores CSI subió 17,6 % el 27 de noviembre, su mayor alza diaria, según datos de Wind citados por CNBC. La regla recibe comentarios hasta mediados de enero de 2027 y da 90 días, hasta el 17 de febrero, a los centros de datos que ya operan.',
     use: 'Para Colombia no cambia el acceso a los modelos que ya existen. Lo que cambia es el ritmo: los próximos modelos chinos grandes pueden tardar más. Quien planee cómputo en Brasil debe preguntar a su proveedor si necesita licencia. Cautela: los retrasos son estimaciones de fuentes anónimas, no anuncios.',
     url: 'https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html',
   },
@@ -80,7 +119,7 @@ const LATEST_RELEASES = [
     bg: 'bg-primary/8',
     tag: 'Pesos · licencia Tencent Hy',
     title: 'Tencent libera Hy4 Flash y, por fin, los pesos completos de Hy4',
-    body: 'El 17 de noviembre Tencent publicó en Hugging Face Hy4 Flash: 220.000 millones de parámetros (64.000 millones son una tabla de memoria que Tencent llama «Engram»), 12.000 millones activos, un millón de tokens de contexto y entrada multimodal. En TokenHub cuesta 0,5 yuanes por millón de tokens de entrada y 2 de salida, unos 0,07 y 0,28 dólares, con 50 % de descuento hasta el 30 de noviembre. Al día siguiente aparecieron también los pesos de Hy4 completo (770.000 millones, 49.000 millones activos), que el 4 de noviembre solo estaban prometidos. La licencia Tencent Hy se parece a Apache, pero exige un acuerdo aparte a quien venda el modelo como servicio y facture más de 50 millones de dólares, o pase de 100 millones de usuarios al mes. Lo que no está: evaluaciones independientes; las cifras de costo (1/20 de Hy4 por tarea) son de Tencent.',
+    body: 'El 17 de noviembre Tencent publicó en Hugging Face Hy4 Flash: 220.000 millones de parámetros (64.000 millones son una tabla de memoria que Tencent llama «Engram»), 12.000 millones activos, un millón de tokens de contexto y entrada multimodal. En TokenHub cuesta 0,5 yuanes por millón de tokens de entrada y 2 de salida, unos 0,07 y 0,28 dólares; el descuento de lanzamiento del 50 % venció el 30 de noviembre y Tencent no lo extendió, así que desde el 1 de diciembre rige ese precio de lista. Al día siguiente aparecieron también los pesos de Hy4 completo (770.000 millones, 49.000 millones activos), que el 4 de noviembre solo estaban prometidos. La licencia Tencent Hy se parece a Apache, pero exige un acuerdo aparte a quien venda el modelo como servicio y facture más de 50 millones de dólares, o pase de 100 millones de usuarios al mes. Lo que no está: evaluaciones independientes; las cifras de costo (1/20 de Hy4 por tarea) son de Tencent.',
     use: 'Para procesar documentos, resumir y preparar borradores de presentaciones casi gratis, o para autohospedar en un solo servidor con mucha memoria. Cautela: terceros lo ven flojo en tareas largas de programación (19,2 en Terminal-Bench 4.0 frente a 44,4 de Hy4) y la licencia no es de código abierto aprobado por la OSI.',
     url: 'https://huggingface.co/tencent/Hy4-flash',
   },
@@ -93,35 +132,9 @@ const LATEST_RELEASES = [
     bg: 'bg-accent/8',
     tag: 'Solo API · sin pesos',
     title: 'Alibaba estrena Qwen4 con su modelo más grande, y esta vez cerrado',
-    body: 'Tras un adelanto el 6 de noviembre y una vista previa el 11, Alibaba lanzó el 16 Qwen4-Max: mezcla de expertos de 2,4 billones de parámetros (71.000 millones activos), un millón de tokens de contexto y visión de origen. Solo se usa por API en Model Studio y en la app Qwen, QwenWork y Qoder. En la región de Singapur cuesta 1,50 dólares por millón de tokens de entrada y 4,50 de salida (0,075 con caché), tarifa plana hasta el millón, con un millón de tokens gratis por 90 días. Alibaba dice que gasta 35 % menos tokens y 60 % menos por tarea que Qwen3.8-Max en su propia prueba, Work360. Lo que no está: informe técnico, evaluaciones independientes y pesos; los Qwen4 pequeños y abiertos se anuncian «pronto», sin fecha.',
-    use: 'Para analizar contratos, expedientes y documentos largos en español a precio bajo, desde una cuenta de Alibaba Cloud con tarjeta internacional. Cautela: rompe la tradición de pesos abiertos de Qwen, tus datos pasan por Alibaba Cloud (elige la región) y nadie ha replicado sus cifras.',
+    body: 'Tras un adelanto el 6 de noviembre y una vista previa el 11, Alibaba lanzó el 16 Qwen4-Max: mezcla de expertos de 2,4 billones de parámetros (71.000 millones activos), un millón de tokens de contexto y visión de origen. Solo se usa por API en Model Studio y en la app Qwen, QwenWork y Qoder. En la región de Singapur cuesta 1,50 dólares por millón de tokens de entrada y 4,50 de salida (0,075 con caché), tarifa plana hasta el millón, con un millón de tokens gratis por 90 días. Alibaba dice que gasta 35 % menos tokens y 60 % menos por tarea que Qwen3.8-Max en su propia prueba, Work360. Ya hay una medición independiente: Artificial Analysis lo ubica en 43 puntos de su índice de inteligencia, puesto 51 entre 97 modelos, justo en la mediana, y lo encuentra lento y muy verboso (unos 21 minutos por tarea frente a 12 de mediana). Lo que no está al 1 de diciembre: informe técnico y pesos; los Qwen4 pequeños y abiertos siguen anunciados «pronto», sin fecha.',
+    use: 'Para analizar contratos, expedientes y documentos largos en español a precio bajo, desde una cuenta de Alibaba Cloud con tarjeta internacional. Cautela: rompe la tradición de pesos abiertos de Qwen, tus datos pasan por Alibaba Cloud (elige la región) y la primera medición independiente lo deja en mitad de tabla, no en la punta.',
     url: 'https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max',
-  },
-  {
-    date: '16 nov 2026',
-    name: 'Seedance 2.5 4K',
-    company: 'ByteDance · China',
-    icon: Video,
-    color: 'text-warm',
-    bg: 'bg-warm/8',
-    tag: 'API abierta · ≈ USD 0,90/s',
-    title: 'ByteDance abre a cualquier desarrollador la API de video en 4K de Seedance',
-    body: 'Seedance 2.5 4K se presentó el 23 de octubre solo para clientes empresariales seleccionados. Desde el lunes 16 de noviembre su API está abierta en Volcano Engine, en China, y fuera de China en BytePlus ModelArk, con la marca Dreamina. Genera video 4K con color de 10 bits y un modo borrador: se prueba el plano en baja resolución y se paga el 4K solo cuando convence. El precio publicado es de unos 6,03 yuanes por segundo de video 4K, cerca de 0,90 dólares. Lo que no está: el precio en dólares en BytePlus y evaluaciones independientes.',
-    use: 'Para productoras y agencias que necesitan planos publicitarios en 4K: el borrador barato ahorra iteraciones. Cautela: un clip de 10 segundos en 4K ronda los 9 dólares, y siguen las dudas de derechos de imagen y de autor; no generes personas reales sin autorización.',
-    url: 'https://technode.com/2026/11/17/bytedance-opens-seedance-2-5s-4k-video-generation-api-to-developers/',
-  },
-  {
-    date: '4 nov 2026',
-    name: 'LongCat-2.5',
-    company: 'Meituan · China',
-    icon: Code2,
-    color: 'text-accent',
-    bg: 'bg-accent/8',
-    tag: 'Pesos MIT · 1,6 billones',
-    title: 'Meituan libera LongCat-2.5 con licencia MIT y ahora también ve',
-    body: 'Meituan anunció el 1 de noviembre LongCat-2.5 y publicó los pesos el 4 en Hugging Face, con licencia MIT y una variante comprimida W4A4. Es un modelo de mezcla de expertos de 1,6 billones de parámetros (unos 48.000 millones activos) que pasa a ser multimodal de origen y está pensado para agentes de largo aliento y programación visual. Su API cuesta, con precio promocional, 0,30 dólares por millón de tokens de entrada y 1,20 de salida.',
-    use: 'Para equipos que quieren un modelo de agentes de pesos abiertos sin condiciones de licencia. Cautela: autohospedarlo exige un servidor con muchas GPU; para probarlo, usa la API o OpenRouter con datos de prueba.',
-    url: 'https://huggingface.co/meituan-longcat/LongCat-2.5',
   },
   {
     date: '4 nov 2026',
@@ -130,24 +143,11 @@ const LATEST_RELEASES = [
     icon: Landmark,
     color: 'text-warm',
     bg: 'bg-warm/8',
-    tag: 'Beta en curso · público en diciembre',
+    tag: 'Beta 3 · público en diciembre',
     title: 'Apple Intelligence con Qwen ya corre en la beta de iOS 27.3 en China',
-    body: 'Apple lo confirmó en su sala de prensa de China: desde el 4 de noviembre, hora china, la beta para desarrolladores de iOS 27.3 trae Apple Intelligence con Qwen. Qwen atiende algunas peticiones de Siri, las herramientas de escritura (con la función Componer) y la inteligencia visual sobre fotos, PDF y presentaciones; el usuario entra con su cuenta Qwen o con Iniciar sesión con Apple. La beta incluye traducción en vivo, Genmoji, limpieza de fotos, resúmenes de correo y notificaciones y escribir a Siri. Funciona en iPhone 15 Pro, iPhone 16 o posteriores y iPhone Air, con Siri y el equipo en chino simplificado. La nueva Siri anunciada en la WWDC 2026 no está. El lanzamiento público es en diciembre con iOS 27.3, sin día fijado.',
+    body: 'Apple lo confirmó en su sala de prensa de China: desde el 4 de noviembre, hora china, la beta para desarrolladores de iOS 27.3 trae Apple Intelligence con Qwen. Qwen atiende algunas peticiones de Siri, las herramientas de escritura (con la función Componer) y la inteligencia visual sobre fotos, PDF y presentaciones; el usuario entra con su cuenta Qwen o con Iniciar sesión con Apple. La beta incluye traducción en vivo, Genmoji, limpieza de fotos, resúmenes de correo y notificaciones y escribir a Siri. Funciona en iPhone 15 Pro, iPhone 16 o posteriores y iPhone Air, con Siri y el equipo en chino simplificado. La nueva Siri anunciada en la WWDC 2026 no está. La tercera beta para desarrolladores salió el 30 de noviembre y la tercera beta pública el 1 de diciembre, según 9to5Mac. El lanzamiento público sigue anunciado para diciembre con iOS 27.3, sin día fijado.',
     use: 'Es la prueba de que un modelo chino puede ser el motor bajo una marca occidental. Para Latam no cambia nada en el teléfono, pero sí en el argumento: el mismo producto corre sobre modelos distintos según el regulador de cada país.',
     url: 'https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/',
-  },
-  {
-    date: '2 nov 2026',
-    name: 'Kimi K3.1 Pro',
-    company: 'Moonshot AI · China',
-    icon: Brain,
-    color: 'text-primary',
-    bg: 'bg-primary/8',
-    tag: 'Pesos · licencia tipo MIT',
-    title: 'Moonshot publica antes de lo prometido los pesos de K3.1 Pro: 2,8 billones',
-    body: 'Moonshot subió a Hugging Face los pesos de Kimi K3.1 Pro el 2 de noviembre, dos días antes de la fecha prometida. La ficha resuelve lo que faltaba en el anuncio del 23 de octubre: 2,8 billones de parámetros, 104.000 millones activos, un millón de tokens de contexto y entrada de texto e imagen. La licencia es propia, tipo MIT modificada: quien venda el modelo como servicio y facture más de 20 millones de dólares al año necesita un acuerdo aparte, y los productos muy grandes deben mostrar el nombre del modelo. La API sigue en 2 dólares por millón de tokens de entrada y 10 de salida (0,20 con acierto de caché); la variante Highspeed cuesta el doble.',
-    use: 'Para expedientes largos y agentes de código a bajo precio, por API con tarjeta internacional, o para laboratorios con cómputo propio. Cautela: Moonshot sigue bajo investigación del regulador chino y señalado por Anthropic y OpenAI; no le entregues datos personales ni reservados.',
-    url: 'https://huggingface.co/moonshotai/Kimi-K3.1-Pro',
   }
 ]
 
@@ -781,7 +781,7 @@ export default function HerramientasAsiaticas() {
         <div className="relative max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-secondary/8 text-secondary px-4 py-1.5 rounded-full text-sm font-semibold mb-8 border border-secondary/10 shadow-sm">
             <Globe2 className="w-3.5 h-3.5" />
-            Capítulo especial · actualizado 9 nov 2026
+            Capítulo especial · actualizado 1 dic 2026
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-text leading-[1.05] tracking-tight mb-6">
             IA <span className="text-gradient-primary">asiática</span>
@@ -792,7 +792,7 @@ export default function HerramientasAsiaticas() {
             Mientras Occidente discute, Asia despliega. China convirtió la IA en una guerra de{' '}
             <span className="text-text font-semibold">precios y código abierto</span>; Corea, Japón e India construyen{' '}
             <span className="text-text font-semibold">modelos soberanos</span> en su propia lengua. Una guía práctica
-            —en español, verificada al 26 de noviembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
+            —en español, verificada al 1 de diciembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2 mb-10 text-sm">
@@ -882,7 +882,7 @@ export default function HerramientasAsiaticas() {
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 bg-accent/8 text-accent px-3 py-1 rounded-full text-xs font-semibold mb-3 border border-accent/10">
                   <Zap className="w-3 h-3" />
-                  Radar de lanzamientos · corte 9 nov 2026
+                  Radar de lanzamientos · corte 1 dic 2026
                 </div>
                 <h2 className="text-2xl md:text-4xl font-bold text-text tracking-tight mb-2">
                   Lo nuevo que sí cambia el mapa
