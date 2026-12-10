@@ -7,18 +7,96 @@ import {
 } from 'lucide-react'
 
 /* ══════════════════════════════════════════════════════════════════
-   Datos — herramientas de IA asiáticas, verificadas al 1 de diciembre de 2026.
+   Datos — herramientas de IA asiáticas, verificadas al 10 de diciembre de 2026.
    Precios y versiones cambian rápido: siempre confirmar en el sitio oficial.
    ══════════════════════════════════════════════════════════════════ */
 
 const METRICS = [
-  { v: '2,8', l: 'billones de parámetros abiertos', s: 'Kimi K3.1 Pro · pesos el 2-nov · 104.000 millones activos' },
-  { v: 'USD 0,07', l: 'por millón de tokens de entrada, con pesos descargables', s: 'Hy4 Flash · Tencent · 17-nov · 12.000 millones activos' },
+  { v: '3 de 10', l: 'ataques de red simulados completados por un modelo abierto, uno más que Claude Mythos 5', s: 'Kimi K3.1 Pro · prueba del AISI británico · 8-dic' },
+  { v: 'USD 0,80', l: 'por millón de tokens de entrada en un modelo de 2,74 billones de parámetros', s: 'MiniMax M4 · 3-dic · pesos prometidos' },
   { v: '<1 en 100.000', l: 'llamadas en que Qwen3.8-Flash-Next intentó conectarse a Beijing, según Cohere', s: 'Prueba del 23-oct · publicada el 26-oct · Alibaba no ha respondido' },
   { v: '50 mil', l: 'chips chinos entrenaron un modelo', s: 'LongCat-2.0 · Meituan · MIT' },
 ]
 
 const LATEST_RELEASES = [
+  {
+    date: '8 dic 2026',
+    name: 'Kimi K3.1 Pro · prueba del AISI',
+    company: 'Moonshot AI · China',
+    icon: ShieldAlert,
+    color: 'text-warm',
+    bg: 'bg-warm/8',
+    tag: 'Ciberseguridad · evaluación independiente',
+    title: 'El Reino Unido confirma que un modelo abierto chino ataca redes como Claude Mythos 5',
+    body: 'El Instituto de Seguridad de IA del Reino Unido (AISI) publicó el 8 de diciembre que Kimi K3.1 Pro, cuyos pesos Moonshot liberó el 2 de noviembre, rinde como Claude Mythos 5 en sus nuevos campos de ciberataque simulado: completó de punta a punta el ataque de 23 pasos «Doing Life» en 3 de 10 intentos, contra 2 de 10 de Mythos 5. No rechazó ninguna tarea y se probó tal como se publicó, sin modificarlo; cada intento resuelto costó unos 42 dólares de API. Es, según el AISI, el primer modelo abierto que alcanza ese nivel, y la brecha entre lo abierto y lo cerrado quedó en unos cuatro meses y medio. Lo que no midió: desarrollo de exploits ni defensas activas; con 10 a 12 intentos por campo, las diferencias pequeñas no son concluyentes.',
+    use: 'Para equipos de seguridad de universidades, alcaldías y empresas: asume que la capacidad ofensiva de un modelo de frontera de mediados de 2026 ya se descarga gratis. Revisa lo básico (parches, segundo factor, copias de seguridad) antes que cualquier herramienta nueva. Cautela: es un resultado en entornos de prueba sin defensores, no en redes reales.',
+    url: 'https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges',
+  },
+  {
+    date: '7 dic 2026',
+    name: 'Apple Intelligence con Qwen en China',
+    company: 'Alibaba y Baidu · China',
+    icon: Landmark,
+    color: 'text-warm',
+    bg: 'bg-warm/8',
+    tag: 'Versión candidata · público en diciembre',
+    title: 'iOS 27.3 llega a versión candidata: Apple Intelligence con Qwen, a un paso del público en China',
+    body: 'Apple lo confirmó en su sala de prensa de China: desde el 4 de noviembre, hora china, la beta para desarrolladores de iOS 27.3 trae Apple Intelligence con Qwen. Qwen atiende algunas peticiones de Siri, las herramientas de escritura (con la función Componer) y la inteligencia visual sobre fotos, PDF y presentaciones; el usuario entra con su cuenta Qwen o con Iniciar sesión con Apple. La beta incluye traducción en vivo, Genmoji, limpieza de fotos, resúmenes de correo y notificaciones y escribir a Siri. Funciona en iPhone 15 Pro, iPhone 16 o posteriores y iPhone Air, con Siri y el equipo en chino simplificado. La nueva Siri anunciada en la WWDC 2026 no está. La tercera beta para desarrolladores salió el 30 de noviembre y la tercera beta pública el 1 de diciembre, según 9to5Mac, y el 7 de diciembre Apple publicó la versión candidata de iOS 27.3 (compilación 24C65): si no aparecen errores, es la que recibirá el público. El lanzamiento sigue anunciado para diciembre, sin día fijado.',
+    use: 'Es la prueba de que un modelo chino puede ser el motor bajo una marca occidental. Para Latam no cambia nada en el teléfono, pero sí en el argumento: el mismo producto corre sobre modelos distintos según el regulador de cada país.',
+    url: 'https://developer.apple.com/news/releases/release-20261207g/',
+  },
+  {
+    date: '4 dic 2026',
+    name: 'Qwen4-35B-A3B',
+    company: 'Alibaba · China',
+    icon: Cpu,
+    color: 'text-primary',
+    bg: 'bg-primary/8',
+    tag: 'Pesos · Apache 2.0',
+    title: 'Llega el primer Qwen4 abierto: pequeño, multimodal y con un millón de tokens',
+    body: 'Alibaba subió a Hugging Face el 3 de diciembre, y presentó el 4, Qwen4-35B-A3B, el primer modelo de la familia Qwen4 con pesos descargables y licencia Apache 2.0. Es una mezcla de expertos de unos 35.000 millones de parámetros, con entre 3.000 y 3.800 millones activos según la fuente; lee texto, imagen y video y tiene un millón de tokens de contexto. Hay versiones BF16, FP8 y GGUF, y Hugging Face lo muestra corriendo en una sola H200 o, cuantizado, en una H100. Artificial Analysis le da 25 puntos en su índice, primero entre 17 modelos abiertos de su tamaño (la mediana es 11), pero es lento y gasta muchos tokens. Qwen4-Max, el grande del 16 de noviembre, sigue cerrado y sin informe técnico.',
+    use: 'Para universidades, alcaldías y empresas que quieran un modelo propio en un servidor con una GPU, sin enviar datos afuera y con licencia limpia: leer documentos escaneados, contratos e imágenes. Cautela: el precio por API aún no está publicado y ningún tercero ha medido su español.',
+    url: 'https://huggingface.co/Qwen/Qwen4-35B-A3B',
+  },
+  {
+    date: '3 dic 2026',
+    name: 'MiniMax M4',
+    company: 'MiniMax · China',
+    icon: Brain,
+    color: 'text-accent',
+    bg: 'bg-accent/8',
+    tag: 'Solo API · pesos prometidos',
+    title: 'MiniMax lanza M4, un modelo de 2,74 billones de parámetros pensado para chips chinos',
+    body: 'MiniMax presentó el 3 de diciembre M4, su nuevo modelo principal: multimodal, 2,74 billones de parámetros, 66.000 millones activos y un millón de tokens de contexto. Está diseñado para correr en chips Huawei Ascend 950DT y T-Head Zhenwu M890 y pasa parte de la memoria de atención a discos SSD. Por API cuesta 0,80 dólares por millón de tokens de entrada y 3,10 de salida (0,05 con caché). Artificial Analysis le da 47 puntos, puesto 41 de 105: por encima de Qwen4-Max y GLM-5.4 en esa medición, pero entre los más lentos (puesto 93 de 104 en velocidad). Los pesos llegarán, dice la empresa, «en las próximas semanas», tras evaluaciones de seguridad propias y de terceros.',
+    use: 'Para tareas largas de análisis y agentes cuando importa el costo. Cautela: el 24 de noviembre MiniMax admitió que su sistema abría enlaces enviados a su API; no le mandes enlaces privados ni datos reservados, y fija en tu intermediario qué proveedores aceptas.',
+    url: 'https://www.minimax.io/blog/m4',
+  },
+  {
+    date: '3 dic 2026',
+    name: 'DeepSeek · política de pesos abiertos',
+    company: 'DeepSeek · China',
+    icon: Lock,
+    color: 'text-warm',
+    bg: 'bg-warm/8',
+    tag: 'Política · según la prensa',
+    title: 'DeepSeek fija por escrito cuándo dejará de publicar los pesos de sus modelos',
+    body: 'Según TechNode y The Next Web, DeepSeek publicó el 3 de diciembre una política de seguridad que evalúa cada modelo nuevo en cuatro riesgos —ciberataques, amenazas químicas y biológicas, manipulación y pérdida de control— con tres niveles. Si queda por debajo del mejor modelo abierto disponible, se publica como siempre; si lo iguala o lo supera, necesita mitigaciones, aprobación de un comité de ética y quizá una publicación por etapas; si alcanza la frontera en cualquier riesgo, los pesos no se publican sin un margen de seguridad documentado. Aplica a modelos futuros: los ya publicados conservan su licencia MIT. Y según Reuters, DeepSeek prepara una salida a bolsa en Shanghái con una valoración de unos 250.000 millones de dólares.',
+    use: 'Para quien basa su estrategia en modelos abiertos chinos: el próximo gran DeepSeek podría llegar solo por API. Planea con lo que ya se puede descargar y no des por hecho que lo siguiente también lo será. Cautela: el documento oficial no se pudo abrir; los detalles vienen de la prensa.',
+    url: 'https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/',
+  },
+  {
+    date: '2 dic 2026',
+    name: 'GLM-5.4',
+    company: 'Zhipu AI · China',
+    icon: Brain,
+    color: 'text-accent',
+    bg: 'bg-accent/8',
+    tag: 'API abierta · sin pesos',
+    title: 'GLM-5.4 sale del plan de programación: ya tiene API, al mismo precio que GLM-5.3',
+    body: 'Zhipu presentó el 22 de noviembre GLM-5.4, con visión y un millón de tokens de contexto. Desde el 23 estuvo solo en el GLM Coding Plan; el 2 de diciembre abrió la API a 1,40 dólares por millón de tokens de entrada y 4,40 de salida, lo mismo que GLM-5.3. Está en Z.ai, OpenRouter, Alibaba Cloud Model Studio, Amazon Bedrock y, desde servidores en Europa, en la API de Mistral. Artificial Analysis lo midió: 42 puntos en esfuerzo máximo, puesto 54 de 105, a 94 tokens por segundo. Lo que no está: pesos —en Hugging Face lo más nuevo de Zhipu sigue siendo GLM-5.3— ni GLM-5.5, que según Reuters se retrasaría y que Zhipu no ha confirmado.',
+    use: 'Para probarlo con tus propios casos por OpenRouter antes de decidir; si necesitas que los datos se queden en Europa, la API de Mistral lo sirve desde allá. La medición independiente lo deja en mitad de tabla, por debajo de MiniMax M4. Cautela: sigue sin pesos.',
+    url: 'https://artificialanalysis.ai/models/glm-5-4',
+  },
   {
     date: '1 dic 2026',
     name: 'Step 5',
@@ -67,88 +145,10 @@ const LATEST_RELEASES = [
     bg: 'bg-warm/8',
     tag: 'Regulación · primeros efectos',
     title: 'La regla de chips ya frena servidores hacia el Sudeste Asiático y retrasa modelos chinos',
-    body: 'La regla provisional que la Oficina de Industria y Seguridad (BIS) publicó el 16 de noviembre exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil. Esta semana se vieron los primeros efectos. CNBC contó el 25 que revendedores ofrecen miles de GPU que iban a centros de datos con clientes chinos. Según el Financial Times, citado por The Decoder el 26, Nvidia pidió a Dell y Supermicro detener envíos de servidores a los cuatro países asiáticos. Y según Reuters, citado por medios especializados, Z.ai aplazaría GLM-5.5 y Moonshot estiraría su calendario; al 1 de diciembre ninguna de las dos empresas lo ha confirmado. La regla ya figura en el Registro Federal, en vigor desde el 19 de noviembre. Los mercados ya lo leyeron: el índice chino de semiconductores CSI subió 17,6 % el 27 de noviembre, su mayor alza diaria, según datos de Wind citados por CNBC. La regla recibe comentarios hasta mediados de enero de 2027 y da 90 días, hasta el 17 de febrero, a los centros de datos que ya operan.',
+    body: 'La regla provisional que la Oficina de Industria y Seguridad (BIS) publicó el 16 de noviembre exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil. Esta semana se vieron los primeros efectos. CNBC contó el 25 que revendedores ofrecen miles de GPU que iban a centros de datos con clientes chinos. Según el Financial Times, citado por The Decoder el 26, Nvidia pidió a Dell y Supermicro detener envíos de servidores a los cuatro países asiáticos. Y según Reuters, citado por medios especializados, Z.ai aplazaría GLM-5.5 y Moonshot estiraría su calendario; al 10 de diciembre ninguna de las dos empresas lo ha confirmado. La regla ya figura en el Registro Federal, en vigor desde el 19 de noviembre. El 3 de diciembre Jensen Huang, de Nvidia, admitió ante el Comité Bancario del Senado que hubo al menos un caso de desvío de computadores con sus chips hacia China y que es difícil rastrear a dónde llegan; el Senado citó al secretario de Comercio, Howard Lutnick, para el 17 de diciembre. Los mercados ya lo leyeron: el índice chino de semiconductores CSI subió 17,6 % el 27 de noviembre, su mayor alza diaria, según datos de Wind citados por CNBC. La regla recibe comentarios hasta mediados de enero de 2027 y da 90 días, hasta el 17 de febrero, a los centros de datos que ya operan.',
     use: 'Para Colombia no cambia el acceso a los modelos que ya existen. Lo que cambia es el ritmo: los próximos modelos chinos grandes pueden tardar más. Quien planee cómputo en Brasil debe preguntar a su proveedor si necesita licencia. Cautela: los retrasos son estimaciones de fuentes anónimas, no anuncios.',
     url: 'https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html',
   },
-  {
-    date: '24 nov 2026',
-    name: 'MiniMax · incidente de datos',
-    company: 'MiniMax · China',
-    icon: ShieldAlert,
-    color: 'text-warm',
-    bg: 'bg-warm/8',
-    tag: 'Privacidad · API',
-    title: 'MiniMax admite que su sistema abría enlaces enviados a su API',
-    body: 'Un investigador de la firma Dragos contó a Reuters que datos enviados a la API de MiniMax fueron vistos por terceros no identificados, incluso con la opción de no retención: enlaces secretos enviados en las pruebas se abrieron días después desde otra conexión. Dragos hizo casi dos millones de solicitudes de prueba entre julio y noviembre. El 24 de noviembre MiniMax respondió que su sistema de seguridad guardaba y abría automáticamente algunos enlaces, que no retuvo conversaciones completas y que la actividad cesó. OpenRouter retiró tres proveedores y quitó la garantía de cero retención a 125 endpoints; Atlas Cloud dejó de reenviar solicitudes a MiniMax.',
-    use: 'Si usas modelos de MiniMax (M3, M3.1 Flash) directamente o por un intermediario, no envíes enlaces privados, llaves ni datos reservados, y fija en tu configuración qué proveedores aceptas. La lección sirve para cualquier modelo barato: «cero retención» es una promesa del proveedor, no una garantía técnica.',
-    url: 'https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/',
-  },
-  {
-    date: '23 nov 2026',
-    name: 'ERNIE 5.5 Flash Preview',
-    company: 'Baidu · China',
-    icon: Cpu,
-    color: 'text-primary',
-    bg: 'bg-primary/8',
-    tag: 'Pesos · Apache 2.0',
-    title: 'Baidu cumple antes de tiempo: los pesos de ERNIE 5.5 Flash ya se pueden descargar',
-    body: 'Baidu presentó ERNIE 5.5 Flash Preview el 12 de noviembre y prometió los pesos para el 25. Aparecieron el 23 en Hugging Face, sin anuncio y con licencia Apache 2.0; la versión base conserva la licencia propia de Baidu. La ficha confirma lo que antes solo decía la prensa: 280.000 millones de parámetros, 14.000 millones activos y un millón de tokens de contexto. Hay tres variantes, de 166 a 600 GB. Baidu reporta 71,2 en DeepSWE v1.1 y 46,5 en Terminal-Bench 4.0; son evaluaciones propias, y la ficha advierte que el post-entrenamiento sigue en curso.',
-    use: 'Para laboratorios y empresas que quieran autohospedar un modelo grande con una licencia limpia, sin vetos geográficos ni reparto de ingresos. Cautela: es una vista previa, exige un servidor con varias GPU y nadie ha replicado sus cifras; para probarlo, empieza por la API de Qianfan.',
-    url: 'https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview',
-  },
-  {
-    date: '22 nov 2026',
-    name: 'GLM-5.4',
-    company: 'Zhipu AI · China',
-    icon: Brain,
-    color: 'text-accent',
-    bg: 'bg-accent/8',
-    tag: 'Solo Coding Plan · sin API ni pesos',
-    title: 'Zhipu estrena GLM-5.4, pero por ahora solo dentro de su plan de programación',
-    body: 'Zhipu presentó el 22 de noviembre GLM-5.4, su nuevo modelo principal y el primero con lo que llama «Loop Transformer»: un grupo de capas con pesos compartidos se ejecuta dos veces. Suma visión y mantiene un millón de tokens de contexto. Desde el 23 está abierto a todos los usuarios del GLM Coding Plan (desde USD 18 al mes en la versión internacional) y en editores como Trae y Qoder. La API se abrirá «tras completar la evaluación de seguridad» y los pesos se publicarán «de forma responsable», sin fecha ni licencia. No hay puntajes públicos: Zhipu solo cita 200 pruebas internas de programación.',
-    use: 'Para quien ya programa con el GLM Coding Plan: lo recibe sin pagar más. Para todos los demás, una señal: el laboratorio que más defendía los pesos abiertos ahora lanza primero cerrado. Cautela: sin API no puedes medirlo con tus propios casos; espera evaluaciones independientes.',
-    url: 'https://www.zhipuai.cn/zh/research/164',
-  },
-  {
-    date: '17 nov 2026',
-    name: 'Hy4 Flash',
-    company: 'Tencent · China',
-    icon: Zap,
-    color: 'text-primary',
-    bg: 'bg-primary/8',
-    tag: 'Pesos · licencia Tencent Hy',
-    title: 'Tencent libera Hy4 Flash y, por fin, los pesos completos de Hy4',
-    body: 'El 17 de noviembre Tencent publicó en Hugging Face Hy4 Flash: 220.000 millones de parámetros (64.000 millones son una tabla de memoria que Tencent llama «Engram»), 12.000 millones activos, un millón de tokens de contexto y entrada multimodal. En TokenHub cuesta 0,5 yuanes por millón de tokens de entrada y 2 de salida, unos 0,07 y 0,28 dólares; el descuento de lanzamiento del 50 % venció el 30 de noviembre y Tencent no lo extendió, así que desde el 1 de diciembre rige ese precio de lista. Al día siguiente aparecieron también los pesos de Hy4 completo (770.000 millones, 49.000 millones activos), que el 4 de noviembre solo estaban prometidos. La licencia Tencent Hy se parece a Apache, pero exige un acuerdo aparte a quien venda el modelo como servicio y facture más de 50 millones de dólares, o pase de 100 millones de usuarios al mes. Lo que no está: evaluaciones independientes; las cifras de costo (1/20 de Hy4 por tarea) son de Tencent.',
-    use: 'Para procesar documentos, resumir y preparar borradores de presentaciones casi gratis, o para autohospedar en un solo servidor con mucha memoria. Cautela: terceros lo ven flojo en tareas largas de programación (19,2 en Terminal-Bench 4.0 frente a 44,4 de Hy4) y la licencia no es de código abierto aprobado por la OSI.',
-    url: 'https://huggingface.co/tencent/Hy4-flash',
-  },
-  {
-    date: '16 nov 2026',
-    name: 'Qwen4-Max',
-    company: 'Alibaba · China',
-    icon: Brain,
-    color: 'text-accent',
-    bg: 'bg-accent/8',
-    tag: 'Solo API · sin pesos',
-    title: 'Alibaba estrena Qwen4 con su modelo más grande, y esta vez cerrado',
-    body: 'Tras un adelanto el 6 de noviembre y una vista previa el 11, Alibaba lanzó el 16 Qwen4-Max: mezcla de expertos de 2,4 billones de parámetros (71.000 millones activos), un millón de tokens de contexto y visión de origen. Solo se usa por API en Model Studio y en la app Qwen, QwenWork y Qoder. En la región de Singapur cuesta 1,50 dólares por millón de tokens de entrada y 4,50 de salida (0,075 con caché), tarifa plana hasta el millón, con un millón de tokens gratis por 90 días. Alibaba dice que gasta 35 % menos tokens y 60 % menos por tarea que Qwen3.8-Max en su propia prueba, Work360. Ya hay una medición independiente: Artificial Analysis lo ubica en 43 puntos de su índice de inteligencia, puesto 51 entre 97 modelos, justo en la mediana, y lo encuentra lento y muy verboso (unos 21 minutos por tarea frente a 12 de mediana). Lo que no está al 1 de diciembre: informe técnico y pesos; los Qwen4 pequeños y abiertos siguen anunciados «pronto», sin fecha.',
-    use: 'Para analizar contratos, expedientes y documentos largos en español a precio bajo, desde una cuenta de Alibaba Cloud con tarjeta internacional. Cautela: rompe la tradición de pesos abiertos de Qwen, tus datos pasan por Alibaba Cloud (elige la región) y la primera medición independiente lo deja en mitad de tabla, no en la punta.',
-    url: 'https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max',
-  },
-  {
-    date: '4 nov 2026',
-    name: 'Apple Intelligence con Qwen en China',
-    company: 'Alibaba y Baidu · China',
-    icon: Landmark,
-    color: 'text-warm',
-    bg: 'bg-warm/8',
-    tag: 'Beta 3 · público en diciembre',
-    title: 'Apple Intelligence con Qwen ya corre en la beta de iOS 27.3 en China',
-    body: 'Apple lo confirmó en su sala de prensa de China: desde el 4 de noviembre, hora china, la beta para desarrolladores de iOS 27.3 trae Apple Intelligence con Qwen. Qwen atiende algunas peticiones de Siri, las herramientas de escritura (con la función Componer) y la inteligencia visual sobre fotos, PDF y presentaciones; el usuario entra con su cuenta Qwen o con Iniciar sesión con Apple. La beta incluye traducción en vivo, Genmoji, limpieza de fotos, resúmenes de correo y notificaciones y escribir a Siri. Funciona en iPhone 15 Pro, iPhone 16 o posteriores y iPhone Air, con Siri y el equipo en chino simplificado. La nueva Siri anunciada en la WWDC 2026 no está. La tercera beta para desarrolladores salió el 30 de noviembre y la tercera beta pública el 1 de diciembre, según 9to5Mac. El lanzamiento público sigue anunciado para diciembre con iOS 27.3, sin día fijado.',
-    use: 'Es la prueba de que un modelo chino puede ser el motor bajo una marca occidental. Para Latam no cambia nada en el teléfono, pero sí en el argumento: el mismo producto corre sobre modelos distintos según el regulador de cada país.',
-    url: 'https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/',
-  }
 ]
 
 const FORCES = [
@@ -232,7 +232,7 @@ const CHINA_SECTIONS = [
       {
         name: 'Qwen', company: 'Alibaba', version: 'Qwen3.8-Max-0902 · 2 sep-2026', ficha: 'qwen',
         what: 'El mayor modelo de Alibaba: MoE de 2,4 billones de parámetros (95.000 millones activos), 1M de contexto y entrada nativa de texto, imagen y video. El 2 de septiembre recibió una actualización enfocada en programación de gran escala, orquestación de herramientas y visión, sin tocar el precio.',
-        price: 'Chat gratis · API a $2/$6 por 1M tokens (caché desde $0,17)', west: '≈ ChatGPT / Gemini', open: 'Max con licencia propia de reparto de ingresos · Qwen3.8-27B con Apache 2.0',
+        price: 'Chat gratis · API a $2/$6 por 1M tokens (caché desde $0,17)', west: '≈ ChatGPT / Gemini', open: 'Max con licencia propia de reparto de ingresos · Qwen3.8-27B y Qwen4-35B-A3B (3-dic) con Apache 2.0',
         access: 'chat.qwen.ai — internacional, sin teléfono chino',
         good: 'Multimodal nativo de frontera a un precio que ningún flagship occidental iguala.',
         watch: 'Abierto no significa Apache: el checkpoint descargable es solo de texto y pierde visión y el contexto de 1M que sí trae la API. Para desplegar en casa, el 27B es la vía realista. Y Qwen4 todavía no existe: no hay modelo ni fecha.',
@@ -248,7 +248,7 @@ const CHINA_SECTIONS = [
         url: 'https://www.kimi.com',
       },
       {
-        name: 'Z.ai (GLM)', company: 'Zhipu AI (智谱)', version: 'GLM-5.3 con pesos · GLM-5.4 solo en Coding Plan (22 nov-2026)', ficha: 'glm-zai',
+        name: 'Z.ai (GLM)', company: 'Zhipu AI (智谱)', version: 'GLM-5.3 con pesos · GLM-5.4 por API desde el 2 dic-2026', ficha: 'glm-zai',
         what: 'Programación y agentes de larga duración con 1M de contexto y 128K de salida. GLM-5.3 conserva la base de 743.000 millones de parámetros de la 5.2 y toda la mejora viene del post-entrenamiento: encabeza CyberGym (84,5 %), el banco de pruebas de hallazgo de vulnerabilidades reales.',
         price: 'Chat freemium · API a USD 1,40/4,40 por millón · GLM Coding Plan desde ~$18/mes', west: '≈ Claude (más barato)', open: 'GLM-5.3 con licencia propia; GLM-5.3-Flash con MIT',
         access: 'chat.z.ai — global, interfaz en inglés',
@@ -781,7 +781,7 @@ export default function HerramientasAsiaticas() {
         <div className="relative max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-secondary/8 text-secondary px-4 py-1.5 rounded-full text-sm font-semibold mb-8 border border-secondary/10 shadow-sm">
             <Globe2 className="w-3.5 h-3.5" />
-            Capítulo especial · actualizado 1 dic 2026
+            Capítulo especial · actualizado 10 dic 2026
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-text leading-[1.05] tracking-tight mb-6">
             IA <span className="text-gradient-primary">asiática</span>
@@ -792,7 +792,7 @@ export default function HerramientasAsiaticas() {
             Mientras Occidente discute, Asia despliega. China convirtió la IA en una guerra de{' '}
             <span className="text-text font-semibold">precios y código abierto</span>; Corea, Japón e India construyen{' '}
             <span className="text-text font-semibold">modelos soberanos</span> en su propia lengua. Una guía práctica
-            —en español, verificada al 1 de diciembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
+            —en español, verificada al 10 de diciembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2 mb-10 text-sm">
@@ -882,7 +882,7 @@ export default function HerramientasAsiaticas() {
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 bg-accent/8 text-accent px-3 py-1 rounded-full text-xs font-semibold mb-3 border border-accent/10">
                   <Zap className="w-3 h-3" />
-                  Radar de lanzamientos · corte 1 dic 2026
+                  Radar de lanzamientos · corte 10 dic 2026
                 </div>
                 <h2 className="text-2xl md:text-4xl font-bold text-text tracking-tight mb-2">
                   Lo nuevo que sí cambia el mapa
