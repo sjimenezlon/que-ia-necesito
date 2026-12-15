@@ -23,6 +23,7 @@ const Docentes = lazy(() => import('./pages/Docentes'))
 const Investigadores = lazy(() => import('./pages/Investigadores'))
 const Estudiantes = lazy(() => import('./pages/Estudiantes'))
 const HerramientasAsiaticas = lazy(() => import('./pages/HerramientasAsiaticas'))
+const AgTech = lazy(() => import('./pages/AgTech'))
 
 function ChapterFallback() {
   return (
@@ -142,6 +143,14 @@ export default function App() {
             element={
               <Suspense fallback={<ChapterFallback />}>
                 <HerramientasAsiaticas />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/agtech"
+            element={
+              <Suspense fallback={<ChapterFallback />}>
+                <AgTech />
               </Suspense>
             }
           />

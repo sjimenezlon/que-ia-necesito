@@ -16,6 +16,7 @@ const navLinks = [
   { to: '/sector-publico', label: 'Sector Público' },
   { to: '/economia', label: 'Decisiones económicas' },
   { to: '/asia', label: 'IA Asiática' },
+  { to: '/agtech', label: 'AgTech' },
   { to: '/prompt-lab', label: 'Prompt Lab' },
   { to: '/comparar', label: 'Comparar' },
   { to: '/acerca', label: 'Acerca de' },
