@@ -1,12 +1,13 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   Sprout, Tractor, Wheat, Beef, Coffee, Leaf, Receipt, CloudRain, Satellite, Drone,
   ExternalLink, ChevronRight, Compass, AlertTriangle, ShieldAlert, XCircle, CheckCircle2,
-  ArrowRight, Layers, Map as MapIcon, Sparkles,
+  ArrowRight, Layers, Map as MapIcon, Sparkles, Building2,
 } from 'lucide-react'
 import CopyButton from '../components/CopyButton'
 import {
-  AGTECH_REVIEW, AGTECH_METRICS, LEVELS, TOOLS, CROP_ROUTES, PROMPTS, NOT_RECOMMENDED, DIAN_RULE,
+  AGTECH_REVIEW, AGTECH_METRICS, LEVELS, TOOLS, CASES, CROP_ROUTES, PROMPTS, NOT_RECOMMENDED, DIAN_RULE, EUDR,
 } from '../data/agtech'
 
 const LEVEL_ICONS = { administrativo: Receipt, datos: CloudRain, campo: Satellite, avanzado: Drone }
@@ -53,6 +54,7 @@ function ToolCard({ tool, tone }) {
 }
 
 export default function AgTech() {
+  const [caseLevel, setCaseLevel] = useState('todos')
   return (
     <div className="bg-bg">
       {/* ═══════════ HERO ═══════════ */}
@@ -105,6 +107,7 @@ export default function AgTech() {
           <div className="mt-10 flex flex-wrap gap-2 justify-center">
             {[
               { href: '#escalera', icon: Layers, label: 'La escalera' },
+              { href: '#casos', icon: Building2, label: 'Casos reales' },
               { href: '#administrativo', icon: Receipt, label: 'Administrar' },
               { href: '#datos', icon: CloudRain, label: 'Datos públicos' },
               { href: '#campo', icon: Satellite, label: 'Campo' },
@@ -171,6 +174,58 @@ export default function AgTech() {
         </div>
       </section>
 
+      {/* ═══════════ CASOS ═══════════ */}
+      <section id="casos" className="max-w-6xl mx-auto px-4 py-10 scroll-mt-20">
+        <h2 className="text-2xl md:text-4xl font-bold text-text tracking-tight mb-2 flex items-center gap-2">
+          <Building2 className="w-6 h-6 text-accent" /> Casos reales en Colombia
+        </h2>
+        <p className="text-text-light mb-5 max-w-3xl">
+          Quién ya lo está haciendo, con qué y qué resultado reporta. Cuando la cifra solo aparece en prensa, lo
+          marcamos: es lo que dice la empresa o el gremio, no una medición independiente.
+        </p>
+        <div className="flex flex-wrap gap-2 mb-6">
+          {[{ id: 'todos', name: 'Todos' }, ...LEVELS].map((lv) => (
+            <button
+              key={lv.id}
+              type="button"
+              onClick={() => setCaseLevel(lv.id)}
+              className={`px-4 py-2 rounded-xl text-sm font-semibold border transition-all ${caseLevel === lv.id ? 'bg-accent text-white border-accent' : 'bg-surface text-text border-border hover:border-accent/40'}`}
+            >
+              {lv.id === 'todos' ? 'Todos' : `${lv.n} · ${lv.name}`}
+            </button>
+          ))}
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {CASES.filter((c) => caseLevel === 'todos' || c.level === caseLevel).map((c) => {
+            const tone = LEVEL_TONES[c.level]
+            const Icon = LEVEL_ICONS[c.level]
+            return (
+              <article key={c.actor} className={`flex flex-col rounded-2xl border border-border bg-surface p-5 shadow-sm ${tone.border} hover:shadow-md transition-all`}>
+                <div className="flex items-center gap-2 mb-2">
+                  <span className={`inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-[0.1em] ${tone.text}`}>
+                    <Icon className="w-3 h-3" /> {c.crop}
+                  </span>
+                  <span className="text-[11px] text-text-lighter">· {c.region}</span>
+                </div>
+                <h3 className="font-display font-bold text-text text-base tracking-tight mb-2">{c.actor}</h3>
+                <p className="text-sm text-text-light leading-relaxed mb-3">{c.tech}</p>
+                <div className={`rounded-xl ${tone.bg} p-3 mb-3`}>
+                  <p className="text-[13px] text-text leading-relaxed">{c.result}</p>
+                </div>
+                <div className="mt-auto flex flex-wrap items-center gap-2">
+                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary no-underline hover:underline">
+                    {c.source} <ExternalLink className="w-3 h-3" />
+                  </a>
+                  {c.press && (
+                    <span className="ml-auto text-[10px] font-bold uppercase tracking-[0.08em] text-warm bg-warm/10 rounded-full px-2 py-0.5">Solo prensa</span>
+                  )}
+                </div>
+              </article>
+            )
+          })}
+        </div>
+      </section>
+
       {/* ═══════════ NIVELES ═══════════ */}
       {LEVELS.map((lv) => {
         const Icon = LEVEL_ICONS[lv.id]
@@ -198,6 +253,20 @@ export default function AgTech() {
                   Fuente: <a href={DIAN_RULE.url} target="_blank" rel="noopener noreferrer" className="text-primary">{DIAN_RULE.source}</a>
                 </p>
                 <p className="text-[11px] font-semibold text-warm">{DIAN_RULE.caution}</p>
+              </div>
+            )}
+
+            {lv.id === 'datos' && (
+              <div className="mb-6 rounded-2xl border border-accent/20 bg-accent/5 p-5 md:p-6">
+                <h3 className="font-bold text-text mb-2 flex items-center gap-2">
+                  <Leaf className="w-4 h-4 text-accent" />
+                  {EUDR.title}
+                </h3>
+                <p className="text-sm text-text-light leading-relaxed mb-2">{EUDR.body}</p>
+                <p className="text-[11px] text-text-lighter mb-1">
+                  Fuente: <a href={EUDR.url} target="_blank" rel="noopener noreferrer" className="text-primary">{EUDR.source}</a>
+                </p>
+                <p className="text-[11px] font-semibold text-warm">{EUDR.caution}</p>
               </div>
             )}
 
