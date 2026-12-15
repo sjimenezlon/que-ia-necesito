@@ -13,7 +13,7 @@ import ConstraintsStep from '../components/prompt-refiner/ConstraintsStep'
 import GeneratedPrompt from '../components/prompt-refiner/GeneratedPrompt'
 import { updates } from '../data/editorial'
 
-const UPDATED_AT = '10 de diciembre de 2026'
+const UPDATED_AT = '15 de diciembre de 2026'
 
 const DOMAINS = [
   { id: 'artes', label: 'Artes', icon: Palette, desc: 'Creación artística, visual, musical, literaria y escénica.', color: 'bg-red-50 text-red-600 border-red-200' },
@@ -245,9 +245,9 @@ const CLARITIES = [
 
 const MODEL_SNAPSHOT = [
   {
-    name: 'GPT-6.2 Astra y Sol',
-    house: 'OpenAI · 17 nov 2026',
-    note: 'Astra, para trabajo profesional complejo, y Sol, para el día a día, llegaron a ChatGPT Work y Codex en Plus, Pro, Enterprise y Edu; desde el 23 de noviembre una versión de Sol también está en el modo Chat de los planes de pago (no en Free ni Go). Por API, Astra cuesta USD 8 de entrada y 40 de salida por millón de tokens (un 20 % menos que GPT-6 Astra) y Sol, 2 y 10.',
+    name: 'GPT-6.3 Astra',
+    house: 'OpenAI · 11 dic 2026',
+    note: 'Llega por fases a ChatGPT Plus, Pro, Business, Enterprise y Edu, con análisis de video y audio subidos; es el modelo por defecto de Codex CLI y está en GitHub Copilot desde Pro+. GPT-6.2 Sol sigue en el modo Chat de los planes de pago. Free y Go usan GPT-6 Luna, sin fecha para los modelos nuevos.',
   },
   {
     name: 'Gemini 4 Hydrogen',

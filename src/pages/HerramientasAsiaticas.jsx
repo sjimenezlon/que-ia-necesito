@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 
 /* ══════════════════════════════════════════════════════════════════
-   Datos — herramientas de IA asiáticas, verificadas al 10 de diciembre de 2026.
+   Datos — herramientas de IA asiáticas, verificadas al 15 de diciembre de 2026.
    Precios y versiones cambian rápido: siempre confirmar en el sitio oficial.
    ══════════════════════════════════════════════════════════════════ */
 
@@ -19,6 +19,32 @@ const METRICS = [
 ]
 
 const LATEST_RELEASES = [
+  {
+    date: '14 dic 2026',
+    name: 'DeepSeek V4.1-Flash-1214',
+    company: 'DeepSeek · China',
+    icon: Cpu,
+    color: 'text-primary',
+    bg: 'bg-primary/8',
+    tag: 'Pesos · MIT · mismo precio',
+    title: 'DeepSeek actualiza su modelo Flash: ahora usa el computador y sigue abierto',
+    body: 'DeepSeek publicó el 14 de diciembre V4.1-Flash-1214, una actualización de su modelo económico con pesos abiertos bajo licencia MIT y un millón de tokens de contexto. Lo nuevo es el uso del computador: a través de un arnés de agente, opera la máquina en segundo plano, y hace varias llamadas a herramientas en paralelo, así que termina antes las tareas largas. En la API conserva el mismo nombre (deepseek-flash) y el mismo precio, así que quien ya lo usa recibe la mejora sin cambiar nada. Es el primer modelo que DeepSeek publica después de su política de pesos del 3 de diciembre; ni la ficha ni el changelog le asignan un nivel de riesgo.',
+    use: 'Para equipos que ya usan DeepSeek por API: la mejora llega sola, pero revisa tus flujos, porque un modelo que hace varias llamadas a la vez puede gastar distinto. Para quien autohospeda: los pesos siguen siendo MIT. Cautela: el uso del computador no está medido por terceros; pruébalo en una máquina sin datos sensibles.',
+    url: 'https://api-docs.deepseek.com/news/news261214',
+  },
+  {
+    date: '14 dic 2026',
+    name: 'Tencent LIVoice-Simul-4B',
+    company: 'Tencent · China',
+    icon: Languages,
+    color: 'text-accent',
+    bg: 'bg-accent/8',
+    tag: 'Pesos · Apache 2.0 · acceso restringido',
+    title: 'Tencent abre un traductor simultáneo de voz que conserva la voz de quien habla',
+    body: 'Tencent subió a Hugging Face el 14 de diciembre LIVoice-Simul-4B, un modelo de 4.000 millones de parámetros que traduce de voz a voz mientras la persona habla, en 10 direcciones entre chino, inglés, japonés y coreano, y conserva el timbre de quien habla. La licencia es Apache 2.0, pero la descarga exige pedir acceso, y la ficha advierte que no está pensado para uso en la Unión Europea. No hay blog ni anuncio que lo acompañe: lo que se sabe sale de la ficha.',
+    use: 'Para universidades y empresas con relación con Asia: es una base para probar interpretación simultánea en reuniones con socios chinos, japoneses o coreanos. Cautela: no traduce al español, nadie lo ha medido de forma independiente y clonar la voz de alguien exige su permiso.',
+    url: 'https://huggingface.co/tencent/LIVoice-Simul-4B',
+  },
   {
     date: '8 dic 2026',
     name: 'Kimi K3.1 Pro · prueba del AISI',
@@ -33,17 +59,17 @@ const LATEST_RELEASES = [
     url: 'https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges',
   },
   {
-    date: '7 dic 2026',
+    date: '14 dic 2026',
     name: 'Apple Intelligence con Qwen en China',
     company: 'Alibaba y Baidu · China',
     icon: Landmark,
     color: 'text-warm',
     bg: 'bg-warm/8',
-    tag: 'Versión candidata · público en diciembre',
-    title: 'iOS 27.3 llega a versión candidata: Apple Intelligence con Qwen, a un paso del público en China',
-    body: 'Apple lo confirmó en su sala de prensa de China: desde el 4 de noviembre, hora china, la beta para desarrolladores de iOS 27.3 trae Apple Intelligence con Qwen. Qwen atiende algunas peticiones de Siri, las herramientas de escritura (con la función Componer) y la inteligencia visual sobre fotos, PDF y presentaciones; el usuario entra con su cuenta Qwen o con Iniciar sesión con Apple. La beta incluye traducción en vivo, Genmoji, limpieza de fotos, resúmenes de correo y notificaciones y escribir a Siri. Funciona en iPhone 15 Pro, iPhone 16 o posteriores y iPhone Air, con Siri y el equipo en chino simplificado. La nueva Siri anunciada en la WWDC 2026 no está. La tercera beta para desarrolladores salió el 30 de noviembre y la tercera beta pública el 1 de diciembre, según 9to5Mac, y el 7 de diciembre Apple publicó la versión candidata de iOS 27.3 (compilación 24C65): si no aparecen errores, es la que recibirá el público. El lanzamiento sigue anunciado para diciembre, sin día fijado.',
+    tag: 'Disponible · iOS 27.3 · 14-dic',
+    title: 'Sale iOS 27.3: Apple Intelligence llega a China, con Qwen por dentro',
+    body: 'Apple publicó iOS 27.3 el 14 de diciembre, según su página oficial de actualizaciones de seguridad. Con esta versión Apple Intelligence se amplía a China continental. Lo que Apple confirmó en noviembre para la beta: Qwen atiende algunas peticiones de Siri, las herramientas de escritura (con Componer) y la inteligencia visual sobre fotos, PDF y presentaciones; se entra con la cuenta Qwen o con Iniciar sesión con Apple; hay traducción en vivo, Genmoji, limpieza de fotos y resúmenes. Funciona en iPhone 15 Pro, iPhone 16 o posteriores y iPhone Air, con Siri y el equipo en chino simplificado. Según MacRumors, la nueva Siri con IA sigue sin estar en China. El detalle de qué funciones llegaron en la versión final viene de la prensa: la página de Apple en China no se pudo leer.',
     use: 'Es la prueba de que un modelo chino puede ser el motor bajo una marca occidental. Para Latam no cambia nada en el teléfono, pero sí en el argumento: el mismo producto corre sobre modelos distintos según el regulador de cada país.',
-    url: 'https://developer.apple.com/news/releases/release-20261207g/',
+    url: 'https://support.apple.com/en-us/100100',
   },
   {
     date: '4 dic 2026',
@@ -123,32 +149,6 @@ const LATEST_RELEASES = [
     use: 'Para universidades y empresas que planean comprar humanoides o cuadrúpedos chinos en 2027: pregunta al proveedor si el modelo cae en la lista y cuánto tarda la licencia. Es el espejo de la regla de chips de Estados Unidos: China también cierra lo que domina. Cautela: no se sabe si alcanza a los pesos de los modelos de acción ni con qué criterio se darán las licencias.',
     url: 'https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html',
   },
-  {
-    date: '28 nov 2026',
-    name: 'Xing4.1-Preview',
-    company: 'China Telecom · China',
-    icon: Server,
-    color: 'text-primary',
-    bg: 'bg-primary/8',
-    tag: 'Pesos · Apache 2.0 · chips Ascend',
-    title: 'China Telecom abre un modelo de 285.000 millones entrenado solo con chips de Huawei',
-    body: 'China Telecom anunció el 28 de noviembre Xing4.1-Preview, un modelo para programación y agentes de larga duración cuyos pesos están en Hugging Face desde el 25. La ficha declara 285.000 millones de parámetros, 17.000 millones activos, un millón de tokens de contexto y licencia Apache 2.0. El dato que importa es dónde se entrenó: 8.192 chips Ascend 910C de Huawei con MindSpore, sin Nvidia; hay pesos convertidos a PyTorch y un informe técnico en arXiv. Según QbitAI, la tabla SuperCLUE de noviembre lo pone tercero en agentes y en código. Lo que no está: precio de API y verificación de las cifras de eficiencia, que son de la empresa.',
-    use: 'Para laboratorios que quieran autohospedar un modelo de código con licencia limpia, y para entender hacia dónde va China tras la regla de chips: ya hay modelos grandes hechos de punta a punta con hardware nacional. Cautela: es una vista previa de un operador estatal de telecomunicaciones; no le confíes datos reservados por API.',
-    url: 'https://huggingface.co/XingChen-AGI/Xing4.1-Preview',
-  },
-  {
-    date: '26 nov 2026',
-    name: 'Regla de chips de EE. UU.',
-    company: 'Departamento de Comercio · EE. UU.',
-    icon: Landmark,
-    color: 'text-warm',
-    bg: 'bg-warm/8',
-    tag: 'Regulación · primeros efectos',
-    title: 'La regla de chips ya frena servidores hacia el Sudeste Asiático y retrasa modelos chinos',
-    body: 'La regla provisional que la Oficina de Industria y Seguridad (BIS) publicó el 16 de noviembre exige licencia para enviar chips avanzados de IA a Indonesia, Malasia, Singapur, Tailandia y Brasil. Esta semana se vieron los primeros efectos. CNBC contó el 25 que revendedores ofrecen miles de GPU que iban a centros de datos con clientes chinos. Según el Financial Times, citado por The Decoder el 26, Nvidia pidió a Dell y Supermicro detener envíos de servidores a los cuatro países asiáticos. Y según Reuters, citado por medios especializados, Z.ai aplazaría GLM-5.5 y Moonshot estiraría su calendario; al 10 de diciembre ninguna de las dos empresas lo ha confirmado. La regla ya figura en el Registro Federal, en vigor desde el 19 de noviembre. El 3 de diciembre Jensen Huang, de Nvidia, admitió ante el Comité Bancario del Senado que hubo al menos un caso de desvío de computadores con sus chips hacia China y que es difícil rastrear a dónde llegan; el Senado citó al secretario de Comercio, Howard Lutnick, para el 17 de diciembre. Los mercados ya lo leyeron: el índice chino de semiconductores CSI subió 17,6 % el 27 de noviembre, su mayor alza diaria, según datos de Wind citados por CNBC. La regla recibe comentarios hasta mediados de enero de 2027 y da 90 días, hasta el 17 de febrero, a los centros de datos que ya operan.',
-    use: 'Para Colombia no cambia el acceso a los modelos que ya existen. Lo que cambia es el ritmo: los próximos modelos chinos grandes pueden tardar más. Quien planee cómputo en Brasil debe preguntar a su proveedor si necesita licencia. Cautela: los retrasos son estimaciones de fuentes anónimas, no anuncios.',
-    url: 'https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html',
-  },
 ]
 
 const FORCES = [
@@ -221,7 +221,7 @@ const CHINA_SECTIONS = [
     lead: 'El corazón del terremoto. Modelos de lenguaje de nivel frontera —muchos con pesos abiertos— que igualan a GPT y Claude a una fracción del costo. La mayoría se usa desde su web internacional con un simple correo, sin teléfono chino.',
     tools: [
       {
-        name: 'DeepSeek', company: 'High-Flyer (幻方)', version: 'V4.1-Flash · 10 sep-2026', ficha: 'deepseek',
+        name: 'DeepSeek', company: 'High-Flyer (幻方)', version: 'V4.1-Flash-1214 · 14 dic-2026', ficha: 'deepseek',
         what: 'V4.1-Flash fusionó el modelo económico y el de visión en uno solo: 552.000 millones de parámetros que activan 8.000 al leer y 16.000 al escribir, multimodal nativo, 1M de contexto y pesos MIT sin permisos. Al lado sigue V4-Pro para el trabajo pesado, con tres niveles de esfuerzo.',
         price: 'Gratis en web/app · API a USD 0,30/1,20 por millón en hora pico (la mitad en hora valle)', west: '≈ ChatGPT / Claude', open: 'V4.1-Flash con pesos MIT en Hugging Face',
         access: 'chat.deepseek.com — correo, sin teléfono chino',
@@ -781,7 +781,7 @@ export default function HerramientasAsiaticas() {
         <div className="relative max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-secondary/8 text-secondary px-4 py-1.5 rounded-full text-sm font-semibold mb-8 border border-secondary/10 shadow-sm">
             <Globe2 className="w-3.5 h-3.5" />
-            Capítulo especial · actualizado 10 dic 2026
+            Capítulo especial · actualizado 15 dic 2026
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-text leading-[1.05] tracking-tight mb-6">
             IA <span className="text-gradient-primary">asiática</span>
@@ -792,7 +792,7 @@ export default function HerramientasAsiaticas() {
             Mientras Occidente discute, Asia despliega. China convirtió la IA en una guerra de{' '}
             <span className="text-text font-semibold">precios y código abierto</span>; Corea, Japón e India construyen{' '}
             <span className="text-text font-semibold">modelos soberanos</span> en su propia lengua. Una guía práctica
-            —en español, verificada al 10 de diciembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
+            —en español, verificada al 15 de diciembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2 mb-10 text-sm">
@@ -882,7 +882,7 @@ export default function HerramientasAsiaticas() {
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 bg-accent/8 text-accent px-3 py-1 rounded-full text-xs font-semibold mb-3 border border-accent/10">
                   <Zap className="w-3 h-3" />
-                  Radar de lanzamientos · corte 10 dic 2026
+                  Radar de lanzamientos · corte 15 dic 2026
                 </div>
                 <h2 className="text-2xl md:text-4xl font-bold text-text tracking-tight mb-2">
                   Lo nuevo que sí cambia el mapa
