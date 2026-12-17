@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, Bot, Sun, Moon, Monitor, ChevronDown } from 'lucide-react'
 import Footer from './Footer'
+import { SITE_URL } from '../utils/site'
 import { useTheme } from '../hooks/useTheme'
 
 const navLinks = [
@@ -14,6 +15,7 @@ const navLinks = [
   { to: '/docentes', label: 'Docentes' },
   { to: '/investigadores', label: 'Investigadores' },
   { to: '/sector-publico', label: 'Sector Público' },
+  { to: '/sector-publico/auditoria', label: 'Auditoría pública' },
   { to: '/economia', label: 'Decisiones económicas' },
   { to: '/asia', label: 'IA Asiática' },
   { to: '/agtech', label: 'AgTech' },
@@ -32,6 +34,8 @@ export default function Layout({ children, hasCompare }) {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
+    const canonical = document.querySelector('link[rel="canonical"]')
+    if (canonical) canonical.href = SITE_URL + location.pathname
     const page = navLinks.find((link) => link.to === location.pathname)
     document.title =
       page && page.to !== '/'
@@ -95,7 +99,7 @@ export default function Layout({ children, hasCompare }) {
                 </summary>
                 <nav
                   aria-label="Guías y recursos"
-                  className="absolute right-0 top-full mt-2 w-60 p-2 bg-surface border border-border rounded-xl shadow-lg"
+                  className="absolute right-0 top-full mt-2 w-60 max-h-[75vh] overflow-y-auto p-2 bg-surface border border-border rounded-xl shadow-lg"
                 >
                   {navLinks
                     .filter(

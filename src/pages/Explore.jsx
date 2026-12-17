@@ -1,3 +1,5 @@
+import { EDITION } from '../data/editorial'
+import tools from '../data/tools.json'
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { SlidersHorizontal } from 'lucide-react'
@@ -15,9 +17,11 @@ export default function Explore({ onCompare, compareIds, onToggleFavorite, isFav
   const filters = useFilters(query ? results : null)
 
   const favoritesOnly = searchParams.get('favoritos') === '1'
+  const currentOnly = searchParams.get('edicion') === 'actual'
   const sort = searchParams.get('orden') || 'relevancia'
   const displayTools = filters.filtered
     .filter((tool) => !favoritesOnly || isFavorite?.(tool.id))
+    .filter((tool) => !currentOnly || tool.releaseReview?.date === EDITION.iso)
     .slice()
     .sort((a, b) => {
       if (sort === 'nombre') return a.name.localeCompare(b.name, 'es')
@@ -42,7 +46,7 @@ export default function Explore({ onCompare, compareIds, onToggleFavorite, isFav
           Explorar herramientas
         </h1>
         <p className="text-text-light mb-5">
-          Descubre entre más de 130 herramientas de IA la ideal para ti.
+          Busca entre {tools.length} herramientas o filtra las fichas revisadas el {EDITION.label}.
         </p>
         <div className="flex items-center gap-3">
           <SearchBar value={query} onChange={setQuery} />
@@ -66,6 +70,13 @@ export default function Explore({ onCompare, compareIds, onToggleFavorite, isFav
               {displayTools.length} herramienta{displayTools.length !== 1 ? 's' : ''}
             </p>
             <div className="flex flex-wrap gap-2 items-center">
+              <button
+                className={`filter-pill ${currentOnly ? 'selected' : ''}`}
+                aria-pressed={currentOnly}
+                onClick={() => setOption('edicion', currentOnly ? '' : 'actual')}
+              >
+                Edición {EDITION.short}
+              </button>
               <button
                 className={`filter-pill ${favoritesOnly ? 'selected' : ''}`}
                 aria-pressed={favoritesOnly}
@@ -94,6 +105,7 @@ export default function Explore({ onCompare, compareIds, onToggleFavorite, isFav
                 <ToolCard
                   key={tool.id}
                   tool={tool}
+                  showUpdate={currentOnly}
                   onCompare={onCompare}
                   isInCompare={compareIds.includes(tool.id)}
                   onToggleFavorite={onToggleFavorite}

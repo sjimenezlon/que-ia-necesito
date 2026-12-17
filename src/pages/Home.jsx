@@ -102,6 +102,16 @@ export default function Home({
         }}
       />
 
+      {(!query || /auditor[ií]a|contralor[ií]a|control fiscal|control interno|secop/i.test(query)) && (
+        <div className="max-w-6xl mx-auto px-4 mt-6">
+          <Link to="/sector-publico/auditoria" className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl px-5 py-4 bg-surface border border-border hover:border-primary no-underline text-text">
+            <Landmark size={22} aria-hidden="true" />
+            <strong>Auditoría pública en Colombia</strong>
+            <span className="text-sm text-text-light">Contratos, pagos, obras y planes de mejoramiento</span>
+            <span className="flex items-center gap-2 sm:ml-auto text-sm font-semibold">Practicar con datos <ArrowRight size={16} /></span>
+          </Link>
+        </div>
+      )}
       {!query && (
         <section
           className="learning-page max-w-6xl mx-auto px-4 pt-10"
@@ -279,14 +289,13 @@ export default function Home({
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="text-[10px] font-bold text-primary uppercase tracking-[0.13em] mb-1">
-                    Actualizado · noviembre 2026
+                    Nuevo · Auditoría pública
                   </div>
                   <h3 className="font-display font-bold text-text text-xl tracking-tight mb-2">
                     IA para el sector público
                   </h3>
                   <p className="text-sm text-text-light leading-relaxed">
-                    Ocho rutas con ejemplos editables, prompts por rol, novedades de 2026 y una
-                    ficha para preparar tu primer piloto.
+                    Ocho rutas por rol y cuatro ejercicios de auditoría para contralorías y equipos de control interno.
                   </p>
                   <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm mt-4">
                     Explorar la guía{' '}
@@ -374,8 +383,9 @@ export default function Home({
             ))}
           </div>
           <p className="lab-small">
-            Revisamos estas novedades y las fichas de ChatGPT, Claude y Make. Cada capítulo conserva
-            su propia fecha de revisión.
+            <Link to="/explorar?edicion=actual" className="action-text">
+              Ver las {tools.filter(t => t.releaseReview?.date === EDITION.iso).length} fichas de esta edición <ArrowRight size={16} />
+            </Link>
           </p>
         </section>
       )}

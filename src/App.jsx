@@ -15,6 +15,7 @@ import { useCompare } from './hooks/useCompare'
 import CompareDock from './components/CompareDock'
 import Examples from './pages/Examples'
 
+const Auditoria = lazy(() => import('./pages/Auditoria'))
 const SectorPublico = lazy(() => import('./pages/SectorPublico'))
 const Pymes = lazy(() => import('./pages/Pymes'))
 const Economia = lazy(() => import('./pages/Economia'))
@@ -106,6 +107,7 @@ export default function App() {
               </Suspense>
             }
           />
+          <Route path="/sector-publico/auditoria" element={<Suspense fallback={<ChapterFallback />}><Auditoria /></Suspense>} />
           <Route
             path="/sector-publico"
             element={

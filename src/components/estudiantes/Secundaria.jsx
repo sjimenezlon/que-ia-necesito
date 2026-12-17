@@ -432,7 +432,7 @@ export default function Secundaria() {
           <p className="text-sm text-text-light mt-6">
             ¿No sabes cuál? Describe tu tarea en el <Link to="/" className="text-primary font-semibold">buscador de inicio</Link> o
             explora las {''}
-            <Link to="/explorar" className="text-primary font-semibold">131 herramientas</Link>.
+            <Link to="/explorar" className="text-primary font-semibold">más de 130 herramientas</Link>.
           </p>
         </div>
       </section>

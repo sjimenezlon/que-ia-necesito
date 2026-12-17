@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 
 /* ══════════════════════════════════════════════════════════════════
-   Datos — herramientas de IA asiáticas, verificadas al 15 de diciembre de 2026.
+   Radar de herramientas de IA asiáticas, actualizado al 17 de diciembre de 2026.
    Precios y versiones cambian rápido: siempre confirmar en el sitio oficial.
    ══════════════════════════════════════════════════════════════════ */
 
@@ -19,6 +19,19 @@ const METRICS = [
 ]
 
 const LATEST_RELEASES = [
+  {
+    date: '15 dic 2026',
+    name: 'Kimi K3.1 Pro en GitHub Copilot',
+    company: 'Moonshot AI · China',
+    icon: Cpu,
+    color: 'text-primary',
+    bg: 'bg-primary/8',
+    tag: 'Programación · pago por uso',
+    title: 'Prueba Kimi desde el editor que ya usas',
+    body: 'GitHub incorporó Kimi K3.1 Pro a Copilot para planes Pro, Pro+, Max, Business y Enterprise con facturación por uso. GitHub lo aloja en Fireworks AI y cobra el consumo en créditos según las tarifas por token de Moonshot.',
+    use: 'Prueba una tarea con pruebas automatizadas y compara el costo y los errores con tu modelo habitual. Las suscripciones anuales que aún usan solicitudes premium quedan fuera.',
+    url: 'https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/',
+  },
   {
     date: '14 dic 2026',
     name: 'DeepSeek V4.1-Flash-1214',
@@ -135,19 +148,6 @@ const LATEST_RELEASES = [
     body: 'StepFun publicó entre el 30 de noviembre y el 1 de diciembre la versión final de Step 5, sucesor de la vista previa del 20 de septiembre: 600.000 millones de parámetros, 27.000 millones activos y un millón de tokens de contexto. Cuesta 1 dólar por millón de tokens de entrada y 2,70 de salida, lo mismo que la vista previa, y está en la plataforma de StepFun, Alibaba Bailian, Tencent TokenHub, OpenRouter, Qoder y TRAE. Artificial Analysis le da 40 puntos en su índice de inteligencia (la vista previa tenía 29), puesto 57 de 97, a 107 tokens por segundo. StepFun dice que gasta 36 % menos por tarea; esa cifra es suya. Lo que no está: pesos —en Hugging Face solo sigue la vista previa— y documentación oficial accesible al cierre.',
     use: 'Para agentes y tareas largas de texto cuando el precio manda: queda tres puntos por debajo de Qwen4-Max en la misma medición y la salida cuesta 40 % menos. Cautela: es un modelo cerrado de un laboratorio pequeño; pruébalo por OpenRouter con datos de prueba antes de montarle un flujo.',
     url: 'https://artificialanalysis.ai/models/step-5',
-  },
-  {
-    date: '30 nov 2026',
-    name: 'Control de exportación de robots',
-    company: 'Ministerio de Comercio · China',
-    icon: Landmark,
-    color: 'text-warm',
-    bg: 'bg-warm/8',
-    tag: 'Regulación · rige el 29-dic',
-    title: 'China exigirá licencia para exportar robots con patas y el software que los entrena',
-    body: 'El Ministerio de Comercio y la Aduana de China publicaron el 30 de noviembre el Anuncio n.º 63 de 2026, que rige desde el 29 de diciembre. Exportar robots con patas necesitará licencia si cumplen al menos una condición: pesar 80 kilos o más con batería, operar a más de 55 °C o a menos de −30 °C, llevar radio o comunicación satelital, o superar los 20 km/h. También entran las articulaciones de alto par, el sistema operativo del robot, la simulación y los «sistemas de adquisición de datos y entrenamiento de modelos», además de tecnologías como la mano diestra y la navegación en enjambre. La investigación básica queda excluida. Según CNBC, la acción de Unitree cayó más de 8 %; su R1, de menos de 30 kilos, queda fuera. El texto oficial se leyó por la transcripción de IT之家, no en el sitio del ministerio.',
-    use: 'Para universidades y empresas que planean comprar humanoides o cuadrúpedos chinos en 2027: pregunta al proveedor si el modelo cae en la lista y cuánto tarda la licencia. Es el espejo de la regla de chips de Estados Unidos: China también cierra lo que domina. Cautela: no se sabe si alcanza a los pesos de los modelos de acción ni con qué criterio se darán las licencias.',
-    url: 'https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html',
   },
 ]
 
@@ -781,7 +781,7 @@ export default function HerramientasAsiaticas() {
         <div className="relative max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-secondary/8 text-secondary px-4 py-1.5 rounded-full text-sm font-semibold mb-8 border border-secondary/10 shadow-sm">
             <Globe2 className="w-3.5 h-3.5" />
-            Capítulo especial · actualizado 15 dic 2026
+            Capítulo especial · actualizado 17 dic 2026
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-text leading-[1.05] tracking-tight mb-6">
             IA <span className="text-gradient-primary">asiática</span>
@@ -792,7 +792,7 @@ export default function HerramientasAsiaticas() {
             Mientras Occidente discute, Asia despliega. China convirtió la IA en una guerra de{' '}
             <span className="text-text font-semibold">precios y código abierto</span>; Corea, Japón e India construyen{' '}
             <span className="text-text font-semibold">modelos soberanos</span> en su propia lengua. Una guía práctica
-            —en español, verificada al 15 de diciembre de 2026— para saber qué existe, qué sirve y cómo usarlo desde Colombia.
+            en español, con radar al 17 de diciembre de 2026, para saber qué existe, qué sirve y cómo usarlo desde Colombia.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2 mb-10 text-sm">
@@ -882,19 +882,19 @@ export default function HerramientasAsiaticas() {
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 bg-accent/8 text-accent px-3 py-1 rounded-full text-xs font-semibold mb-3 border border-accent/10">
                   <Zap className="w-3 h-3" />
-                  Radar de lanzamientos · corte 15 dic 2026
+                  Radar de lanzamientos · corte 17 dic 2026
                 </div>
                 <h2 className="text-2xl md:text-4xl font-bold text-text tracking-tight mb-2">
                   Lo nuevo que sí cambia el mapa
                 </h2>
                 <p className="text-sm md:text-base text-text-light leading-relaxed">
-                  Diez lanzamientos recientes, contrastados con las publicaciones oficiales de cada laboratorio.
+                  Diez novedades con sus fuentes y condiciones de acceso.
                   Aquí importa menos el anuncio y más la capacidad nueva, su acceso real y el trabajo que permite hacer.
                 </p>
               </div>
               <div className="shrink-0 inline-flex items-center gap-2 text-xs text-text-lighter bg-bg border border-border rounded-xl px-3 py-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                Fuentes primarias enlazadas
+                Fuentes enlazadas
               </div>
             </div>
 

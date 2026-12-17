@@ -138,12 +138,13 @@ export default function ToolDetail({ tool, onToggleFavorite, isFavorite, onCompa
           />
         </div>
 
-        <p className="text-text-light leading-relaxed mb-8">{tool.fullDescription}</p>
+        {tool.fullDescription.length > 1100 && <p className="text-text-light mb-5">{tool.shortDescription}</p>}
         {tool.releaseReview && (
           <div className="border-l-2 border-primary/30 pl-4 mb-8 text-sm text-text-light">
             <p className="font-semibold mb-2">
               Novedades revisadas el <time dateTime={tool.releaseReview.date}>{tool.releaseReview.label}</time>
             </p>
+            {tool.releaseReview.summary && <p className="mb-3 leading-relaxed text-text">{tool.releaseReview.summary}</p>}
             <ul className="space-y-1">
               {tool.releaseReview.sources.map((source) => (
                 <li key={source.url}>
@@ -154,6 +155,19 @@ export default function ToolDetail({ tool, onToggleFavorite, isFavorite, onCompa
               ))}
             </ul>
           </div>
+        )}
+        {tool.id === 'mindbridge' && (
+          <Link className="action-text mb-4" to="/sector-publico/auditoria?caso=pagos">
+            Practicar con pagos ficticios <ArrowRight size={16} />
+          </Link>
+        )}
+        {tool.fullDescription.length > 1100 ? (
+          <details className="mb-8 text-text-light leading-relaxed" key={tool.id}>
+            <summary className="cursor-pointer font-semibold text-text">Descripción completa e historial de cambios</summary>
+            <p className="mt-3">{tool.fullDescription}</p>
+          </details>
+        ) : (
+          <p className="text-text-light leading-relaxed mb-8">{tool.fullDescription}</p>
         )}
 
         {examples.length > 0 && (

@@ -66,6 +66,7 @@ export default function ToolCard({
   tool,
   onCompare,
   isInCompare = false,
+  showUpdate = false,
   onToggleFavorite,
   isFavorite,
 }) {
@@ -120,7 +121,7 @@ export default function ToolCard({
         </div>
       </div>
 
-      <p className="text-text-light text-sm leading-relaxed mb-4 flex-1">{tool.shortDescription}</p>
+      <p className="text-text-light text-sm leading-relaxed mb-4 flex-1">{showUpdate && tool.releaseReview?.summary ? tool.releaseReview.summary : tool.shortDescription}</p>
 
       <div className="flex items-center justify-between mb-3">
         <div className="flex items-center gap-0.5" aria-label={`Calificación: ${tool.rating} de 5`}>

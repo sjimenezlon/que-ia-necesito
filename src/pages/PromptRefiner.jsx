@@ -11,9 +11,9 @@ import ToneStyleStep from '../components/prompt-refiner/ToneStyleStep'
 import FormatStep from '../components/prompt-refiner/FormatStep'
 import ConstraintsStep from '../components/prompt-refiner/ConstraintsStep'
 import GeneratedPrompt from '../components/prompt-refiner/GeneratedPrompt'
-import { updates } from '../data/editorial'
+import { EDITION, updates } from '../data/editorial'
 
-const UPDATED_AT = '15 de diciembre de 2026'
+const UPDATED_AT = EDITION.label
 
 const DOMAINS = [
   { id: 'artes', label: 'Artes', icon: Palette, desc: 'Creación artística, visual, musical, literaria y escénica.', color: 'bg-red-50 text-red-600 border-red-200' },
@@ -179,7 +179,7 @@ const DOMAIN_DATA = {
       { title: 'Abogado de contratación', desc: 'Especialista en Ley 80, 1150, Decreto 1082 y documentos tipo CCE.' },
       { title: 'Servidor de ventanilla PQRSD', desc: 'Enfocado en atención ciudadana con tono institucional y Ley 1755.' },
       { title: 'Analista de planeación / PDT', desc: 'Diagnóstico territorial con DANE, SISBEN, ECV y Terridata.' },
-      { title: 'Auditor / Control interno', desc: 'Revisión 100% de transacciones y trazabilidad bajo MECI.' },
+      { title: 'Auditor / Control interno', desc: 'Contrasta pagos con soportes, documenta excepciones y pide evidencia antes de concluir.' },
       { title: 'Comunicador institucional', desc: 'Piezas para GOV.CO y redes en lenguaje claro y plurilingüe.' },
       { title: 'Asesor de política pública', desc: 'AIR, líneas jurisprudenciales y benchmark OCDE.' },
       { title: 'Líder de GovTech', desc: 'RAG, chatbots ciudadanos, integración con Orfeo/SAIA/GOV.CO.' },
@@ -202,7 +202,7 @@ const CLARITIES = [
     kicker: 'Claridad 1 · Ya razonan solos',
     body: (
       <>
-        Claude Opus 5.5, GPT-6, Gemini y Kimi K3 piensan paso a paso por cuenta propia y traen su propio control de
+        Claude Opus 5.5, GPT-6, Gemini y Kimi K3.1 Pro piensan paso a paso por cuenta propia y traen su propio control de
         esfuerzo. <span className="font-semibold">Escribir «piensa paso a paso» hoy estorba más de lo que ayuda</span>:
         en vez de dictarle el razonamiento, dale un encargo claro y súbele el esfuerzo si la tarea lo pide.
       </>
@@ -244,6 +244,11 @@ const CLARITIES = [
 ]
 
 const MODEL_SNAPSHOT = [
+  {
+    name: 'Gemini Live 1 y Duplex 1',
+    house: 'Google · 16 dic 2026',
+    note: 'Disponibles para desarrolladores en AI Studio y Live Interactions. Prueba Duplex con una demostración ficticia en video y pide que actualice su explicación mientras cambias de paso.',
+  },
   {
     name: 'GPT-6.3 Astra',
     house: 'OpenAI · 11 dic 2026',

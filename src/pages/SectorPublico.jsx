@@ -421,6 +421,10 @@ export default function SectorPublico() {
               Encontrar mi caso de uso
               <ArrowRight size={17} aria-hidden="true" />
             </a>
+            <Link className="action-text" to="/sector-publico/auditoria">
+              Auditoría pública · 4 ejercicios
+              <ArrowRight size={15} aria-hidden="true" />
+            </Link>
             <a className="action-text" href="#tablero">
               Hacer un tablero con datos públicos
               <ArrowRight size={15} aria-hidden="true" />
@@ -437,7 +441,7 @@ export default function SectorPublico() {
             </a>
             <span>profesor de la Universidad EAFIT</span>
             <span>
-              Revisión: <time dateTime={REVIEW_DATE_ISO}>{REVIEW_DATE}</time>
+              Guía general: <time dateTime={REVIEW_DATE_ISO}>{REVIEW_DATE}</time>
             </span>
           </div>
         </div>
@@ -490,6 +494,7 @@ export default function SectorPublico() {
       </header>
 
       <nav className="public-chapter-nav" aria-label="Contenido del capítulo">
+        <Link to="/sector-publico/auditoria">Auditoría pública</Link>
         <a href="#roles">Casos y prompts</a>
         <a href="#novedades">Novedades 2026</a>
         <a href="#madurez">Preparar un piloto</a>

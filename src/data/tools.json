@@ -75,11 +75,12 @@
     ],
     "bestFor": "Ideal para resolver dudas, redactar textos y aprender de todo",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "OpenAI empezó a habilitar el correo de los dots en Plus el 15 de diciembre. Si ya tienes acceso, puedes reenviar una cotización al asistente para compararla con una factura. Comprueba destinatarios y permisos antes de autorizar envíos.",
       "sources": [
         {
-          "title": "OpenAI · notas de versión de ChatGPT",
+          "title": "OpenAI · Correo de los dots",
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         },
         {
@@ -166,11 +167,12 @@
     ],
     "bestFor": "Ideal para análisis profundo de documentos largos y programación",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Desde el 16 de diciembre, Claude para Word reúne las modificaciones propuestas en una lista. Puedes revisar cada cambio contra el original. En PowerPoint prepara varias diapositivas en paralelo.",
       "sources": [
         {
-          "title": "Anthropic · changelog de Claude",
+          "title": "Anthropic · Claude para Microsoft 365",
           "url": "https://claude.com/changelog"
         },
         {
@@ -251,9 +253,14 @@
     ],
     "bestFor": "Ideal para búsquedas actualizadas e integración con Google",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "El 16 de diciembre Google presentó Gemini Live 1 y Live Duplex 1 para desarrolladores en AI Studio y la API Live Interactions. Duplex puede seguir escuchando y viendo video mientras habla. La disponibilidad en la aplicación de consumo se gestiona por separado.",
       "sources": [
+        {
+          "title": "Google · Gemini Live 1 y Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
         {
           "title": "Google · notas de versión de Gemini",
           "url": "https://gemini.google/release-notes/"
@@ -1195,9 +1202,14 @@
     ],
     "bestFor": "Ideal para equipos que ya usan Notion y quieren IA integrada",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "El 16 de diciembre Notion abrió la beta de Custom Blocks. Pídele al agente una vista interactiva de tu base de proyectos y contrasta las cifras con los registros originales.",
       "sources": [
+        {
+          "title": "Notion · Custom Blocks",
+          "url": "https://www.notion.com/releases"
+        },
         {
           "title": "Notion · créditos",
           "url": "https://www.notion.com/help/notion-credits-dashboard"
@@ -2957,7 +2969,7 @@
     "difficulty": 2,
     "rating": 5,
     "shortDescription": "Asistente de programación de GitHub, hoy multimodelo, integrado en tu editor.",
-    "fullDescription": "GitHub Copilot es el asistente de programación con IA más utilizado del mundo. Se integra en VS Code, Visual Studio, JetBrains, Xcode, Eclipse, la terminal y github.com. Su diferencial es el catálogo de modelos —Claude Fable 5.1, Opus 5.5, Sonnet 5.5 y Haiku 5.5; GPT-6 Astra, Sol y Luna; GPT-6.1 Sol y Terra; Gemini 3.8 Flash y 4 Argon; Grok 4.7, Kimi K3 y modelos de pesos abiertos—: los más recientes se cobran a precio de lista del proveedor sobre una bolsa de créditos mensuales en dólares cuyo exceso se factura aparte. El 28 de octubre de 2026, en Universe, HydraFusion salió de vista previa como Copilot Fusion, en todos los planes: reparte cada tarea entre uno o varios modelos según el nivel de esfuerzo que elijas —hay un Fusion Max— y cobra cada modelo a su tarifa normal, con un 30 % de descuento temporal para planes pagos. El mismo día llegaron la app de Copilot con proyectos que ponen agentes en varios repositorios a la vez, automatizaciones que aprenden de sus resultados y una revisión de código Max, y GitHub Enterprise pasó a incluir Copilot cobrado por consumo contra el presupuesto de la empresa (por ahora vía ventas); sin licencia Enterprise, Copilot Standalone cuesta USD 10 por usuario al mes. Ojo: el 16 de noviembre de 2026 se retiran Claude Opus 4.8 (salvo suscriptores individuales con plan anual), Claude Opus 5 y GPT-5.6 Terra, con Opus 5.5, GPT-6.1 Sol o GPT-6 Luna como reemplazos sugeridos. Para Business y Enterprise, desde el 22 de octubre de 2026 las funciones generales no configuradas por el administrador quedan activadas por defecto. En la primera semana de noviembre de 2026 llegó a JetBrains Air (3) y al asistente de código de Xcode (4), y @GitHub en Slack y Teams pasó a disponibilidad general (6). Corrección: Claude Fable 5.2 sí llegó a Copilot el mismo 9 de noviembre, en Pro+, Max, Business y Enterprise, cobrado a precio de lista por uso; en Business y Enterprise el administrador debe activarlo. Del 10 al 18 de noviembre de 2026 se sumaron Gemini 4 Carbon, Hydrogen y Neon, GPT-6.2 Astra y Sol (17) y MAI Code 2; su versión Flash está también en los planes Free y Student. El 16 se retiraron Claude Opus 4.8 y Opus 5 (usa Opus 5.5) y GPT-5.6 Terra, y el 14 de diciembre salen Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y Kimi K3: si los fijaste en tus flujos, cámbialos antes. Ojo si administras una organización: desde el 30 de diciembre de 2026 las revisiones de código de Copilot se cobrarán por defecto a la organización dueña del repositorio y no al cupo de cada miembro (Business y Enterprise); para conservar el cobro actual hay que elegir «Member» antes de esa fecha. Desde el 30 de noviembre de 2026 Claude Opus 4.8 (fast) salió de Copilot. La revisión de código puede escanear dependencias vulnerables y licencias inusuales desde el 3 de diciembre (vista previa, apagada por defecto y con créditos extra) y filtra comentarios por gravedad desde el 9. Desde el 9 la app de Copilot crea y edita archivos de Word, Excel y PowerPoint en vista previa. El cobro de las revisiones a la organización desde el 30 de diciembre sigue en pie. El 10 de diciembre la generación de imágenes (GPT Image 2.5 Flare) quedó disponible para todos en Pro, Pro+, Business y Enterprise, con créditos aparte y marca de agua opcional, y el 11 llegó GPT-6.3 Astra a Pro+, Max, Business y Enterprise, cobrado a precio del proveedor. GitHub había anunciado para el 14 de diciembre el retiro de Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y Kimi K3, pero al 15 su documentación todavía los muestra: cambia ya a sus reemplazos (Fable 5.2, Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon y Grok 4.7). MAI-Code-1.1-Flash en la nube se retira el 18 de diciembre.",
+    "fullDescription": "GitHub Copilot es el asistente de programación con IA más utilizado del mundo. Se integra en VS Code, Visual Studio, JetBrains, Xcode, Eclipse, la terminal y github.com. Su diferencial es el catálogo de modelos —Claude Fable 5.1, Opus 5.5, Sonnet 5.5 y Haiku 5.5; GPT-6 Astra, Sol y Luna; GPT-6.1 Sol y Terra; Gemini 3.8 Flash y 4 Argon; Grok 4.7, Kimi K3 y modelos de pesos abiertos—: los más recientes se cobran a precio de lista del proveedor sobre una bolsa de créditos mensuales en dólares cuyo exceso se factura aparte. El 28 de octubre de 2026, en Universe, HydraFusion salió de vista previa como Copilot Fusion, en todos los planes: reparte cada tarea entre uno o varios modelos según el nivel de esfuerzo que elijas —hay un Fusion Max— y cobra cada modelo a su tarifa normal, con un 30 % de descuento temporal para planes pagos. El mismo día llegaron la app de Copilot con proyectos que ponen agentes en varios repositorios a la vez, automatizaciones que aprenden de sus resultados y una revisión de código Max, y GitHub Enterprise pasó a incluir Copilot cobrado por consumo contra el presupuesto de la empresa (por ahora vía ventas); sin licencia Enterprise, Copilot Standalone cuesta USD 10 por usuario al mes. Ojo: el 16 de noviembre de 2026 se retiran Claude Opus 4.8 (salvo suscriptores individuales con plan anual), Claude Opus 5 y GPT-5.6 Terra, con Opus 5.5, GPT-6.1 Sol o GPT-6 Luna como reemplazos sugeridos. Para Business y Enterprise, desde el 22 de octubre de 2026 las funciones generales no configuradas por el administrador quedan activadas por defecto. En la primera semana de noviembre de 2026 llegó a JetBrains Air (3) y al asistente de código de Xcode (4), y @GitHub en Slack y Teams pasó a disponibilidad general (6). Corrección: Claude Fable 5.2 sí llegó a Copilot el mismo 9 de noviembre, en Pro+, Max, Business y Enterprise, cobrado a precio de lista por uso; en Business y Enterprise el administrador debe activarlo. Del 10 al 18 de noviembre de 2026 se sumaron Gemini 4 Carbon, Hydrogen y Neon, GPT-6.2 Astra y Sol (17) y MAI Code 2; su versión Flash está también en los planes Free y Student. El 16 se retiraron Claude Opus 4.8 y Opus 5 (usa Opus 5.5) y GPT-5.6 Terra, y el 14 de diciembre salen Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y Kimi K3: si los fijaste en tus flujos, cámbialos antes. Ojo si administras una organización: desde el 30 de diciembre de 2026 las revisiones de código de Copilot se cobrarán por defecto a la organización dueña del repositorio y no al cupo de cada miembro (Business y Enterprise); para conservar el cobro actual hay que elegir «Member» antes de esa fecha. Desde el 30 de noviembre de 2026 Claude Opus 4.8 (fast) salió de Copilot. La revisión de código puede escanear dependencias vulnerables y licencias inusuales desde el 3 de diciembre (vista previa, apagada por defecto y con créditos extra) y filtra comentarios por gravedad desde el 9. Desde el 9 la app de Copilot crea y edita archivos de Word, Excel y PowerPoint en vista previa. El cobro de las revisiones a la organización desde el 30 de diciembre sigue en pie. El 10 de diciembre la generación de imágenes (GPT Image 2.5 Flare) quedó disponible para todos en Pro, Pro+, Business y Enterprise, con créditos aparte y marca de agua opcional, y el 11 llegó GPT-6.3 Astra a Pro+, Max, Business y Enterprise, cobrado a precio del proveedor.",
     "useCases": [
       "Autocompletar código mientras programas",
       "Generar funciones completas a partir de comentarios",
@@ -3011,9 +3023,18 @@
     ],
     "bestFor": "Ideal para programadores que quieren autocompletado inteligente",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "El 14 de diciembre GitHub retiró Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon y Grok 4.6 de la mayoría de las funciones. Haiku 4.5 sigue en suscripciones individuales anuales. Kimi K3 se retira el 18. Desde el 16, Xcode 27.3 integra Copilot en todos los planes.",
       "sources": [
+        {
+          "title": "GitHub · Modelos y reemplazos",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+        },
+        {
+          "title": "GitHub · Copilot en Xcode",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+        },
         {
           "title": "GitHub · GPT-6.3 Astra en Copilot",
           "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
@@ -3021,10 +3042,6 @@
         {
           "title": "GitHub · generación de imágenes en Copilot",
           "url": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/"
-        },
-        {
-          "title": "GitHub · retiro de modelos en diciembre",
-          "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/"
         },
         {
           "title": "GitHub · cobro de revisiones a la organización",
@@ -3258,11 +3275,12 @@
     ],
     "bestFor": "Ideal para desarrolladores que quieren un agente de código en terminal",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "La versión 2.1.349 introdujo suscripciones opcionales a eventos de servidores MCP en beta para Pro, Max y Ultra. La 2.1.351 del 16 de diciembre incluye correcciones de estabilidad.",
       "sources": [
         {
-          "title": "Anthropic · versiones de Claude Code",
+          "title": "Anthropic · Claude Code",
           "url": "https://github.com/anthropics/claude-code/releases"
         }
       ]
@@ -5903,9 +5921,18 @@
     ],
     "bestFor": "Ideal para crear vectores, iconos y gráficos de marca",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "El 17 de diciembre Recraft publicó ejemplos para reproducir en Studio con PixVerse V7 y Kling 4.5 Preview. Usa un mismo encuadre y compara si ambos conservan los objetos entre planos.",
       "sources": [
+        {
+          "title": "Recraft · PixVerse V7",
+          "url": "https://www.recraft.ai/blog/pixverse-v7"
+        },
+        {
+          "title": "Recraft · Kling 4.5 Preview",
+          "url": "https://www.recraft.ai/blog/kling-4-5-preview"
+        },
         {
           "title": "Free AI Image Generator Online (Recraft)",
           "url": "https://www.recraft.ai/ai-image-generator"
@@ -6241,7 +6268,7 @@
     "pricingDetail": "Gratis en kimi.com (con límites). API (platform.kimi.ai): K3.1 Pro a USD 2,00 de entrada (0,20 con acierto de caché) y 10,00 de salida por millón de tokens; la variante Highspeed, USD 4,00/20,00",
     "difficulty": 2,
     "rating": 5,
-    "shortDescription": "Asistente agéntico de Moonshot AI; K3.1 Pro (octubre 2026) es su modelo de clase 3 billones con 1M de contexto, más barato que K3 y con pesos prometidos para noviembre.",
+    "shortDescription": "Asistente de Moonshot AI con Kimi K3.1 Pro, modelo de pesos abiertos para tareas largas y programación.",
     "fullDescription": "Kimi es el asistente de Moonshot AI. Su versión K3 (julio de 2026) es un modelo MoE de 2,8 billones de parámetros —el más grande publicado con pesos abiertos hasta ahora—, con ventana de 1.048.576 tokens y comprensión visual nativa; sus pesos salieron el 27 de julio bajo licencia MIT, sin letra pequeña. Ideal para expedientes voluminosos, investigación normativa y tareas que exigen analizar cientos de documentos sin perder el hilo. El 23 de octubre de 2026 Moonshot lanzó Kimi K3.1 Pro, el primero de la serie K3.1: un post-entrenamiento de K3 —«de clase 3 billones», sin cifra exacta— que conserva el millón de tokens de contexto, mejora en programación, creación 3D e investigación financiera según la empresa, y baja el precio de la API a 2 y 10 dólares por millón de tokens de entrada y salida (K3 costaba 3 y 15). Hay una variante Highspeed al doble de precio y dos o tres veces más rápida. Los pesos no salieron con el modelo: Moonshot promete publicarlos para el 4 de noviembre y al cierre de octubre en Hugging Face el único K3 sigue siendo Kimi-K3. Evaluadores independientes (Artificial Analysis) lo ubican cuarto en su índice general. En paralelo sigue K2.8 Preview (septiembre), un modelo intermedio, multimodal y cerrado que lleva el millón de tokens a todos los planes de Kimi Code. El contexto importa: Anthropic (10 de septiembre) y OpenAI (30 de septiembre) acusaron a Moonshot de usar miles de cuentas falsas para extraer el razonamiento de sus modelos —son señalamientos de competidores, no hechos probados—, el regulador chino de internet (CAC) le abrió una investigación por seguridad de datos el 22 de septiembre, todavía sin resolución, y en octubre la prensa reportó una investigación interna por una manipulación del modelo y el fin de las conversaciones con Bank of America para su salida a bolsa, sin comunicado de la empresa. El 2 de noviembre de 2026, dos días antes de lo prometido, Moonshot publicó en Hugging Face los pesos de Kimi K3.1 Pro: 2,8 billones de parámetros, 104.000 millones activos y un millón de tokens de contexto, con una licencia propia tipo MIT que exige un acuerdo aparte a quien lo venda como servicio y facture más de USD 20 millones al año. El 8 de diciembre de 2026 el Instituto de Seguridad de IA del Reino Unido publicó que Kimi K3.1 Pro rinde como Claude Mythos 5 en ataques de red simulados y no rechazó ninguna tarea cibernética: es el primer modelo abierto que llega a ese nivel. Kimi K4 sigue sin anuncio.",
     "useCases": [
       "Analizar expedientes de licitación completos (pliego, adendas, ofertas, evaluación)",
@@ -6301,9 +6328,14 @@
     ],
     "bestFor": "Ideal para analizar expedientes largos y tareas agénticas de varios pasos",
     "releaseReview": {
-      "date": "2026-12-10",
-      "label": "10 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Kimi K3.1 Pro llegó a GitHub Copilot el 15 de diciembre. Busca el modelo en el selector si tienes facturación por uso. Las suscripciones anuales que todavía usan solicitudes premium quedan fuera.",
       "sources": [
+        {
+          "title": "GitHub · Acceso y facturación de Kimi K3.1 Pro",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+        },
         {
           "title": "AISI · Kimi K3.1 Pro y Claude Mythos 5",
           "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
@@ -6570,7 +6602,7 @@
     "pricingDetail": "Gratis con créditos diarios. Standard: $6.99/mes. Pro: $25.99/mes. Premier: $64.99/mes. Ultra: $127.99/mes",
     "difficulty": 2,
     "rating": 4,
-    "shortDescription": "Generador de video chino; Kling 4.0 (octubre 2026) genera hasta 30 segundos por toma, en 4K, con fotogramas clave y referencias.",
+    "shortDescription": "Genera video a partir de texto e imágenes. Kling 4.5 Preview incluye un modo de borrador a 480p.",
     "fullDescription": "Kling AI, desarrollado por Kuaishou, es uno de los generadores de video más accesibles del mercado y el más usado del mundo en su categoría. Permite clips largos, control preciso de personajes y precios bajos frente a sus rivales occidentales. Su versión vigente es Kling 3.0, con 4K real hasta 60 cuadros por segundo, audio nativo y guion gráfico de varios planos. A finales de septiembre anunció Kling 4.0 —clips de 3 a 30 segundos, hasta 10 fotogramas clave y 15 referencias, 4K con HDR de 10 bits «próximamente»— y a mediados de octubre abrió el modelo completo en la app; la variante Flash (720p, 3 a 20 segundos) había llegado antes a los suscriptores Ultra. Su API también quedó «oficialmente abierta», pero con letra pequeña: hay que comprar el paquete de recursos «Flagship» o pasar por un gerente de cuenta, y Kuaishou no ha publicado el precio por segundo; los intermediarios cobran entre 0,11 y 0,24 dólares por segundo. En septiembre de 2026 hubo un movimiento que dice mucho del momento: el fondo estatal chino de inteligencia artificial compró cerca del 1,14 % de la unidad de Kling —recién escindida de Kuaishou— por 1.400 millones de yuanes. El video generativo dejó de ser un producto de consumo para volverse activo estratégico. Desde el 18 de noviembre de 2026 Kling también genera imágenes con Kling Image 4.0: 8K nativo, hasta 2.000 caracteres de texto dentro de la imagen en siete idiomas, entre ellos el español, y hasta 10 imágenes coherentes por instrucción. Está en Kling Creative Studio para todos y por API para empresas, sin precio publicado. El 14 de diciembre llegó Kling 4.5 Preview para suscriptores de todo el mundo, por web, MCP y API: clips de 3 a 45 segundos de una vez en 1080p, y un modo Borrador a 480p, más barato, para probar antes de gastar en la versión final. No se publicó el precio en créditos.",
     "useCases": [
       "Clips largos para YouTube y TikTok",
@@ -6623,9 +6655,14 @@
     ],
     "bestFor": "Ideal para clips largos con personajes consistentes a precio accesible",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Recraft documentó el 17 de diciembre cómo probar Kling 4.5 Preview en su estudio. Su guía incluye las instrucciones de una toma de seis segundos, un borrador a 480p y una toma de veinte segundos.",
       "sources": [
+        {
+          "title": "Recraft · Pruebas con Kling 4.5 Preview",
+          "url": "https://www.recraft.ai/blog/kling-4-5-preview"
+        },
         {
           "title": "Kling · comunicado vía Media OutReach",
           "url": "https://alvinology.com/media-outreach/2026/12/14/508146/kling-ai-launches-kling-4-5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators/"
@@ -6700,11 +6737,12 @@
     ],
     "bestFor": "Ideal para crear apps web completas desde texto sin saber programar",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "El 17 de diciembre Lovable habilitó modelos de retención extendida en espacios Enterprise sin una elección previa. Sus proveedores pueden conservar instrucciones y respuestas hasta 30 días. Antes de usar datos institucionales revisa Admin → Privacy & security.",
       "sources": [
         {
-          "title": "Lovable · changelog",
+          "title": "Lovable · Retención de datos",
           "url": "https://docs.lovable.dev/changelog"
         }
       ]
@@ -7477,26 +7515,23 @@
     "pricingDetail": "Empresarial a medida (no público, sin plan gratis)",
     "difficulty": 3,
     "rating": 4,
-    "shortDescription": "IA de auditoría y detección de fraude financiero — analiza el 100% de transacciones, no muestras.",
-    "fullDescription": "MindBridge es una plataforma canadiense de auditoría asistida por IA usada por firmas Big 4 y organismos gubernamentales. Analiza el 100% de las transacciones (vs. muestreos tradicionales) aplicando más de 30 algoritmos para detectar anomalías, patrones de fraude, errores contables y riesgos de cumplimiento en ERPs como SAP, Oracle, NetSuite.",
+    "shortDescription": "Prioriza transacciones para revisión de auditoría mediante indicadores de riesgo.",
+    "fullDescription": "MindBridge aplica pruebas sobre los registros financieros que importas. En el libro mayor, combina los resultados según el peso de cada control configurado. Antes de interpretar la puntuación, comprueba que el archivo incluya el periodo completo y concilia los totales con la fuente.",
     "useCases": [
-      "Auditoría interna con cobertura 100%",
-      "Detección de fraude en cuentas por pagar",
-      "Análisis forense de transacciones históricas",
-      "Cumplimiento SOX y NIIF",
-      "Revisión de proveedores en contratación pública"
+      "Priorizar comprobantes para auditoría interna",
+      "Revisar anomalías en cuentas por pagar",
+      "Analizar movimientos contables por periodo"
     ],
     "howToStart": [
-      "Agenda demo con MindBridge Sales",
-      "Conecta tus datos contables (export CSV o conector ERP)",
-      "MindBridge aplica 30+ algoritmos y puntúa riesgos",
-      "Auditor revisa las transacciones marcadas de alto riesgo"
+      "Solicita acceso institucional y autorización para los datos.",
+      "Concilia las filas y los totales con el libro mayor.",
+      "Documenta las pruebas y sus ponderaciones.",
+      "Solicita soportes y revisa también una muestra de bajo riesgo."
     ],
-    "proTip": "Úsalo como primera pasada antes de auditoría tradicional — llegas al trabajo de campo con las transacciones de alto riesgo ya identificadas.",
+    "proTip": "Guarda la versión de las reglas y explica qué indicador motivó cada selección.",
     "pros": [
-      "Cobertura 100% vs. muestreo",
-      "Muchos algoritmos integrados",
-      "Estándar internacional para auditoría"
+      "Permite priorizar transacciones",
+      "Combina varias pruebas configurables"
     ],
     "cons": [
       "Curva de aprendizaje para auditores",
@@ -7529,14 +7564,15 @@
       "finanzas-analisis",
       "datos-analizar"
     ],
-    "bestFor": "Ideal para firmas de auditoría y departamentos de control interno que necesitan cobertura total",
+    "bestFor": "Equipos de auditoría financiera y control interno.",
     "releaseReview": {
-      "date": "2026-11-01",
-      "label": "1 de noviembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Una puntuación alta orienta la selección de movimientos. Revisa qué controles se activaron y con qué peso. Para concluir si existe un error o fraude necesitas evidencia adicional.",
       "sources": [
         {
-          "title": "MindBridge Blog",
-          "url": "https://www.mindbridge.ai/blog/"
+          "title": "MindBridge · Cómo interpretar la puntuación",
+          "url": "https://support.mindbridge.ai/hc/en-us/articles/360055739874-MindBridge-score"
         }
       ]
     }
@@ -8229,7 +8265,7 @@
     "pricingDetail": "Incluido en planes ChatGPT: Plus $20/mes, Pro $100 o $200/mes, y en Business y Enterprise",
     "difficulty": 2,
     "rating": 5,
-    "shortDescription": "Agente de código de OpenAI (terminal, apps y nube) con GPT-6 Astra, GPT-6.1 Sol y Terra y GPT-6 Luna.",
+    "shortDescription": "Agente de programación de OpenAI para terminal, aplicaciones y nube, con GPT-6.3 Astra en cuentas compatibles.",
     "fullDescription": "OpenAI Codex es el agente de programación de OpenAI, en terminal, aplicaciones de escritorio (Mac y Windows) y nube. Ejecuta tareas de código de forma autónoma: entiende tu repositorio, modifica archivos, corre comandos y propone cambios. El modelo por defecto del CLI es GPT-6.1 Sol desde la versión 0.159.1 (29 de septiembre de 2026); GPT-6 Astra sigue disponible en Plus, Pro, Business y Enterprise, y GPT-5.5 se retiró de Codex el 14 de octubre de 2026 para quienes inician sesión con ChatGPT (la API no cambia). El 26 de octubre de 2026 entró GPT-6.1 Terra —rápido y barato: USD 1 por millón de tokens de entrada y USD 5 de salida en la API, con lectura de imágenes y uso del computador— en Codex y ChatGPT Work para Plus, Pro, Business, Enterprise y Edu; se elige bajo «Advanced» y no está en el chat normal. En octubre llegó el modo Ultrafast de GPT-6.1 Sol a Codex y ChatGPT Work (8 de octubre; Pro de USD 500 y planes Enterprise y Edu elegibles, apagado por defecto en Enterprise) y, en beta para Pro personal, sugerencias del siguiente mensaje que se aceptan con Tab (9 de octubre). El CLI siguió a ritmo semanal (0.163 a 0.166, del 15 al 29 de octubre): corrección al modelo a mitad de respuesta, un /config con buscador, diez instrucciones reutilizables en /presets, Vertex AI de Google Cloud como proveedor, cambio del esfuerzo de razonamiento durante la conversación y búsqueda en la transcripción con el teclado. El 17 de noviembre de 2026 llegaron a Codex GPT-6.2 Astra y GPT-6.2 Sol, y desde la versión 0.171.0 del CLI (20 de noviembre) Sol es el modelo por defecto. El CLI 0.172.0 (24 de noviembre) abre conversaciones guardadas desde un enlace, completa con Tab los argumentos de los comandos y deja asignar un revisor de aprobaciones por herramienta; la app de escritorio (23 de noviembre) abre archivos CSV como tabla. Entre el 1 y el 8 de diciembre de 2026 salieron las versiones 0.173 a 0.175 del CLI: las tareas en la nube se abren desde la terminal con codex --cloud (y desde scripts con codex exec --cloud), un solo panel muestra tareas locales y en la nube, y /status enseña el uso y los límites en vivo. Ojo si tienes scripts: la 0.175 retiró los comandos codex cloud y codex apply. Desde la versión 0.177.3 de la CLI (11 de diciembre), GPT-6.3 Astra es el modelo por defecto, también en Amazon Bedrock y Google Vertex AI. La 0.176 (10-dic) vuelve a pedirte las aprobaciones por defecto y la 0.177 suma los plugins de ChatGPT con /plugins.",
     "useCases": [
       "Implementar funciones de principio a fin",
@@ -8282,9 +8318,14 @@
     ],
     "bestFor": "Ideal para programadores que ya pagan ChatGPT y quieren un agente de código autónomo",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "La CLI 0.178.0 del 15 de diciembre permite iniciar /goal sin argumentos y enviar después la tarea en chats compatibles. Usa /persistent para activar o desactivar el modo persistente.",
       "sources": [
+        {
+          "title": "OpenAI · Codex CLI",
+          "url": "https://developers.openai.com/codex/changelog/"
+        },
         {
           "title": "OpenAI · versiones de Codex",
           "url": "https://github.com/openai/codex/releases"
@@ -8426,11 +8467,12 @@
     ],
     "bestFor": "Ideal para equipos que quieren planear la spec antes de dejar que la IA programe",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "En Kiro CLI 3.11.1, del 16 de diciembre, Alt+O abre en el navegador la última vista que ofrece una herramienta MCP en una sesión interactiva V3. Usa solo servidores de confianza.",
       "sources": [
         {
-          "title": "Kiro · changelog",
+          "title": "Kiro · Cambios de la CLI",
           "url": "https://kiro.dev/changelog/"
         }
       ]
@@ -8497,11 +8539,12 @@
     ],
     "bestFor": "Ideal para delegar tareas de programación completas a un agente autónomo",
     "releaseReview": {
-      "date": "2026-12-10",
-      "label": "10 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Desde el 16 de diciembre puedes revisar la secuencia de capturas en la pestaña Computer y reabrir una sesión detenida con un mensaje. En Enterprise, los cambios a la lista de IP permitidas dejan registro de auditoría.",
       "sources": [
         {
-          "title": "Devin · release notes",
+          "title": "Devin · Sesiones y controles de empresa",
           "url": "https://docs.devin.ai/release-notes/overview"
         },
         {
@@ -8523,8 +8566,8 @@
     "pricingDetail": "Autohospedado (Community) gratis y de código abierto, con ejecuciones ilimitadas. Nube: Starter €20/mes y Pro €50/mes con pago anual (algo más caro al mes); Business (€667/mes anual, solo autohospedado) y Enterprise a medida; empresas de menos de 20 personas pueden pedir 50 % de descuento en Business",
     "difficulty": 2,
     "rating": 5,
-    "shortDescription": "Plataforma de automatización open source con fuerte enfoque en agentes de IA; alternativa autohospedable a Zapier.",
-    "fullDescription": "n8n es la plataforma de automatización de flujos de trabajo open source que más creció en 2025-2026, especialmente por su enfoque en agentes de IA. Permite conectar apps y construir automatizaciones visuales con nodos nativos para Claude, Gemini, bases de datos vectoriales y más. Su gran ventaja es que puedes autohospedarla gratis con ejecuciones ilimitadas; solo pagas las APIs de los modelos que uses. Ojo si autohospedas: el 27 de octubre de 2026 salió n8n 3.0, una versión mayor con cambios incompatibles; antes de actualizar revisa la guía de migración y corre la herramienta que trae. Al 26 de noviembre la línea 3.x figuraba como prelanzamiento en GitHub y la estable era la 2.49.7. Las versiones de octubre también pusieron topes de gasto mensual y por sesión a cada agente y una confirmación antes de publicarlos. Al 10 de diciembre de 2026 la versión estable ya es la 3.5.6 (beta, 3.6.1) y la 2.x solo recibe parches; n8n no publicó el día exacto del cambio. Si autohospedas, ya puedes planear el salto, con la guía de migración en mano; y si instalas por npm, ojo: allí «latest» sigue en la 2.50.9 porque la instalación por npm dejó de funcionar con la 3.0. Desde el 14 de diciembre la versión estable es la 3.6.4; la 3.7.0 salió como beta el 15.",
+    "shortDescription": "Automatiza procesos con flujos y agentes de IA en la nube o en infraestructura propia.",
+    "fullDescription": "n8n es la plataforma de automatización de flujos de trabajo open source que más creció en 2025-2026, especialmente por su enfoque en agentes de IA. Permite conectar apps y construir automatizaciones visuales con nodos nativos para Claude, Gemini, bases de datos vectoriales y más. Su gran ventaja es que puedes autohospedarla gratis con ejecuciones ilimitadas; solo pagas las APIs de los modelos que uses. Ojo si autohospedas: el 27 de octubre de 2026 salió n8n 3.0, una versión mayor con cambios incompatibles; antes de actualizar revisa la guía de migración y corre la herramienta que trae. Al 26 de noviembre la línea 3.x figuraba como prelanzamiento en GitHub y la estable era la 2.49.7. Las versiones de octubre también pusieron topes de gasto mensual y por sesión a cada agente y una confirmación antes de publicarlos. Al 10 de diciembre de 2026 la versión estable ya es la 3.5.6 (beta, 3.6.1) y la 2.x solo recibe parches; n8n no publicó el día exacto del cambio. Si autohospedas, ya puedes planear el salto, con la guía de migración en mano.",
     "useCases": [
       "Automatizar flujos entre apps sin pagar por paso",
       "Construir agentes de IA con herramientas conectadas",
@@ -8576,11 +8619,12 @@
     ],
     "bestFor": "Ideal para automatizar flujos con IA con control total y sin pagar por paso",
     "releaseReview": {
-      "date": "2026-12-15",
-      "label": "15 de diciembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "La versión estable 3.6.6 del 17 de diciembre permite a quienes pueden compartir credenciales consultar ejecuciones que usaron una credencial eliminada. Para reconstruir una incidencia, revisa los permisos del equipo y el historial.",
       "sources": [
         {
-          "title": "n8n · versiones",
+          "title": "n8n · Versiones publicadas",
           "url": "https://github.com/n8n-io/n8n/releases"
         }
       ]
@@ -10174,12 +10218,164 @@
     ],
     "bestFor": "Ideal para quien quiere probar y comparar muchos modelos —incluidos los chinos— pagando solo por lo que usa",
     "releaseReview": {
-      "date": "2026-11-26",
-      "label": "26 de noviembre de 2026",
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Decisions API v1 reúne decisiones y extracción de campos en una petición desde el 15 de diciembre. Prueba primero con documentos ficticios y compara los campos extraídos con una tabla revisada manualmente.",
       "sources": [
+        {
+          "title": "OpenRouter · Decisions API v1",
+          "url": "https://openrouter.ai/announcements"
+        },
         {
           "title": "OpenRouter · incidentes de datos en proveedores de inferencia",
           "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "google-vids",
+    "name": "Google Vids",
+    "url": "https://workspace.google.com/products/vids/",
+    "categories": [
+      "video",
+      "educacion"
+    ],
+    "pricing": "pago",
+    "pricingDetail": "La conversión con IA se incluye en planes compatibles de Workspace y Google AI Plus, Pro y Ultra. También en Education Plus y Nonprofits. Verifica tu edición.",
+    "difficulty": 1,
+    "rating": 4,
+    "shortDescription": "Convierte un documento o PDF en un video explicativo con las imágenes originales.",
+    "fullDescription": "Google Vids permite preparar un resumen, una presentación comercial o una guía paso a paso a partir de un documento. Puedes usar el texto como guion y elegir una referencia visual. Revisa la narración, las imágenes y los permisos de publicación antes de compartir.",
+    "useCases": [
+      "Convertir un manual en un tutorial",
+      "Explicar un informe público en un minuto",
+      "Preparar una cápsula de clase"
+    ],
+    "howToStart": [
+      "Abre Vids con una cuenta compatible.",
+      "Elige un documento de Google o un PDF autorizado.",
+      "Selecciona el formato, la duración y el estilo.",
+      "Comprueba cada cifra contra el original y revisa los subtítulos."
+    ],
+    "proTip": "Para un informe público, incluye la fecha de corte y el enlace a la fuente en el último plano.",
+    "pros": [
+      "Reutiliza las imágenes del documento",
+      "Duración y estilo configurables"
+    ],
+    "cons": [
+      "Requiere una cuenta compatible",
+      "El resumen puede omitir salvedades importantes"
+    ],
+    "alternatives": [
+      "synthesia",
+      "descript",
+      "canva"
+    ],
+    "keywords": [
+      "pdf",
+      "video",
+      "manual",
+      "tutorial",
+      "docs",
+      "capacitación",
+      "guion",
+      "informe",
+      "google"
+    ],
+    "tags": [
+      "Video",
+      "Documentos",
+      "Educación"
+    ],
+    "useCaseIds": [
+      "video-generar",
+      "educacion-aprender"
+    ],
+    "bestFor": "Equipos que convierten manuales e informes en videos breves.",
+    "releaseReview": {
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Google anunció el 17 de diciembre que ya puedes elegir entre 30 segundos, un minuto o dos a tres minutos. El despliegue gradual comenzó el día 10 y puede tardar hasta 15 días.",
+      "sources": [
+        {
+          "title": "Google Workspace · De documentos a video",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "figma",
+    "name": "Figma AI",
+    "url": "https://www.figma.com/",
+    "categories": [
+      "diseno",
+      "presentaciones"
+    ],
+    "pricing": "freemium",
+    "pricingDetail": "Starter incluye hasta 150 créditos diarios de IA, con un máximo de 500 al mes. Las funciones disponibles dependen del plan y los permisos.",
+    "difficulty": 2,
+    "rating": 4,
+    "shortDescription": "Diseña prototipos interactivos y convierte comentarios de tu equipo en cambios de interfaz.",
+    "fullDescription": "El agente de Figma ayuda a explorar interfaces, aplicar comentarios a un diseño compartido y organizar decisiones en FigJam. Prueba los cambios sobre una copia y valida el flujo con usuarios antes de entregarlo a desarrollo.",
+    "useCases": [
+      "Prototipar un trámite digital",
+      "Organizar decisiones de diseño en FigJam",
+      "Aplicar comentarios a una interfaz"
+    ],
+    "howToStart": [
+      "Crea una cuenta y abre una copia del diseño.",
+      "Describe la tarea de una persona y las pantallas que necesita.",
+      "Pide un prototipo al agente y recorre los estados de éxito y error.",
+      "Revisa los cambios y permisos antes de compartir."
+    ],
+    "proTip": "Pide un estado vacío y otro de error para cada formulario. Comprueba el uso con teclado y el contraste.",
+    "pros": [
+      "Prototipos interactivos",
+      "Colaboración con el equipo de diseño"
+    ],
+    "cons": [
+      "Créditos limitados",
+      "La integración con Slack requiere permisos"
+    ],
+    "alternatives": [
+      "canva",
+      "lovable",
+      "v0"
+    ],
+    "keywords": [
+      "figma",
+      "ux",
+      "ui",
+      "interfaz",
+      "prototipo",
+      "diseño",
+      "figjam",
+      "slack",
+      "wireframe"
+    ],
+    "tags": [
+      "Diseño",
+      "Prototipos",
+      "Equipos"
+    ],
+    "useCaseIds": [
+      "diseno-producto"
+    ],
+    "bestFor": "Equipos de producto que validan interfaces antes de programar.",
+    "releaseReview": {
+      "date": "2026-12-17",
+      "label": "17 de diciembre de 2026",
+      "summary": "Desde el 16 de diciembre puedes mencionar a @Figma en Slack para crear un prototipo o resumir el hilo en FigJam. El administrador debe instalar o actualizar la integración. Cada interacción consume créditos de IA.",
+      "sources": [
+        {
+          "title": "Figma · Agente en Slack",
+          "url": "https://www.figma.com/release-notes/"
+        },
+        {
+          "title": "Figma · Planes y créditos",
+          "url": "https://www.figma.com/pricing/"
         }
       ]
     }

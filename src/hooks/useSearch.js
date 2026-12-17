@@ -12,6 +12,7 @@ const fuse = new Fuse(tools, {
     { name: 'name', weight: 0.1 },
     { name: 'tags', weight: 0.1 },
     { name: 'fullDescription', weight: 0.05 },
+    { name: 'releaseReview.summary', weight: 0.05 },
   ],
   threshold: 0.45,
   ignoreLocation: true,

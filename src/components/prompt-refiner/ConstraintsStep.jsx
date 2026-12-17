@@ -28,11 +28,11 @@ const EFFORT_OPTIONS = [
 const AI_TOOLS = [
   { value: 'universal', label: 'Universal — Compatible con cualquier IA' },
   { value: 'claude', label: 'Claude (Opus 5.5 / Fable 5.2 / Sonnet 5.5)' },
-  { value: 'chatgpt', label: 'ChatGPT (GPT-6.2 Sol / GPT-6.2 Astra / GPT-6 Luna)' },
+  { value: 'chatgpt', label: 'ChatGPT (GPT-6.2 Sol / GPT-6.3 Astra / GPT-6 Luna)' },
   { value: 'gemini', label: 'Gemini (4 Hydrogen / 4 Neon / 4 Carbon)' },
   { value: 'perplexity', label: 'Perplexity — Búsqueda con fuentes' },
   { value: 'grok', label: 'Grok 4.7 — Actualidad en tiempo real' },
-  { value: 'abiertos', label: 'Modelos abiertos (Kimi K3, DeepSeek V4, GLM, Qwen)' },
+  { value: 'abiertos', label: 'Modelos abiertos (Kimi K3.1 Pro, DeepSeek V4.1, GLM, Qwen)' },
   { value: 'agentes', label: 'Agentes de código (Claude Code, Codex, Cursor)' },
   { value: 'appbuilders', label: 'Constructores de apps (Lovable, v0, Bolt)' },
   { value: 'imagen', label: 'Imagen (GPT Image 2, Nano Banana Pro, Midjourney)' },
